@@ -1,0 +1,199 @@
+.footer{
+
+    width:100%;
+
+    background:#0A0B0D;
+
+    color:#F5F2EC;
+
+    padding:160px 0 48px;
+
+}
+
+.footerContainer{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+}
+
+.footerTop{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:auto;
+
+}
+
+.footerLabel{
+
+    font-family:"IBM Plex Mono", monospace;
+
+    font-size:.8rem;
+
+    letter-spacing:.35em;
+
+    color:#A58B52;
+
+    margin-bottom:24px;
+
+    text-transform:uppercase;
+
+}
+
+.footerTitle{
+
+    font-family:"Canela";
+
+    font-size:clamp(4rem,10vw,8rem);
+
+    line-height:.9;
+
+    font-weight:400;
+
+    margin-bottom:32px;
+
+    letter-spacing:-.04em;
+
+}
+
+.footerDescription{
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+    color:#9B9B9B;
+
+    max-width:640px;
+
+    margin:auto;
+
+}
+
+.footerDivider{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(255,255,255,.08);
+
+    margin:80px 0;
+
+}
+
+.footerMiddle{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:80px;
+
+    flex-wrap:wrap;
+
+}
+
+.footerNav{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:36px;
+
+}
+
+.footerSocials{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:28px;
+
+}
+
+.footerNav a,
+.footerSocials a{
+
+    color:#D9D9D9;
+
+    text-decoration:none;
+
+    font-size:.82rem;
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+    transition:.3s;
+
+}
+
+.footerNav a:hover,
+.footerSocials a:hover{
+
+    color:#D5B36A;
+
+}
+
+.footerBottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+    gap:24px;
+
+}
+
+.footerBottom p{
+
+    font-family:"IBM Plex Mono", monospace;
+
+    font-size:.75rem;
+
+    letter-spacing:.24em;
+
+    color:#6D6D6D;
+
+}
+
+@media (max-width:900px){
+
+.footerMiddle{
+
+    flex-direction:column;
+
+    gap:48px;
+
+}
+
+.footerBottom{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.footerTitle{
+
+    font-size:4rem;
+
+}
+
+}

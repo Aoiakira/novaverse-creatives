@@ -1,0 +1,81 @@
+.archiveStats{
+
+    padding:8rem 0;
+
+    background:#0C0D0D;
+
+}
+
+.statsContainer{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.stat{
+
+    padding:4rem 0;
+
+    text-align:center;
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+.stat:last-child{
+
+    border-right:none;
+
+}
+
+.stat h2{
+
+    font-family:"Canela";
+
+    font-size:4rem;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.stat p{
+
+    margin-top:1rem;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.2em;
+
+    color:#DAC5A7;
+
+}
+
+@media(max-width:900px){
+
+.statsContainer{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+.stat{
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+}

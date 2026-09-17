@@ -1,0 +1,97 @@
+.contactForm{
+
+    padding:180px 0;
+
+    background:#0C0D0D;
+
+}
+
+.formContainer{
+
+    width:min(900px,90vw);
+
+    margin:auto;
+
+    color:#c7a66a;
+
+}
+
+.sectionLabel{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    color:var(--color-gold);
+
+}
+
+form{
+
+    margin-top:80px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:56px;
+
+    color:#F4EFE8;
+
+    font-size:1.25rem;
+
+    line-height:2;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    margin-top:16px;
+
+    padding:18px 0;
+
+    background:none;
+
+    border:none;
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:1rem;
+
+    outline:none;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+button{
+
+    margin-top:24px;
+
+    background:none;
+
+    border:none;
+
+    color:#DAC5A7;
+
+    font-family:"IBM Plex Mono";
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    cursor:pointer;
+
+    font-size:.8rem;
+
+}

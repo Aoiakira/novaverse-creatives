@@ -1,0 +1,90 @@
+.curator{
+
+    background:#0C0D0D;
+
+    padding:180px 0;
+
+}
+
+.curator__container{
+
+    width:min(1400px,90vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1.3fr;
+
+    gap:120px;
+
+    align-items:start;
+
+}
+
+.curator__left{
+
+    position:sticky;
+
+    top:120px;
+
+}
+
+.curator h2{
+
+    margin-top:24px;
+
+    font-family:"Canela";
+
+    font-size:clamp(2.5rem,4vw,4.5rem);
+
+    line-height:1;
+
+    color:#F4EFE8;
+
+    font-weight:400;
+
+}
+
+.curator__right{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:48px;
+
+    font-family:"Neue Montreal";
+    font-weight:400;
+
+}
+
+.curator__right p{
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.75);
+
+    max-width:720px;
+
+}
+
+@media(max-width:900px){
+
+    .curator__container{
+
+        grid-template-columns:1fr;
+
+        gap:64px;
+
+    }
+
+    .curator__left{
+
+        position:static;
+
+    }
+
+}

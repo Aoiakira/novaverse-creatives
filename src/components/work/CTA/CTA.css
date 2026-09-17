@@ -1,0 +1,177 @@
+.workCTA{
+
+    padding:12rem 0;
+
+    background:#0C0D0D;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.workCTAContainer{
+
+    width:min(1100px,90vw);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.ctaLabel{
+
+    display:block;
+
+    margin-bottom:2rem;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.24em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.workCTA h2{
+
+    margin:0;
+
+    font-family:"Canela";
+
+    font-weight:400;
+
+    font-size:clamp(4rem,8vw,7rem);
+
+    line-height:.92;
+
+    color:#F4EFE8;
+
+}
+
+.workCTA p{
+
+    width:min(620px,100%);
+
+    margin:3rem auto 0;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.08rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.ctaActions{
+
+    margin-top:5rem;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:2rem;
+
+    flex-wrap:wrap;
+
+}
+
+.primaryButton{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:1rem 2rem;
+
+    border:1px solid #DAC5A7;
+
+    background:#DAC5A7;
+
+    color:#0B0D10;
+
+    text-decoration:none;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.8rem;
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+    transition:.35s ease;
+
+}
+
+.primaryButton:hover{
+
+    background:transparent;
+
+    color:#DAC5A7;
+
+}
+
+.secondaryButton{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:1rem 2rem;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    color:#F4EFE8;
+
+    text-decoration:none;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.8rem;
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+    transition:.35s ease;
+
+}
+
+.secondaryButton:hover{
+
+    border-color:#DAC5A7;
+
+    color:#DAC5A7;
+
+}
+
+@media(max-width:768px){
+
+    .ctaActions{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .primaryButton,
+    .secondaryButton{
+
+        width:100%;
+        max-width:340px;
+
+    }
+
+}

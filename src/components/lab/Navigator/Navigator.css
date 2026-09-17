@@ -1,0 +1,114 @@
+.labNavigator{
+
+    padding:180px 0;
+
+    background:#0C0D0D;
+
+}
+
+.labNavigator__container{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+}
+
+.labNavigator nav{
+
+    margin-top:80px;
+
+}
+
+.labNavigator__container p{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    color:#c7a66a;
+
+}
+
+.labNavItem{
+
+    width:100%;
+
+    display:grid;
+
+    grid-template-columns:80px 1fr;
+
+    align-items:center;
+
+    background:none;
+
+    border:none;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding:34px 0;
+
+    cursor:pointer;
+
+    text-align:left;
+
+    transition:.35s;
+
+}
+
+.labNavItem:last-child{
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.labNavItem span{
+
+    color:#DAC5A7;
+
+    font-family:"Neue Montreal";
+
+    letter-spacing:.2em;
+
+    font-size:.8rem;
+
+}
+
+.labNavItem h2{
+
+    font-family:"Canela";
+
+    font-size:clamp(2rem,3vw,3.5rem);
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+    transition:.4s;
+
+}
+
+.labNavItem:hover h2{
+
+    transform:translateX(24px);
+
+    color:#DAC5A7;
+
+}
+
+.labNavItem:hover{
+
+    border-color:#DAC5A7;
+
+}
+
+@media(max-width:768px){
+
+    .labNavItem{
+
+        grid-template-columns:1fr;
+
+        gap:12px;
+
+    }
+
+}

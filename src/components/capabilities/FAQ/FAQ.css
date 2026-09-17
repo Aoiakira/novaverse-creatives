@@ -1,0 +1,166 @@
+.faq{
+
+    padding:220px 0;
+
+    background:#0C0D0D;
+
+}
+
+.faqContainer{
+
+    width:min(1400px,92vw);
+
+    margin:auto;
+
+}
+
+.faqHeader{
+
+    margin-bottom:100px;
+
+}
+
+.faqHeader p{
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#c7a66a;
+
+    margin-bottom:36px;
+}
+
+.faqHeader h2{
+
+    margin-top:24px;
+
+    font-family:"Canela";
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.95;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.faqList{
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.faqItem{
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.faqItem button{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    color:inherit;
+
+    display:grid;
+
+    grid-template-columns:80px 1fr 40px;
+
+    align-items:center;
+
+    padding:36px 0;
+
+    cursor:pointer;
+
+    text-align:left;
+
+}
+
+.faqItem span{
+
+    color:#DAC5A7;
+
+    font-family:"Neue Montreal";
+
+    letter-spacing:.2em;
+
+}
+
+.faqItem h3{
+
+    color:#F4EFE8;
+
+    font-size:1.6rem;
+
+    font-weight:400;
+
+}
+
+.faqIcon{
+
+    font-size:2rem;
+
+    color:#DAC5A7;
+
+    text-align:right;
+
+}
+
+.faqAnswer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .45s ease;
+
+}
+
+.faqAnswer p{
+
+    max-width:760px;
+
+    padding:0 0 40px 80px;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.faqItem.active .faqAnswer{
+
+    max-height:300px;
+
+}
+
+@media(max-width:768px){
+
+    .faqItem button{
+
+        grid-template-columns:1fr auto;
+
+        gap:24px;
+
+    }
+
+    .faqItem span{
+
+        display:none;
+
+    }
+
+    .faqAnswer p{
+
+        padding-left:0;
+
+    }
+
+}

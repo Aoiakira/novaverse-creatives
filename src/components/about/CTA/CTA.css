@@ -1,0 +1,204 @@
+.cta{
+
+    min-height:100vh;
+
+    background:#0C0D0D;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.cta__container{
+
+    width:min(1100px,90vw);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.cta__container p.sectionLabel{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+    color:#c7a66a;
+
+}
+
+.cta h2{
+
+    margin:32px 0;
+
+    font-family:"Canela";
+
+    font-size:clamp(4rem,8vw,8rem);
+
+    line-height:.9;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.ctaDescription{
+
+    width:min(680px,100%);
+    margin:40px auto 0;
+
+    font-family:"Neue Montreal";
+    font-size:1.08rem;
+    font-weight:400;
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.ctaLinks{
+
+    margin-top:80px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:48px;
+
+    flex-wrap:wrap;
+
+    color:skyblue;
+
+}
+
+.ctaLinks a{
+
+    font-family:"Neue Montreal";
+    font-weight:500;
+    font-size:.82rem;
+
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:skyblue;
+
+}
+
+.ctaLinks a::after{
+
+    content:"→";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:1px;
+
+    background:#DAC5A7;
+
+    transition:.35s;
+
+}
+
+.ctaLinks a:hover{
+
+    color:#DAC5A7;
+
+}
+
+.ctaLinks a:hover::after{
+
+    width:100%;
+
+}
+
+/* -------------------------------- */
+
+.ctaFooter{
+
+    position:absolute;
+
+    font-family:"IBM Plex Mono";
+
+    left:0;
+
+    right:0;
+
+    bottom:40px;
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:rgba(255,255,255,.32);
+
+    font-size:.72rem;
+
+    letter-spacing:.16em;
+
+    text-transform:uppercase;
+
+}
+
+.footerCenter{
+
+    font-family:"Canela";
+    font-size:1rem;
+    letter-spacing:0;
+    color:rgba(255,255,255,.55);
+
+}
+
+.footerLabel{
+
+    color:#DAC5A7;
+
+}
+
+@media(max-width:768px){
+
+    .cta{
+
+        padding:160px 0;
+
+    }
+
+    .ctaLinks{
+
+        flex-direction:column;
+
+        gap:28px;
+
+    }
+
+    .ctaFooter{
+
+        flex-direction:column;
+
+        gap:14px;
+
+        bottom:24px;
+
+    }
+
+}

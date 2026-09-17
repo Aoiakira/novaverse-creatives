@@ -1,0 +1,63 @@
+.lighting-grid{
+
+display:grid;
+
+grid-template-columns:repeat(5,1fr);
+
+gap:1.5rem;
+
+margin-top:5rem;
+
+}
+
+.lighting-card{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.lighting-card img{
+
+width:100%;
+
+aspect-ratio:4/5;
+
+object-fit:cover;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.lighting-card span{
+
+margin-top:1rem;
+
+letter-spacing:.35em;
+
+font-size:.7rem;
+
+color:#b89b58;
+
+}
+
+.lighting-card h3{
+
+margin:.5rem 0;
+
+font-family:var(--font-display);
+
+font-size:1.35rem;
+
+font-weight:400;
+
+}
+
+.lighting-card p{
+
+line-height:1.8;
+
+color:rgba(255,255,255,.6);
+
+}

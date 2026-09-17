@@ -1,0 +1,41 @@
+.curator-note{
+
+    width:100%;
+
+    padding:8rem 0;
+
+}
+
+.curator-wrapper{
+
+    width:min(760px,90%);
+
+    margin:auto;
+
+}
+
+.curator-label{
+
+    font-size:.72rem;
+
+    letter-spacing:.35rem;
+
+    color:rgba(255,255,255,.42);
+
+    margin-bottom:2rem;
+
+}
+
+.curator-text{
+
+    font-family:var(--font-display);
+
+    font-size:clamp(1.6rem,2.3vw,2.4rem);
+
+    line-height:1.7;
+
+    color:#ECE8DF;
+
+    opacity:.92;
+
+}

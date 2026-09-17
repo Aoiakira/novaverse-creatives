@@ -1,0 +1,47 @@
+.reflection-block{
+
+    width:min(760px,100%);
+
+    margin:8rem auto 2rem;
+
+    text-align:center;
+
+}
+
+.reflection-label{
+
+    display:block;
+
+    color:var(--museum-gold);
+
+    letter-spacing:.2em;
+
+    text-transform:uppercase;
+
+    font-size:.75rem;
+
+    margin-bottom:1rem;
+
+}
+
+.reflection-block h3{
+
+    font-family:var(--font-display);
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    line-height:1.2;
+
+    margin-bottom:1.5rem;
+
+}
+
+.reflection-block p{
+
+    color:var(--color-muted);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}

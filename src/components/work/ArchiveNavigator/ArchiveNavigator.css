@@ -1,0 +1,107 @@
+.archiveNavigator{
+
+    background:#0C0D0D;
+
+    padding:10rem 0;
+
+}
+
+.navigatorContainer{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+}
+
+.navigatorHeader{
+
+    margin-bottom:4rem;
+
+}
+
+.navigatorHeader span{
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.22em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.navigatorLinks{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:2rem 5rem;
+
+}
+
+.navigatorLinks a{
+
+    display:flex;
+
+    align-items:baseline;
+
+    gap:2rem;
+
+    padding:2rem 0;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    text-decoration:none;
+
+    transition:.35s;
+
+}
+
+.navigatorLinks span{
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.22em;
+
+    color:#DAC5A7;
+
+}
+
+.navigatorLinks h3{
+
+    font-family:"Canela";
+
+    font-size:2rem;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+    transition:.35s;
+
+}
+
+.navigatorLinks a:hover h3{
+
+    padding-left:16px;
+
+    color:#DAC5A7;
+
+}
+
+@media(max-width:900px){
+
+.navigatorLinks{
+
+grid-template-columns:1fr;
+
+}
+
+}

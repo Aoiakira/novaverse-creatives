@@ -1,0 +1,63 @@
+.collection{
+
+    padding:220px 0;
+
+    background:#0C0D0D;
+
+}
+
+.collectionHeader{
+
+    width:min(1400px,90vw);
+
+    margin:0 auto 140px;
+
+}
+
+.collectionArchive{
+
+    display:block;
+
+    margin-bottom:18px;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.2em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.collection h2{
+
+    margin-bottom:28px;
+
+    font-family:"Canela";
+
+    font-weight:400;
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.95;
+
+    color:#F4EFE8;
+
+}
+
+.collection p{
+
+    max-width:720px;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.08rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}

@@ -1,0 +1,163 @@
+.experimentCard{
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:96px;
+
+    align-items:center;
+
+    margin:180px auto;
+
+    width:min(1500px,92vw);
+
+}
+
+.experimentCard__image{
+
+    overflow:hidden;
+
+}
+
+.experimentCard__image img,
+.experimentCard__image video{
+
+    width:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    transition:.6s ease;
+
+}
+
+.experimentCard:hover img,
+.experimentCard:hover video{
+
+    transform:scale(1.03);
+
+}
+
+.experimentMeta{
+
+    margin-bottom:20px;
+
+    font-family:"Neue Montreal";
+
+    font-size:.78rem;
+
+    letter-spacing:.2em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.experimentCard h2{
+
+    margin-bottom:28px;
+
+    font-family:"Canela";
+
+    font-size:clamp(2.5rem,4vw,4.5rem);
+
+    line-height:.95;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.experimentCard blockquote{
+
+    margin-bottom:32px;
+
+    padding-left:24px;
+
+    border-left:2px solid #DAC5A7;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.5rem;
+
+    line-height:1.5;
+
+    color:#DAC5A7;
+
+}
+
+.experimentDescription{
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.experimentFooter{
+
+    margin-top:48px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:24px;
+
+    flex-wrap:wrap;
+
+}
+
+.experimentFooter>span{
+
+    font-family:"Neue Montreal";
+
+    color:rgba(255,255,255,.45);
+
+    letter-spacing:.15em;
+
+    text-transform:uppercase;
+
+    font-size:.75rem;
+
+}
+
+.tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.tags span{
+
+    padding:8px 14px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    color:rgba(255,255,255,.75);
+
+    font-size:.8rem;
+
+}
+
+@media(max-width:1000px){
+
+    .experimentCard{
+
+        grid-template-columns:1fr;
+
+        gap:56px;
+
+    }
+
+}

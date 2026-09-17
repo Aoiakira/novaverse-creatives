@@ -1,0 +1,25 @@
+---
+import { exhibits } from "../lib/exhibits";
+import Hero from "../components/capabilities/Hero/Hero";
+import Navbar from "../components/common/Navbar";
+import Navigator from "../components/capabilities/Navigator/Navigator";
+import Process from "../components/capabilities/Process/Process";
+import FAQ from "../components/capabilities/FAQ/FAQ";
+import CTA from "../components/capabilities/CTA/CTA";
+import Footer from "../components/common/footer/Footer";
+---
+
+<Navbar client:load />
+<main>
+  <Hero client:load />
+
+  <Navigator client:load />
+
+  <Process client:load />
+
+  <FAQ client:load />
+
+  <CTA client:load />
+</main>
+
+<Footer />

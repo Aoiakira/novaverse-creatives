@@ -1,0 +1,165 @@
+.navigator{
+
+    background:#0C0D0D;
+
+    padding:220px 0;
+
+}
+
+.navigatorContainer{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 480px;
+
+    gap:120px;
+
+    align-items:start;
+
+}
+
+.navigatorList{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.navItem{
+
+    background:none;
+
+    border:none;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding:42px 0;
+
+    cursor:pointer;
+
+    text-align:left;
+
+    color:white;
+
+    transition:.35s;
+
+    display:flex;
+
+    gap:36px;
+
+    align-items:baseline;
+
+}
+
+.navItem span{
+
+    width:60px;
+
+    color:#DAC5A7;
+
+    font-family:"Neue Montreal";
+
+    letter-spacing:.18em;
+
+}
+
+.navItem h3{
+
+    font-family:"Canela";
+
+    font-size:2.3rem;
+
+    font-weight:400;
+
+    transition:.35s;
+
+}
+
+.navItem:hover h3,
+
+.navItem.active h3{
+
+    transform:translateX(18px);
+
+}
+
+.navigatorPreview{
+
+    position:sticky;
+
+    top:140px;
+
+}
+
+.navigatorPreview img{
+
+    width:100%;
+
+    display:block;
+
+    margin-bottom:32px;
+
+}
+
+.navigatorPreview p.previewTag{
+
+    font-family:"Neue Montreal";
+
+    letter-spacing:.18em;
+
+    margin-bottom:16px;
+    
+    color:#c7a66a;
+
+}
+
+.navigatorPreview h3{
+
+    font-size:2rem;
+
+    color:#F4EFE8;
+
+    margin-bottom:20px;
+
+}
+
+.navigatorPreview p{
+
+    color:#F4EFE8;
+
+    line-height:1.9;
+
+}
+
+.navigatorPreview small{
+
+    display:block;
+
+    margin-top:32px;
+
+    color:rgba(255,255,255,.45);
+
+    font-family:"Neue Montreal";
+
+}
+
+@media(max-width:1100px){
+
+    .navigatorContainer{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .navigatorPreview{
+
+        position:static;
+
+    }
+
+}

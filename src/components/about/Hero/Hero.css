@@ -1,0 +1,305 @@
+.aboutHero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:#0C0D0D;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+/* ----------------------------- */
+
+.aboutHero__container{
+
+    width:min(1600px,92vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:220px 1fr;
+
+    gap:120px;
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top: 5rem;
+
+}
+
+
+/* ----------------------------- */
+
+.aboutHero__meta{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:48px;
+
+}
+
+.metaItem span{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.18em;
+    font-size:.72rem;
+    color:rgba(255,255,255,.38);
+    margin-bottom:8px;
+}
+
+.metaItem p{
+
+    font-family:"IBM Plex Mono";
+    font-size:.82rem;
+    letter-spacing:.08em;
+    color:#F4EFE8;
+
+}
+
+
+/* ----------------------------- */
+
+.aboutHero__content{
+
+    max-width:900px;
+
+}
+
+
+.sectionLabel{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#DAC5A7;
+
+    margin-bottom:36px;
+
+}
+
+
+/* ----------------------------- */
+
+.aboutHero h1{
+
+    display:flex;
+
+    flex-direction:column;
+
+    line-height:.92;
+
+    margin:0;
+
+}
+
+
+.aboutHero h1 span{
+
+    font-family:"Canela";
+
+    font-size:clamp(4rem,7vw,7rem);
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+
+/* ----------------------------- */
+
+.heroDescription{
+
+    margin-top:48px;
+
+    width:640px;
+
+    max-width:100%;
+
+    font-size:1.15rem;
+
+    line-height:1.9;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+
+/* ----------------------------- */
+
+.aboutHero__blueprint{
+
+    position:absolute;
+
+    right:-6%;
+
+    top:50%;
+
+    width:850px;
+
+    transform:translateY(-50%);
+
+    opacity:.24;
+
+    pointer-events:none;
+
+}
+
+
+.aboutHero__blueprint img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+
+/* ----------------------------- */
+
+.scrollHint{
+
+    position:absolute;
+
+    bottom:40px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+.scrollHint span{
+
+    width:1px;
+
+    height:60px;
+
+    background:linear-gradient(
+        transparent,
+        rgba(255,255,255,.8),
+        transparent
+    );
+
+    animation:scrollPulse 2.8s infinite;
+
+}
+
+
+.scrollHint p{
+
+    font-family:"Neue Montreal";
+
+    font-size:.72rem;
+
+    letter-spacing:.18em;
+
+    color:rgba(255,255,255,.45);
+
+}
+
+
+/* ----------------------------- */
+
+@keyframes scrollPulse{
+
+    0%{
+
+        transform:translateY(-6px);
+
+        opacity:.25;
+
+    }
+
+    50%{
+
+        transform:translateY(6px);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(-6px);
+
+        opacity:.25;
+
+    }
+
+}
+
+
+/* ----------------------------- */
+
+@media(max-width:1100px){
+
+    .aboutHero__container{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+
+    }
+
+    .aboutHero__meta{
+
+        flex-direction:row;
+
+        flex-wrap:wrap;
+
+    }
+
+    .aboutHero__blueprint{
+
+        width:700px;
+
+        opacity:.15;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .aboutHero{
+
+        padding:120px 0;
+
+    }
+
+    .aboutHero__blueprint{
+
+        width:120vw;
+
+        right:-30vw;
+
+    }
+
+}

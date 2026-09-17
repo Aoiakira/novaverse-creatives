@@ -1,0 +1,87 @@
+.finale{
+
+    width:min(40000px,98vw);
+
+    margin:auto;
+
+    padding:220px 0;
+
+    background:#0C0D0D;
+
+    text-align:center;
+
+}
+
+.finale h2{
+
+    font-family:"Canela";
+
+    font-weight:400;
+
+    font-size:clamp(5rem,12vw,10rem);
+
+    line-height:.9;
+
+    color:#F5F2EC;
+
+    letter-spacing:-.04em;
+
+    margin-bottom:80px;
+
+}
+
+.finale a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    text-decoration:none;
+
+    color:#D5B36A;
+
+    font-family:"IBM Plex Mono", monospace;
+
+    font-size:.85rem;
+
+    letter-spacing:.28em;
+
+    text-transform:uppercase;
+
+    transition:.35s ease;
+
+    position:relative;
+
+}
+
+.finale a::after{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:1px;
+
+    background:#D5B36A;
+
+    transition:.4s ease;
+
+}
+
+.finale a:hover{
+
+    letter-spacing:.35em;
+
+}
+
+.finale a:hover::after{
+
+    width:100%;
+
+}

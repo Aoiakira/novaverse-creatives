@@ -1,0 +1,53 @@
+.exhibition-thesis{
+
+    width:min(900px,92vw);
+
+    margin:10rem auto;
+
+    text-align:center;
+
+}
+
+.thesis-id{
+
+    color:var(--museum-gold);
+
+    font-size:.8rem;
+
+    letter-spacing:.25em;
+
+    text-transform:uppercase;
+
+    margin-bottom:.75rem;
+
+}
+
+.thesis-label{
+
+    color:var(--color-muted);
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    font-size:.75rem;
+
+    margin-bottom:2.5rem;
+
+}
+
+.exhibition-thesis blockquote{
+
+    margin:0 auto;
+
+    max-width:740px;
+
+    font-family:var(--font-display);
+
+    font-size:clamp(2.4rem,5vw,4rem);
+
+    line-height:1.15;
+
+    font-weight:400;
+
+}

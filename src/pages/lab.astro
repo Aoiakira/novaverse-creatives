@@ -1,0 +1,267 @@
+---
+import { exhibits } from "../lib/exhibits";
+import Navbar from "../components/common/Navbar";
+import Collection from "../components/lab/Collection/Collection";
+import Hero from "../components/lab/Hero/Hero";
+import Navigator from "../components/lab/Navigator/Navigator";
+import CTA from "../components/lab/CTA/CTA";
+import Footer from "../components/common/footer/Footer";
+---
+
+<Navbar client:load />
+<main>
+  <Hero client:load />
+
+  <Navigator />
+
+  <Collection
+    id="object-philosophy"
+    archive="COLLECTION 001"
+    title="Object Philosophy"
+    description="An archive exploring how everyday objects communicate meaning through form, material and composition."
+    experiments={[
+      {
+        number: "001",
+        category: "Object Philosophy",
+        title: "Stone Balance",
+        image: "/images/lab/stone-balance.gif",
+        observation: "Balance is perceived before it is understood.",
+        description:
+          "An exploration of visual equilibrium using natural forms.",
+        date: "August 2026",
+        tags: ["Composition", "Lighting", "Minimalism"],
+      },
+
+      {
+        number: "002",
+        category: "Object Philosophy",
+        title: "The Eraser",
+        image: "/images/lab/eraser.webp",
+        observation:
+          "Improvement comes not only from what we create, but from what we choose to remove.",
+        description:
+          "A study of subtraction as a design principle. The eraser represents intentional refinement—the idea that clarity is achieved by removing distraction rather than adding complexity. Every mark erased strengthens the final composition, reminding us that thoughtful design is defined as much by restraint as by creation.",
+        date: "June 2026",
+        tags: [
+          "Minimalism",
+          "Design Philosophy",
+          "Iteration",
+          "Restraint",
+          "Visual Thinking",
+        ],
+      },
+    ]}
+  />
+
+  <Collection
+    id="light-studies"
+    archive="COLLECTION 002"
+    title="Light Studies"
+    description="Experiments investigating how illumination influences perception."
+    experiments={[
+      {
+        number: "003",
+        category: "3D Light Study",
+        title: "Luxury Bedroom",
+        image: [
+          "/images/lab/luxury-bedroom.webp",
+          "/images/lab/luxury-bedroom-evening.webp",
+          "/images/lab/luxury-bedroom-night.webp",
+          "/images/lab/luxury-bedroom-goldenhour.webp",
+        ],
+        observation:
+          "Light doesn't reveal a space—it defines how we emotionally experience it.",
+        description:
+          "A study exploring how a single interior transforms across multiple lighting conditions. By varying the intensity, direction and color temperature of light, the same architecture communicates warmth, calm, intimacy and luxury without altering a single object.",
+        date: "January 2026",
+        tags: ["Lighting", "ArchViz", "Mood", "Interior", "Composition"],
+      },
+    ]}
+  />
+
+  <Collection
+    id="material-study"
+    archive="COLLECTION 003"
+    title="Material Studies"
+    description="An archive investigating how surface properties influence perception. These experiments explore roughness, reflection, translucency and texture to understand how materials communicate quality, realism and emotion across different products and environments."
+    experiments={[
+      {
+        number: "004",
+        category: "Geometry Studies",
+        title: "Villa - Architecture & Material",
+        image: [
+          "/images/lab/villa-material.webp",
+          "/images/lab/villa-node.webp",
+        ],
+        observation:
+          "Materials shape perception long before form is consciously understood.",
+        description:
+          "A material exploration examining how natural stone, wood, concrete and glass interact within a contemporary architectural environment. The study focuses on physically based materials, realistic surface response and subtle lighting to understand how carefully balanced material choices influence warmth, depth and architectural identity.",
+        date: "August 2025",
+        tags: [
+          "PBR",
+          "Architecture",
+          "Material Design",
+          "ArchViz",
+          "Realism",
+          "Surface Study",
+        ],
+      },
+    ]}
+  />
+
+  <Collection
+    id="motion-study"
+    archive="COLLECTION 004"
+    title="Motion Studies"
+    description="Experiments exploring the relationship between complex geometry, topology and precision modeling. Each study investigates how intricate forms, structural logic and surface continuity influence both visual complexity and manufacturable design."
+    experiments={[
+      {
+        number: "005",
+        category: "Geometry Studies",
+        title: "Organic Lattice",
+        image: ["/videos/lab/glow.webm"],
+        observation:
+          "Complexity becomes understandable when structure gives chaos a framework.",
+        description:
+          "An exploration of the relationship between organic form and geometric precision. A free-flowing volumetric mass is constrained within a rigid lattice, investigating how mathematical systems can coexist with unpredictable natural geometry. The study examines contrast, spatial tension and the visual dialogue between order and irregularity.",
+        date: "May 2025",
+        tags: [
+          "Geometry",
+          "Procedural",
+          "Topology",
+          "Organic Forms",
+          "Wireframe",
+          "Experimental",
+        ],
+      },
+
+      {
+        number: "006",
+        category: "Animation",
+        title: "Jellyfish",
+        image: ["/videos/lab/jellyfish.webm"],
+        observation:
+          "Motion transforms geometry from an object into a living experience.",
+        description:
+          "A procedural animation study exploring the relationship between organic movement and geometric form. Inspired by the rhythmic motion of a jellyfish, the experiment investigates how timing, deformation and fluid animation principles can create the illusion of life within a mathematically constructed structure. The study emphasizes natural motion, visual rhythm and the emotional qualities of animated geometry.",
+        date: "September 2024",
+        tags: [
+          "Animation",
+          "Procedural",
+          "Geometry",
+          "Organic Motion",
+          "Simulation",
+          "Motion Design",
+        ],
+      },
+    ]}
+  />
+
+  <Collection
+    id="failed-experiments"
+    archive="COLLECTION 005"
+    title="Failures & Lessons"
+    description="Some experiments fail.
+
+    Some experiments succeed.
+
+    That is the point.
+
+    The LAB is not a collection of finished work. It is where ideas are tested before they become work worth showing.
+
+    Some experiments looked better than they worked.
+
+    Some solved the wrong problem.
+
+    Some were technically interesting but conceptually empty.
+
+    They still taught something."
+    experiments={[
+      {
+        number: "001",
+        category: "Failures & Lessons",
+        title: "BEAUTIFUL, BUT USELESS",
+        image: ["/images/lab/useless.webp"],
+        observation:
+          "An interface can be visually convincing and still fail to communicate.",
+        description:
+          " Lesson:  A strong aesthetic cannot compensate for a weak idea.",
+        date: "",
+        tags: ["Failure", "Lesson", "Aesthetics"],
+      },
+
+      {
+        number: "002",
+        category: "Failures & Lessons",
+        title: "TOO MUCH",
+        image: ["/images/lab/too-much.webp"],
+        observation:
+          "More motion. More detail. More interaction. More possibilities.",
+        description:
+          "At some point, the work stopped becoming richer and started becoming louder.\n Lesson: Restraint is a design decision, not an absence of ideas.",
+        date: "",
+        tags: ["Overdesign", "Cluttering", "Chaotic Attention"],
+      },
+
+      {
+        number: "003",
+        category: "Failures & Lessons",
+        title: "THE TECHNIQUE BECAME THE IDEA",
+        image: ["/images/lab/technique.webp"],
+        observation:
+          "Sometimes the experiment starts with 'Can I make this?' instead of 'Should this exist?'",
+        description:
+          "The result may demonstrate technical ability without saying anything meaningful.\n Lesson: Technology should extend an idea, not replace one.",
+        date: "",
+        tags: [
+          "Technique Over Concept",
+          "Idea Execution",
+          "Possibilities vs. Purpose",
+        ],
+      },
+
+      {
+        number: "004",
+        category: "Failures & Lessons",
+        title: "OVERDESIGNED",
+        image: ["/images/lab/overdesign.webp"],
+        observation:
+          "There have been experiments where every element wanted attention.",
+        description:
+          "Nothing was technically wrong.\n Everything was simply trying too hard.\n Lesson: Hierarchy matters more than decoration.",
+        date: "",
+        tags: ["Hierarchy", "Overdesign", "Decoration vs. Function"],
+      },
+
+      {
+        number: "005",
+        category: "Failures & Lessons",
+        title: "WORKING ≠ WORKING WELL",
+        image: ["/images/lab/working.webp"],
+        observation:
+          "Something can function exactly as intended and still feel wrong.",
+        description:
+          "These are often the most useful failures because they force the question beyond 'Does it work?'\n Lesson: The better question is: 'Does it deserve to exist this way?'",
+        date: "",
+        tags: ["Functional", "Execution Quality", "Intention vs. Experience"],
+      },
+
+      {
+        number: "",
+        category: "Failures & Lessons",
+        title: "CONCLUSION",
+        image: ["/images/lab/conclusion.webp"],
+        observation:
+          "The failures and lessons stay in the LAB because they are part of the practice.",
+        description: "",
+        date: "",
+        tags: [],
+      },
+    ]}
+  />
+
+  <CTA />
+</main>
+
+<Footer />

@@ -1,0 +1,46 @@
+.contactInfo{
+
+width:min(40000px,85vw);
+
+margin:auto;
+
+background:#0C0D0D;
+
+padding:180px 100px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+display:grid;
+
+align-items:center;
+
+gap:48px;
+
+}
+
+.contactInfo p{
+
+font-family:"IBM Plex Mono";
+
+letter-spacing:.2em;
+
+font-size:.8rem;
+
+color:#B89C63;
+
+margin-bottom:24px;
+
+}
+
+.contactInfo a,
+.contactInfo span{
+
+font-size:1.15rem;
+
+color:white;
+
+text-decoration:none;
+
+}

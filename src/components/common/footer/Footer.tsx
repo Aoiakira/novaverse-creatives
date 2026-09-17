@@ -1,0 +1,106 @@
+import "./Footer.css";
+
+const navigation = [
+  { title: "ARCHIVE", href: "/work" },
+  { title: "ABOUT", href: "/about" },
+  { title: "CAPABILITIES", href: "/capabilities" },
+  { title: "METHOD", href: "/method" },
+  { title: "LAB", href: "/lab" },
+  { title: "CONTACT", href: "/contact" },
+];
+
+const socials = [
+  {
+    title: "LINKEDIN",
+    href: "https://www.linkedin.com/in/arushi-jain-b73600169/",
+  },
+  {
+    title: "X",
+    href: "https://x.com/novaverse_crtvs",
+  },
+  {
+    title: "INSTAGRAM",
+    href: "https://www.instagram.com/novaversecreatives/",
+  },
+];
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+
+      <div className="footerContainer">
+
+        <div className="footerTop">
+
+          <p className="footerLabel">
+            NOVAVERSE
+          </p>
+
+          <h2 className="footerTitle">
+            WHERE VISION BECOMES EXPERIENCE
+          </h2>
+
+          <p className="footerDescription">
+            Independent design atelier creating digital products,
+            immersive experiences and spatial visualization.
+          </p>
+
+        </div>
+
+        <div className="footerDivider" />
+
+        <div className="footerMiddle">
+
+          <nav className="footerNav">
+
+            {navigation.map((item) => (
+
+              <a
+                key={item.title}
+                href={item.href}
+              >
+                {item.title}
+              </a>
+
+            ))}
+
+          </nav>
+
+          <nav className="footerSocials">
+
+            {socials.map((item) => (
+
+              <a
+                key={item.title}
+                href={item.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {item.title}
+              </a>
+
+            ))}
+
+            <a href="mailto:novaversecreatives@gmail.com">
+              EMAIL
+            </a>
+
+          </nav>
+
+        </div>
+
+        <div className="footerDivider" />
+
+        <div className="footerBottom">
+
+          <p>© 2026 NOVAVERSE</p>
+
+          <p>DESIGNED & DEVELOPED BY AKIRA</p>
+
+        </div>
+
+      </div>
+
+    </footer>
+  );
+}

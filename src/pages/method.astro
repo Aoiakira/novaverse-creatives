@@ -1,0 +1,62 @@
+---
+import { exhibits } from "../lib/exhibits";
+import Navbar from "../components/common/Navbar";
+import Hero from "../components/method/Hero/Hero";
+import Premise from "../components/method/Premise/Premise";
+import MethodStep from "../components/method/MethodStep/MethodStep";
+import CTA from "../components/method/CTA/CTA";
+import Footer from "../components/common/footer/Footer";
+---
+
+<Navbar client:load />
+<main>
+  <Hero client:load />
+
+  <Premise />
+
+  <MethodStep
+    number="01"
+    title="Observe"
+    image="/images/method/observe.webp"
+    quote="The best solutions begin with listening."
+    description="Every project begins by understanding people, context and objectives. Before sketches or software, there is observation."
+  />
+
+  <MethodStep
+    reverse
+    number="02"
+    title="Understand"
+    image="/images/method/understand.webp"
+    quote="Insights are discovered, not assumed."
+    description="Research reveals patterns, opportunities and constraints that shape every decision. Understanding transforms information into direction."
+  />
+
+  <MethodStep
+    number="03"
+    title="Build"
+    image="/images/method/build.webp"
+    quote="Ideas become tangible through making."
+    description="Concepts evolve into interfaces, visual systems and immersive experiences through iterative design, prototyping and experimentation."
+  />
+
+  <MethodStep
+    reverse
+    number="04"
+    title="Refine"
+    image="/images/method/refine.webp"
+    quote="The final ten percent creates the first impression."
+    description="Details are reviewed, tested and refined until every interaction, proportion and transition feels intentional."
+  />
+
+  <MethodStep
+    number="05"
+    title="Deliver"
+    image="/images/method/deliver.webp"
+    quote="Design isn't finished until it's ready to be used."
+    description="Every deliverable is organized, documented and prepared for implementation, ensuring the work remains valuable beyond handoff."
+  />
+
+  <CTA />
+</main>
+
+<Footer />

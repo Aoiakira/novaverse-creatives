@@ -1,0 +1,29 @@
+---
+import { exhibits } from "../lib/exhibits";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Navbar from "../components/common/Navbar";
+
+import Hero from "../components/contact/Hero/Hero";
+import ConversationCards from "../components/contact/ConversationCards/ConversationCards";
+import ContactInfo from "../components/contact/ContactInfo/ContactInfo";
+import FAQ from "../components/contact/FAQ/FAQ";
+import Finale from "../components/contact/Finale/Finale";
+import Footer from "../components/common/footer/Footer";
+---
+
+  <Navbar client:load />
+
+  <main>
+    <Hero client:load />
+
+    <ConversationCards />
+
+    <ContactInfo />
+
+    <FAQ />
+
+    <Finale />
+    
+  </main>
+
+<Footer />
