@@ -22,7 +22,7 @@ novaversecreatives@gmail.com
 
 <p>LINKEDIN</p>
 
-<a href="https://www.linkedin.com/in/arushi-jain-b73600169/">
+<a href="https://www.linkedin.com/in/arushi-jain-akira/">
 
 Akira
 
@@ -34,9 +34,33 @@ Akira
 
 <p>INSTAGRAM</p>
 
-<a href="https://instagram.com/novaversecreatives">
+<a href="https://instagram.com/nv_skories">
 
-@novaversecreatives
+@nv_skories
+
+</a>
+
+</div>
+
+<div>
+
+<p>FACEBOOK</p>
+
+<a href="https://www.facebook.com/NVskories">
+
+@NV_skories
+
+</a>
+
+</div>
+
+<div>
+
+<p>YouTube</p>
+
+<a href="https://www.youtube.com/channel/UCUZR08bJ0DoiwQOFYQwnO1Q">
+
+@NV_skories
 
 </a>
 
@@ -46,9 +70,9 @@ Akira
 
 <p>X</p>
 
-<a href="https://x.com/novaverse_crtvs">
+<a href="https://x.com/NV_skories">
 
-@novaverse_crtvs
+@NV_skories
 
 </a>
 

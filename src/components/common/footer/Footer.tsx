@@ -12,15 +12,23 @@ const navigation = [
 const socials = [
   {
     title: "LINKEDIN",
-    href: "https://www.linkedin.com/in/arushi-jain-b73600169/",
+    href: "https://www.linkedin.com/in/arushi-jain-akira/",
   },
   {
     title: "X",
-    href: "https://x.com/novaverse_crtvs",
+    href: "https://x.com/NV_skories",
   },
   {
     title: "INSTAGRAM",
-    href: "https://www.instagram.com/novaversecreatives/",
+    href: "https://www.instagram.com/nv_skories/",
+  },
+  {
+    title: "FACEBOOK",
+    href: "https://www.facebook.com/NVskories",
+  },
+  {
+    title: "YOUTUBE",
+    href: "https://www.youtube.com/channel/UCUZR08bJ0DoiwQOFYQwnO1Q",
   },
 ];
 
