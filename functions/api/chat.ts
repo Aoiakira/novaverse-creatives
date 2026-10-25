@@ -1,4 +1,5 @@
 
+
 interface Env {
   AI: {
     run: (
@@ -6,9 +7,15 @@ interface Env {
       input: Record<string, unknown>
     ) => Promise<{
       response?: string;
+      choices?: Array<{
+        message?: {
+          content?: string;
+        };
+      }>;
     }>;
   };
 }
+
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -95,10 +102,20 @@ export const onRequestPost = async ({
 
     console.log("NOVA AI result:", JSON.stringify(result));
 
-    return Response.json({
-      reply: result.response ??
-        "I couldn't form a reply just now. Please try again.",
-    });
+    
+const reply =
+  result.response ??
+  result.choices?.[0]?.message?.content;
+
+console.log("NOVA extracted reply:", reply);
+
+return Response.json({
+  reply:
+    typeof reply === "string" && reply.trim()
+      ? reply
+      : "I couldn't form a reply just now. Please try again.",
+});
+
   } catch (error) {
     console.error("NOVA chat error:", error);
 
