@@ -83,49 +83,53 @@ export const onRequestPost = async ({
       );
     }
 
-    const result = await env.AI.run(
-      "@cf/google/gemma-4-26b-a4b-it",
-      {
-        messages: [
-          { role: "system", content: SYSTEM_PROMPT },
-          ...messages,
-        ],
-        max_tokens: 600,
-      }
-    );
+    
+const result = await env.AI.run(
+  "@cf/google/gemma-4-26b-a4b-it",
+  {
+    messages: [
+      { role: "system", content: SYSTEM_PROMPT },
+      ...messages,
+    ],
+
+    // Important: disable reasoning so NOVA returns a normal answer.
+    chat_template_kwargs: {
+      enable_thinking: false,
+    },
+
+    // Limit the length of the user-facing answer.
+    max_completion_tokens: 500,
+  }
+);
+
 
 
 console.log("NOVA AI result:", JSON.stringify(result));
 
-const responseText =
-  typeof result.response === "string" ? result.response : "";
 
-const choices = Array.isArray(result.choices)
-  ? result.choices as Array<{
-      message?: { content?: string };
-    }>
-  : [];
+const rawReply =
+  typeof result.response === "string"
+    ? result.response
+    : typeof result.choices?.[0]?.message?.content === "string"
+      ? result.choices[0].message.content
+      : "";
 
-const choiceText =
-  typeof choices[0]?.message?.content === "string"
-    ? choices[0].message.content
-    : "";
-
-const reply = (responseText || choiceText).trim();
+const reply = rawReply.trim();
 
 if (!reply) {
   console.error(
-    "NOVA returned no extractable text:",
+    "NOVA returned no user-facing text:",
     JSON.stringify(result)
   );
 
   return Response.json(
-    { error: "NOVA received an empty response. Please try again." },
+    { error: "NOVA could not generate a reply. Please try again." },
     { status: 502 }
   );
 }
 
 return Response.json({ reply });
+
 
 
   } catch (error) {
