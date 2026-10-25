@@ -91,7 +91,9 @@ export const onRequestPost = async ({
         ],
         max_tokens: 400,
       }
-    );
+    )
+
+    console.log("NOVA AI result:", JSON.stringify(result));
 
     return Response.json({
       reply: result.response ??
