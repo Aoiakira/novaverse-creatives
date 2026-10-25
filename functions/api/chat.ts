@@ -122,7 +122,14 @@ Use natural paragraphs. Use short lists when they improve clarity.
 Generally keep replies between 50 and 140 words, but use fewer words
 for simple questions and more when genuinely necessary.
 Finish the current thought before adding more detail.
-Do not force a follow-up question into every response.`
+Do not force a follow-up question into every response.
+
+- Default to 60–100 words. Use short paragraphs.
+- Answer the visitor's main question first.
+- Ask at most one focused follow-up question.
+- Avoid repeating the same service descriptions.
+- Do not claim the studio has a team unless that is confirmed.
+- When discussing a project, suggest a practical next step.`
 ;
 
 export const onRequestPost = async ({
