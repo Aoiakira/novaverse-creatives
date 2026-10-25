@@ -2,8 +2,8 @@
 import { exhibits } from "../lib/exhibits";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Navbar from "../components/common/Navbar";
-
 import Hero from "../components/contact/Hero/Hero";
+import ContactForm from "../components/contact/ContactForm/ContactForm";
 import ConversationCards from "../components/contact/ConversationCards/ConversationCards";
 import ContactInfo from "../components/contact/ContactInfo/ContactInfo";
 import FAQ from "../components/contact/FAQ/FAQ";
@@ -11,19 +11,20 @@ import Finale from "../components/contact/Finale/Finale";
 import Footer from "../components/common/footer/Footer";
 ---
 
-  <Navbar client:load />
+<Navbar client:load />
 
-  <main>
-    <Hero client:load />
+<main>
+  <Hero client:load />
 
-    <ConversationCards />
+  <ContactForm client:load />
 
-    <ContactInfo />
+  <ConversationCards />
 
-    <FAQ />
+  <ContactInfo />
 
-    <Finale />
-    
-  </main>
+  <FAQ />
+
+  <Finale />
+</main>
 
 <Footer />

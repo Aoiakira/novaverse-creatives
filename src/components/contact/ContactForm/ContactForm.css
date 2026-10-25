@@ -1,97 +1,380 @@
-.contactForm{
+/* NOVAVERSE CREATIVES — Contact / project inquiry form */
 
-    padding:180px 0;
+.contactForm {
+  --contact-bg: #0c0d0d;
+  --contact-panel: #111211;
+  --contact-ivory: #f4efe8;
+  --contact-muted: #a9a39a;
+  --contact-gold: #dac5a7;
+  --contact-line: rgba(244, 239, 232, 0.17);
+  --contact-line-strong: rgba(218, 197, 167, 0.68);
 
-    background:#0C0D0D;
-
+  padding: clamp(5rem, 11vw, 11.25rem) 0 clamp(3rem, 7vw, 6rem);
+  background: var(--contact-bg);
+  color: var(--contact-ivory);
 }
 
-.formContainer{
-
-    width:min(900px,90vw);
-
-    margin:auto;
-
-    color:#c7a66a;
-
+.contactForm *,
+.contactForm *::before,
+.contactForm *::after {
+  box-sizing: border-box;
 }
 
-.sectionLabel{
-
-    font-family:"IBM Plex Mono";
-    text-transform:uppercase;
-    letter-spacing:.22em;
-    color:var(--color-gold);
-
+.formContainer {
+  width: min(900px, calc(100% - 2.5rem));
+  margin-inline: auto;
 }
 
-form{
-
-    margin-top:80px;
-
+.contactIntro {
+  max-width: 690px;
 }
 
-label{
-
-    display:block;
-
-    margin-bottom:56px;
-
-    color:#F4EFE8;
-
-    font-size:1.25rem;
-
-    line-height:2;
-
+.sectionLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 0 clamp(2rem, 4vw, 3.25rem);
+  color: var(--contact-gold);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1.6;
+  text-transform: uppercase;
 }
 
-input,
-textarea{
-
-    width:100%;
-
-    margin-top:16px;
-
-    padding:18px 0;
-
-    background:none;
-
-    border:none;
-
-    border-bottom:1px solid rgba(255,255,255,.15);
-
-    color:white;
-
-    font-size:1rem;
-
-    outline:none;
-
+.sectionLabelMark {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border: 1px solid var(--contact-gold);
+  transform: rotate(45deg);
 }
 
-textarea{
-
-    resize:vertical;
-
+.contactTitle {
+  margin: 0;
+  color: var(--contact-ivory);
+  font-family: "Canela", "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3.4rem, 8vw, 6.8rem);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 0.94;
 }
 
-button{
+.contactTitle span {
+  color: var(--contact-gold);
+  font-style: italic;
+  font-weight: 400;
+}
 
-    margin-top:24px;
+.contactDescription {
+  max-width: 480px;
+  margin: 1.75rem 0 0;
+  color: var(--contact-muted);
+  font-size: clamp(0.95rem, 1.4vw, 1.05rem);
+  line-height: 1.85;
+}
 
-    background:none;
+.projectForm {
+  margin-top: clamp(3.5rem, 8vw, 6.5rem);
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--contact-line-strong);
+}
 
-    border:none;
+.formSectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: var(--contact-gold);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.13em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
 
-    color:#DAC5A7;
+.formSectionHeading span:last-child {
+  color: var(--contact-muted);
+  letter-spacing: 0.04em;
+  text-align: right;
+  text-transform: none;
+}
 
-    font-family:"IBM Plex Mono";
+.formSectionHeadingSpaced {
+  margin-top: clamp(3.5rem, 7vw, 5.5rem);
+}
 
-    text-transform:uppercase;
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.25rem, 4vw, 3rem);
+  row-gap: 2rem;
+}
 
-    letter-spacing:.18em;
+.contactForm .formField {
+  min-width: 0;
+  margin: 0;
+  color: var(--contact-ivory);
+  font-size: 1rem;
+  line-height: 1.5;
+}
 
-    cursor:pointer;
+.contactForm .formField label {
+  display: block;
+  margin: 0 0 0.55rem;
+  color: var(--contact-ivory);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
 
-    font-size:.8rem;
+.contactForm .formField label span {
+  color: var(--contact-gold);
+}
 
+.contactForm .formField input,
+.contactForm .formField textarea,
+.contactForm .formField select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0.95rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--contact-line);
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: var(--contact-ivory);
+  font: inherit;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.contactForm .formField input::placeholder,
+.contactForm .formField textarea::placeholder {
+  color: #77766f;
+  opacity: 1;
+}
+
+.contactForm .formField input:focus,
+.contactForm .formField textarea:focus,
+.contactForm .formField select:focus {
+  border-bottom-color: var(--contact-gold);
+}
+
+.contactForm .formField input:focus-visible,
+.contactForm .formField textarea:focus-visible,
+.contactForm .formField select:focus-visible {
+  outline: 2px solid rgba(218, 197, 167, 0.45);
+  outline-offset: 4px;
+}
+
+.contactForm .formField select {
+  color: var(--contact-ivory);
+  cursor: pointer;
+}
+
+.contactForm .formField select:invalid,
+.contactForm .formField select:has(option:checked[value=""]) {
+  color: #77766f;
+}
+
+.contactForm .formField select option {
+  background: #111211;
+  color: var(--contact-ivory);
+}
+
+.contactForm .formMessageField {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.contactForm .formField textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.fieldHint {
+  margin-top: 0.6rem;
+  color: var(--contact-muted);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+.formFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--contact-line);
+}
+
+.formPrivacyNote {
+  max-width: 290px;
+  margin: 0;
+  color: var(--contact-muted);
+  font-size: 0.76rem;
+  line-height: 1.7;
+}
+
+.contactForm .formSubmit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  min-width: 205px;
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--contact-line-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--contact-gold);
+  cursor: pointer;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-align: left;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.contactForm .formSubmit:hover:not(:disabled) {
+  border-color: var(--contact-gold);
+  background: var(--contact-gold);
+  color: var(--contact-bg);
+}
+
+.contactForm .formSubmit:focus-visible {
+  outline: 2px solid var(--contact-gold);
+  outline-offset: 4px;
+}
+
+.contactForm .formSubmit:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.submitArrow {
+  font-size: 1.1rem;
+  transition: transform 200ms ease;
+}
+
+.contactForm .formSubmit:hover:not(:disabled) .submitArrow {
+  transform: translate(2px, -2px);
+}
+
+.formFeedback {
+  min-height: 0;
+}
+
+.formSuccess,
+.formError {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--contact-line);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.formSuccess {
+  border-color: rgba(145, 178, 139, 0.5);
+  color: #c8ddc2;
+}
+
+.formError {
+  border-color: rgba(226, 137, 122, 0.5);
+  color: #f0b5a9;
+}
+
+.formHoneypot {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.contactClosing {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: clamp(4rem, 8vw, 7rem);
+  padding-top: 1rem;
+  border-top: 1px solid var(--contact-line);
+  color: var(--contact-muted);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .contactForm {
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+  }
+
+  .formContainer {
+    width: calc(100% - 2rem);
+  }
+
+  .contactTitle {
+    font-size: clamp(3.25rem, 15vw, 5rem);
+  }
+
+  .formSectionHeading {
+    align-items: flex-start;
+    font-size: 0.6rem;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    row-gap: 1.6rem;
+  }
+
+  .formSectionHeadingSpaced {
+    margin-top: 3.5rem;
+  }
+
+  .contactForm .formMessageField {
+    margin-top: 2.5rem;
+  }
+
+  .formFooter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .contactForm .formSubmit {
+    width: 100%;
+  }
+
+  .contactClosing {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactForm *,
+  .contactForm *::before,
+  .contactForm *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }

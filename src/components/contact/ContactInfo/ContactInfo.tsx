@@ -1,97 +1,82 @@
 import "./ContactInfo.css";
 
-export default function ContactInfo(){
+const contactLinks = [
+  {
+    label: "EMAIL",
+    value: "akira@novaversecreatives.com",
+    href: "mailto:akira@novaversecreatives.com",
+    external: false,
+    mark: "↗",
+  },
+  {
+    label: "LINKEDIN",
+    value: "Akira",
+    href: "https://www.linkedin.com/in/arushi-jain-akira/",
+    external: true,
+    mark: "↗",
+  },
+  {
+    label: "INSTAGRAM",
+    value: "@nv_skories",
+    href: "https://instagram.com/nv_skories",
+    external: true,
+    mark: "↗",
+  },
+  {
+    label: "FACEBOOK",
+    value: "@NV_skories",
+    href: "https://www.facebook.com/NVskories",
+    external: true,
+    mark: "↗",
+  },
+  {
+    label: "YOUTUBE",
+    value: "@NV_skories",
+    href: "https://www.youtube.com/channel/UCUZR08bJ0DoiwQOFYQwnO1Q",
+    external: true,
+    mark: "↗",
+  },
+  {
+    label: "X",
+    value: "@NV_skories",
+    href: "https://x.com/NV_skories",
+    external: true,
+    mark: "↗",
+  },
+];
 
-return(
+export default function ContactInfo() {
+  return (
+    <section className="contactInfo" aria-label="Contact and social links">
+      <div className="contactInfoGrid">
+        {contactLinks.map((item) => (
+          <a
+            className="contactInfoCard"
+            href={item.href}
+            key={item.label}
+            {...(item.external
+              ? { target: "_blank", rel: "noopener noreferrer" }
+              : {})}
+            aria-label={`${item.label}: ${item.value}`}
+          >
+            <span className="contactInfoCardTop">
+              <span className="contactInfoLabel">{item.label}</span>
+              <span className="contactInfoArrow" aria-hidden="true">
+                {item.mark}
+              </span>
+            </span>
+            <span className="contactInfoValue">{item.value}</span>
+          </a>
+        ))}
+      </div>
 
-<section className="contactInfo">
-
-<div>
-
-<p>EMAIL</p>
-
-<a href="mailto:novaversecreatives@gmail.com">
-
-novaversecreatives@gmail.com
-
-</a>
-
-</div>
-
-<div>
-
-<p>LINKEDIN</p>
-
-<a href="https://www.linkedin.com/in/arushi-jain-akira/">
-
-Akira
-
-</a>
-
-</div>
-
-<div>
-
-<p>INSTAGRAM</p>
-
-<a href="https://instagram.com/nv_skories">
-
-@nv_skories
-
-</a>
-
-</div>
-
-<div>
-
-<p>FACEBOOK</p>
-
-<a href="https://www.facebook.com/NVskories">
-
-@NV_skories
-
-</a>
-
-</div>
-
-<div>
-
-<p>YouTube</p>
-
-<a href="https://www.youtube.com/channel/UCUZR08bJ0DoiwQOFYQwnO1Q">
-
-@NV_skories
-
-</a>
-
-</div>
-
-<div>
-
-<p>X</p>
-
-<a href="https://x.com/NV_skories">
-
-@NV_skories
-
-</a>
-
-</div>
-
-<div>
-
-<p>LOCATION</p>
-
-<span>
-
-India
-
-</span>
-
-</div>
-
-</section>
-
-);
-
+      <div className="contactLocation">
+        <span className="contactLocationLabel">
+          <span className="contactLocationDot" aria-hidden="true" />
+          LOCATION
+        </span>
+        <span className="contactLocationValue">India</span>
+      </div>
+    </section>
+  );
 }
