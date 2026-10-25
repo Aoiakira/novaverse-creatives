@@ -32,7 +32,7 @@ description:
 
 button:"Let's Collaborate",
 
-href:"mailto:novaversecreatives@gmail.com"
+href:"mailto:akira@novaversecreatives.com"
 }
 
 ];

@@ -51,7 +51,7 @@ export default function CTA() {
 
                 <span>Where Vision Becomes Experience.</span>
 
-                <span>© 2026 NOVAVERSE</span>
+                <span>2026 NOVAVERSE</span>
 
             </footer>
 

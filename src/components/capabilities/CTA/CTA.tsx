@@ -34,8 +34,8 @@ export default function CTA() {
 
                 <nav className="ctaLinks">
 
-                    <a href="mailto:novaversecreatives@gmail.com">
-                        novaversecreatives@gmail.com
+                    <a href="mailto:akira@novaversecreatives.com">
+                        akira@novaversecreatives.com
                     </a>
 
                     <a
@@ -47,7 +47,7 @@ export default function CTA() {
                     </a>
 
                     <a
-                        href="https://www.instagram.com/novaversecreatives/"
+                        href="https://www.instagram.com/nv_skories/"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
@@ -55,7 +55,7 @@ export default function CTA() {
                     </a>
 
                     <a
-                        href="https://x.com/novaverse_crtvs"
+                        href="https://x.com/NV_skories"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
@@ -74,7 +74,7 @@ export default function CTA() {
                     Where Vision Becomes Experience.
                 </span>
 
-                <span>© 2026</span>
+                <span>2026</span>
 
             </footer>
 

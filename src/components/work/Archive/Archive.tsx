@@ -104,7 +104,7 @@ category:"Travel and Tourism UX",
 
 year:"2024",
 
-description:"A travel and tourism platform to find hidden gems of the loacation of tour/travel.",
+description:"A travel and tourism platform to find hidden gems of the location of tour/travel.",
 
 image:"/images/work/polaroid.webp",
 
