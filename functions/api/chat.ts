@@ -98,23 +98,23 @@ export const onRequestPost = async ({
         ],
         max_tokens: 400,
       }
-    )
+    );
 
-    console.log("NOVA AI result:", JSON.stringify(result));
+ 
+console.log("NOVA AI result:", JSON.stringify(result));
 
-    
 const reply =
-  result.response ??
-  result.choices?.[0]?.message?.content;
+  (typeof result.response === "string" && result.response.trim()) ||
+  (typeof result.choices?.[0]?.message?.content === "string" &&
+    result.choices[0].message.content.trim()) ||
+  "";
 
 console.log("NOVA extracted reply:", reply);
 
 return Response.json({
-  reply:
-    typeof reply === "string" && reply.trim()
-      ? reply
-      : "I couldn't form a reply just now. Please try again.",
+  reply: reply || "I couldn't form a reply just now. Please try again.",
 });
+
 
   } catch (error) {
     console.error("NOVA chat error:", error);
