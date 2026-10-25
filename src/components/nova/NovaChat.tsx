@@ -181,7 +181,18 @@ export default function NovaChat() {
                   <span className="nova-message-label">NOVA</span>
                 )}
 
-                <p>{message.content}</p>
+                <p className="nova-message-content">
+  {message.content
+    .replace(/\*\*(.*?)\*\*/g, "$1")
+    .replace(/^\s*[-*]\s+/gm, "• ")
+    .split("\n")
+    .map((line, lineIndex) => (
+      <span key={lineIndex}>
+        {line}
+        <br />
+      </span>
+    ))}
+</p>
               </div>
             ))}
 
