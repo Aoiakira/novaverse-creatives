@@ -48,7 +48,7 @@ title:"Luminance",
 
 category:"Luxury Product Visualization",
 
-year:"2026",
+year:"2025",
 
 description:"Luxury skincare visualization exploring cinematic lighting and material realism.",
 

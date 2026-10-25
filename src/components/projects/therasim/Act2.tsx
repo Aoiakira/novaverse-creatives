@@ -209,7 +209,7 @@ items={[
   <section className="overview-block">
 
       <span className="overview-label">
-        02. Solution
+        02. Solution - Intended Outcome
       </span>
 
       <p>TheraSim is a generative simulation for students of psychology that has the intelligence to simulate all possible patients at random for their practice sessions so that they can gain real experience about the theory they study.

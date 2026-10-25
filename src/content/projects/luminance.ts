@@ -10,7 +10,7 @@ export const luminance: Exhibit = {
 
   category: "Product Visualization",
 
-  year: 2026,
+  year: 2025,
 
   descriptions: {
 
