@@ -5,7 +5,14 @@ interface Env {
     run: (
       model: string,
       input: Record<string, unknown>
-    ) => Promise<Record<string, unknown>>;
+    ) => Promise<{
+      response?: string;
+      choices?: Array<{
+        message?: {
+          content?: string;
+        };
+      }>;
+    }>;
   };
 }
 
@@ -107,11 +114,22 @@ const result = await env.AI.run(
 console.log("NOVA AI result:", JSON.stringify(result));
 
 
+type AIResult = {
+  response?: string;
+  choices?: Array<{
+    message?: {
+      content?: string;
+    };
+  }>;
+};
+
+const aiResult = result as AIResult;
+
 const rawReply =
-  typeof result.response === "string"
-    ? result.response
-    : typeof result.choices?.[0]?.message?.content === "string"
-      ? result.choices[0].message.content
+  typeof aiResult.response === "string"
+    ? aiResult.response
+    : typeof aiResult.choices?.[0]?.message?.content === "string"
+      ? aiResult.choices[0].message.content
       : "";
 
 const reply = rawReply.trim();
