@@ -13,8 +13,7 @@ export default function ContactForm() {
     event.preventDefault();
 
     if (
-      !WEB3FORMS_ACCESS_KEY ||
-      WEB3FORMS_ACCESS_KEY === "91615748-45a5-41ac-bcc1-7167f80fb746"
+      !WEB3FORMS_ACCESS_KEY
     ) {
       setStatus("error");
       setErrorMessage(
