@@ -89,7 +89,7 @@ export default function Footer() {
 
             ))}
 
-            <a href="mailto:novaversecreatives@gmail.com">
+            <a href="mailto:akira@novaversecreatives.com">
               EMAIL
             </a>
 
@@ -101,7 +101,7 @@ export default function Footer() {
 
         <div className="footerBottom">
 
-          <p>© 2026 NOVAVERSE</p>
+          <p>2026 NOVAVERSE</p>
 
           <p>DESIGNED & DEVELOPED BY AKIRA</p>
 
