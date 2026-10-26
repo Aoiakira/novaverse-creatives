@@ -8,13 +8,15 @@ import ArchiveNavigator from "../components/work/ArchiveNavigator/ArchiveNavigat
 import ArchiveStats from "../components/work/ArchiveStats/ArchiveStats";
 import Archive from "../components/work/Archive/Archive";
 import CTA from "../components/work/CTA/CTA";
+
+import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
 ---
 
+<GoogleAnalytics />
 <BaseLayout title="Archive | Novaverse">
   <Navbar client:load />
 
   <main>
-
     <Hero client:load />
 
     <ArchiveNavigator />
@@ -24,7 +26,5 @@ import CTA from "../components/work/CTA/CTA";
     <ArchiveStats />
 
     <CTA />
-
   </main>
-  
 </BaseLayout>

@@ -52,6 +52,7 @@ import ExplorationsBR from "../../components/projects/bsnl-redesign/Explorations
 import VisualsBR from "../../components/projects/bsnl-redesign/Visuals";
 import ReflectionBR from "../../components/projects/bsnl-redesign/Reflection";
 import HiddenPolaroid from "../../components/projects/hidden-polaroid/HiddenPolaroid";
+import GoogleAnalytics from "../../components/common/GoogleAnalytics.astro";
 
 import { exhibits } from "../../lib/exhibits";
 import InvestigationBR from "../../components/projects/bsnl-redesign/Investigation";
@@ -67,7 +68,7 @@ const { exhibit } = Astro.props;
 const nextProject = getNextProject(exhibit.slug);
 const project = getProject(exhibit.slug);
 ---
-
+<GoogleAnalytics />
 <Navbar client:load />
 <Layout title={exhibit.title}>
   <ExhibitionHero exhibit={exhibit} />
