@@ -9,25 +9,25 @@ import Disciplines from "../components/about/Disciplines/Disciplines";
 import Studio from "../components/about/Studio/Studio";
 import CTA from "../components/about/CTA/CTA";
 import Footer from "../components/common/footer/Footer";
+import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
 ---
 
+<GoogleAnalytics />
+<Navbar client:load />
+<main>
+  <Hero client:load />
 
-  <Navbar client:load />
-  <main>
-    <Hero client:load />
+  <Curator />
 
-    <Curator />
+  <Philosophy />
 
-    <Philosophy />
+  <Journey />
 
-    <Journey />
+  <Disciplines />
 
-    <Disciplines />
+  <Studio />
 
-    <Studio />
+  <CTA />
+</main>
 
-    <CTA />
-  </main>
-  
-  <Footer />
-
+<Footer />
