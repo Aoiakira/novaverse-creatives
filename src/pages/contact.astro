@@ -1,6 +1,7 @@
 ---
 import { exhibits } from "../lib/exhibits";
-import BaseLayout from "../layouts/BaseLayout.astro";
+/*import BaseLayout from "../layouts/BaseLayout.astro";*/
+import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
 import Navbar from "../components/common/Navbar";
 import Hero from "../components/contact/Hero/Hero";
 import ContactForm from "../components/contact/ContactForm/ContactForm";
@@ -11,6 +12,7 @@ import Finale from "../components/contact/Finale/Finale";
 import Footer from "../components/common/footer/Footer";
 ---
 
+<GoogleAnalytics />
 <Navbar client:load />
 
 <main>
