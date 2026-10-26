@@ -43,9 +43,20 @@ export default function ContactForm() {
       const result = await response.json();
 
       if (response.ok && result.success) {
-        setStatus("success");
-        form.reset();
-      } else {
+  setStatus("success");
+
+  const gtag = (
+    window as Window & {
+      gtag?: (...args: any[]) => void;
+    }
+  ).gtag;
+
+  gtag?.("event", "form_submit_success", {
+    form_name: "project_enquiry",
+  });
+
+  form.reset();
+} else {
         setStatus("error");
         setErrorMessage(
           result.message ||
