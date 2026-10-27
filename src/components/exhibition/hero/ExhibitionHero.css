@@ -107,3 +107,115 @@
     font-size:1.05rem;
 
 }
+
+
+/* ---------- Shared project hero: responsive ---------- */
+
+.exhibit-hero,
+.hero-header {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .exhibit-hero {
+    width: 90%;
+    padding-top: 6rem;
+    padding-bottom: 4rem;
+  }
+
+  .hero-back {
+    margin-bottom: 3rem;
+    font-size: 0.8rem;
+  }
+
+  .hero-id {
+    font-size: 0.72rem;
+    margin-bottom: 1rem;
+    letter-spacing: 0.18em;
+  }
+
+  .hero-header h1 {
+    font-size: clamp(2.6rem, 7vw, 4.5rem);
+    line-height: 1.05;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-meta {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-header p {
+    font-size: 0.98rem;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 600px) {
+  .exhibit-hero {
+    width: 90%;
+    padding-top: 5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-back {
+    margin-bottom: 2.5rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-id {
+    font-size: 0.66rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-header {
+    text-align: left;
+  }
+
+  .hero-header h1 {
+    font-size: clamp(2.25rem, 9vw, 3.4rem);
+    line-height: 1.08;
+  }
+
+  .hero-meta {
+    justify-content: flex-start;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+    margin-bottom: 1.2rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-header p {
+    width: 100%;
+    margin-inline: 0;
+    font-size: 0.92rem;
+    line-height: 1.75;
+  }
+}
+
+@media (max-width: 380px) {
+  .exhibit-hero {
+    width: 92%;
+    padding-top: 4.5rem;
+  }
+
+  .hero-back {
+    margin-bottom: 2rem;
+  }
+
+  .hero-header h1 {
+    font-size: 2.15rem;
+  }
+
+  .hero-header p {
+    font-size: 0.88rem;
+  }
+}

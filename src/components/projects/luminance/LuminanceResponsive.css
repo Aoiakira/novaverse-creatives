@@ -1,0 +1,172 @@
+
+/* =========================================
+   LUMINANCE PROJECT
+   Responsive overrides
+   Load after LightingStudy.css and
+   BrandEvolution.css
+========================================= */
+
+/* ---------- Shared safeguards ---------- */
+
+.lighting-grid,
+.brand-grid {
+  width: 100%;
+  min-width: 0;
+}
+
+.lighting-card,
+.brand-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.lighting-card img,
+.brand-card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.lighting-card h3,
+.lighting-card p,
+.brand-card h3,
+.brand-card p {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .lighting-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .brand-card h3 {
+    font-size: 1.75rem;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .lighting-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .lighting-card span,
+  .brand-number {
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+  }
+
+  .lighting-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .brand-card h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .lighting-grid,
+  .brand-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.75rem;
+    margin-top: 2.5rem;
+  }
+
+  .lighting-card img,
+  .brand-card img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .lighting-card span {
+    margin-top: 0.85rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+  }
+
+  .lighting-card h3 {
+    margin: 0.5rem 0;
+    font-size: 1.35rem;
+  }
+
+  .lighting-card p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .brand-number {
+    margin-top: 1.25rem;
+    font-size: 0.67rem;
+    letter-spacing: 0.25em;
+  }
+
+  .brand-card h3 {
+    margin: 0.5rem 0 0.75rem;
+    font-size: 1.65rem;
+  }
+
+  .brand-card p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .lighting-grid,
+  .brand-grid {
+    gap: 2.25rem;
+    margin-top: 2rem;
+  }
+
+  .lighting-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .brand-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .lighting-card p,
+  .brand-card p {
+    font-size: 0.9rem;
+  }
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .lighting-card,
+  .lighting-card *,
+  .brand-card,
+  .brand-card * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,516 @@
+
+/* =====================================================
+   NOVAVERSE CREATIVES — LAB PAGE RESPONSIVE OVERRIDES
+   Load after all five original Lab stylesheets.
+   ===================================================== */
+
+/* ---------- Shared safeguards ---------- */
+
+.labHero,
+.labHero__container,
+.labNavigator,
+.labNavigator__container,
+.collection,
+.collectionHeader,
+.experimentCard,
+.labCTA,
+.labCTAContainer {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.labHero *,
+.labNavigator *,
+.collection *,
+.experimentCard *,
+.labCTA * {
+  box-sizing: border-box;
+}
+
+.labHero img,
+.experimentCard img,
+.experimentCard video {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Large laptops ---------- */
+
+@media (max-width: 1200px) {
+  .labHero__container {
+    width: 92%;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  .labHero h1 {
+    font-size: clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .labHero__blueprint {
+    width: 700px;
+    right: -15%;
+  }
+
+  .labNavigator {
+    padding-block: 9rem;
+  }
+
+  .collection {
+    padding-block: 9rem;
+  }
+
+  .collectionHeader {
+    width: 90%;
+    margin-bottom: 6rem;
+  }
+
+  .experimentCard {
+    width: 92%;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 3rem;
+    margin-block: 8rem;
+  }
+
+  .experimentCard h2 {
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
+  }
+
+  .experimentCard blockquote {
+    font-size: 1.3rem;
+  }
+
+  .labCTA {
+    padding-block: 10rem;
+  }
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 1000px) {
+  .labHero {
+    min-height: auto;
+    padding-block: 9rem 6rem;
+  }
+
+  .labHero__container {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .labHero__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem 2.5rem;
+  }
+
+  .metaItem {
+    min-width: 100px;
+  }
+
+  .labHero__content {
+    max-width: 750px;
+  }
+
+  .labHero h1 {
+    font-size: clamp(4rem, 9vw, 6.5rem);
+    line-height: 0.98;
+    overflow-wrap: anywhere;
+  }
+
+  .sectionLabel {
+    font-size: 0.7rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .labHero__content p:last-child {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .labHero__blueprint {
+    width: 600px;
+    right: -20%;
+    opacity: 0.09;
+  }
+
+  .scrollHint {
+    position: static;
+    transform: none;
+    margin-top: 3rem;
+  }
+
+  .labNavigator {
+    padding-block: 7rem;
+  }
+
+  .labNavigator__container {
+    width: 90%;
+  }
+
+  .labNavigator nav {
+    margin-top: 3.5rem;
+  }
+
+  .labNavItem {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 1rem;
+    padding-block: 1.75rem;
+  }
+
+  .labNavItem h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    overflow-wrap: anywhere;
+  }
+
+  .collection {
+    padding-block: 7rem;
+  }
+
+  .collectionHeader {
+    width: 90%;
+    margin-bottom: 4.5rem;
+  }
+
+  .collection h2 {
+    font-size: clamp(2.8rem, 7vw, 4.5rem);
+  }
+
+  .collection p {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .experimentCard {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    margin-block: 5rem;
+  }
+
+  .experimentCard__image {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .experimentCard__image img,
+  .experimentCard__image video {
+    width: 100%;
+    height: auto;
+  }
+
+  .experimentCard h2 {
+    font-size: clamp(2.7rem, 6vw, 4rem);
+  }
+
+  .experimentCard blockquote {
+    font-size: 1.25rem;
+  }
+
+  .experimentFooter {
+    margin-top: 2rem;
+  }
+
+  .labCTA {
+    padding-block: 8rem;
+  }
+
+  .labCTAContainer {
+    width: 90%;
+  }
+
+  .labCTA h2 {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .labCTAButton {
+    margin-top: 3rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .labHero {
+    padding: 7rem 0 4rem;
+  }
+
+  .labHero__container {
+    width: calc(100% - 2.5rem);
+    gap: 2.5rem;
+  }
+
+  .labHero__meta {
+    gap: 1.25rem 1.5rem;
+  }
+
+  .metaItem {
+    min-width: 0;
+    flex: 1 1 120px;
+  }
+
+  .metaItem span {
+    font-size: 0.62rem;
+    letter-spacing: 0.13em;
+    line-height: 1.7;
+  }
+
+  .metaItem p {
+    font-size: 0.75rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .labHero h1 {
+    font-size: clamp(3.1rem, 13vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin-block: 1.25rem;
+  }
+
+  .sectionLabel {
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .labHero__content p:last-child {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .labHero__blueprint {
+    width: 440px;
+    max-width: none;
+    right: -45%;
+    top: 30%;
+    opacity: 0.06;
+  }
+
+  .scrollHint {
+    margin-top: 2.5rem;
+    gap: 0.6rem;
+  }
+
+  .scrollHint span {
+    height: 40px;
+  }
+
+  .scrollHint p {
+    font-size: 0.65rem;
+    letter-spacing: 0.13em;
+  }
+
+  .labNavigator {
+    padding: 5rem 0;
+  }
+
+  .labNavigator__container {
+    width: calc(100% - 2.5rem);
+  }
+
+  .labNavigator__container p {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+  }
+
+  .labNavigator nav {
+    margin-top: 2.5rem;
+  }
+
+  .labNavItem {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    padding-block: 1.5rem;
+  }
+
+  .labNavItem span {
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+  }
+
+  .labNavItem h2 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.08;
+  }
+
+  .labNavItem:hover h2 {
+    transform: translateX(6px);
+  }
+
+  .collection {
+    padding: 5rem 0;
+  }
+
+  .collectionHeader {
+    width: calc(100% - 2.5rem);
+    margin-bottom: 3rem;
+  }
+
+  .collectionArchive {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+  }
+
+  .collection h2 {
+    font-size: clamp(2.5rem, 10vw, 3.8rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .collection p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .experimentCard {
+    width: calc(100% - 2.5rem);
+    margin-block: 3.5rem;
+    gap: 1.75rem;
+  }
+
+  .experimentMeta {
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .experimentCard h2 {
+    font-size: clamp(2.5rem, 10vw, 3.7rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.25rem;
+    overflow-wrap: anywhere;
+  }
+
+  .experimentCard blockquote {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .experimentDescription {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .experimentFooter {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.75rem;
+  }
+
+  .experimentFooter > span {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    line-height: 1.8;
+  }
+
+  .tags {
+    gap: 0.5rem;
+  }
+
+  .tags span {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.72rem;
+    overflow-wrap: anywhere;
+  }
+
+  .labCTA {
+    padding: 6rem 0;
+  }
+
+  .labCTAContainer {
+    width: calc(100% - 2.5rem);
+  }
+
+  .archiveNumber {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .labCTA h2 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin-bottom: 1.5rem;
+    overflow-wrap: anywhere;
+  }
+
+  .labCTA p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .labCTAButton {
+    margin-top: 2.5rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .labHero__container,
+  .labNavigator__container,
+  .collectionHeader,
+  .experimentCard,
+  .labCTAContainer {
+    width: calc(100% - 2rem);
+  }
+
+  .labHero h1 {
+    font-size: clamp(2.8rem, 12.5vw, 3.5rem);
+  }
+
+  .labHero__meta {
+    gap: 1rem;
+  }
+
+  .metaItem {
+    flex-basis: 100px;
+  }
+
+  .labNavItem h2 {
+    font-size: 2rem;
+  }
+
+  .collection h2,
+  .experimentCard h2 {
+    font-size: clamp(2.3rem, 10vw, 3rem);
+  }
+
+  .experimentCard blockquote {
+    font-size: 1rem;
+  }
+
+  .labCTA h2 {
+    font-size: clamp(2.7rem, 11vw, 3.4rem);
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .labHero *,
+  .labNavigator *,
+  .collection *,
+  .experimentCard *,
+  .labCTA * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

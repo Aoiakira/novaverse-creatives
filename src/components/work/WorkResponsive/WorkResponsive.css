@@ -1,0 +1,566 @@
+
+/* =========================================
+   NOVAVERSE CREATIVES
+   WORK PAGE — RESPONSIVE OVERRIDES
+   ========================================= */
+
+/* ---------- Large laptops ---------- */
+
+@media (max-width: 1200px) {
+    .workHero__Container {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 4rem;
+        width: 90vw;
+    }
+
+    .workHero__blueprint {
+        width: 700px;
+        right: -18%;
+        opacity: 0.12;
+    }
+
+    .archiveContainer {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4rem;
+    }
+
+    .preview {
+        display: none;
+    }
+
+    .archiveSectionHeader,
+    .navigatorContainer,
+    .statsContainer {
+        width: 90vw;
+    }
+
+    .projectRow {
+        padding: 3.5rem 0;
+    }
+
+    .archive,
+    .archiveNavigator,
+    .archiveSection {
+        padding: 8rem 0;
+    }
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 900px) {
+    .workHero {
+        min-height: auto;
+        padding: 10rem 0 7rem;
+    }
+
+    .workHero__Container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3rem;
+        margin-top: 0;
+        width: 88vw;
+    }
+
+    .workHero__meta {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 1.5rem 3rem;
+    }
+
+    .metaItem {
+        min-width: 120px;
+    }
+
+    .workHero__content {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .workHero h1 {
+        font-size: clamp(3.8rem, 10vw, 6.5rem);
+        overflow-wrap: anywhere;
+    }
+
+    .sectionLabel {
+        margin-bottom: 1.5rem;
+    }
+
+    .heroDescription {
+        margin-top: 2rem;
+        max-width: 620px;
+        line-height: 1.8;
+    }
+
+    .workHero__blueprint {
+        width: 620px;
+        right: -30%;
+        opacity: 0.08;
+    }
+
+    .scrollHint {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 3rem auto 0;
+    }
+
+    .archive,
+    .archiveNavigator,
+    .archiveSection {
+        padding: 6rem 0;
+    }
+
+    .archiveContainer {
+        width: 88vw;
+    }
+
+    .archiveSectionHeader {
+        margin-bottom: 3rem;
+    }
+
+    .archiveSectionHeader h2 {
+        font-size: clamp(3rem, 7vw, 4.5rem);
+    }
+
+    .navigatorHeader {
+        margin-bottom: 2.5rem;
+    }
+
+    .navigatorLinks {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .navigatorLinks a {
+        gap: 1.5rem;
+        padding: 1.75rem 0;
+    }
+
+    .navigatorLinks h3 {
+        font-size: clamp(1.6rem, 4vw, 2rem);
+    }
+
+    .projectRow {
+        padding: 3rem 0;
+    }
+
+    .projectRow h2 {
+        font-size: clamp(2.8rem, 6.5vw, 4rem);
+        line-height: 0.98;
+        overflow-wrap: anywhere;
+    }
+
+    .projectRow p {
+        max-width: 620px;
+        line-height: 1.8;
+    }
+
+    .statsContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stat {
+        padding: 3rem 1rem;
+    }
+
+    .stat:nth-child(2) {
+        border-right: none;
+    }
+
+    .stat:nth-child(3),
+    .stat:nth-child(4) {
+        border-bottom: none;
+    }
+
+    .stat h2 {
+        font-size: clamp(2.8rem, 6vw, 3.6rem);
+    }
+
+    .archiveStats {
+        padding: 5rem 0;
+    }
+
+    .workCTA {
+        padding: 8rem 0;
+    }
+
+    .workCTAContainer {
+        width: 88vw;
+    }
+
+    .workCTA h2 {
+        font-size: clamp(3.5rem, 8vw, 5.5rem);
+    }
+
+    .workCTA p {
+        margin-top: 2rem;
+        line-height: 1.8;
+    }
+
+    .ctaActions {
+        margin-top: 3.5rem;
+        gap: 1.25rem;
+    }
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 640px) {
+    .workHero {
+        padding: 8rem 0 4rem;
+    }
+
+    .workHero__Container {
+        width: 88vw;
+        gap: 2.5rem;
+    }
+
+    .workHero__meta {
+        gap: 1.5rem 1.75rem;
+    }
+
+    .metaItem {
+        min-width: 0;
+        flex: 1 1 110px;
+    }
+
+    .metaItem span {
+        font-size: 0.65rem;
+        letter-spacing: 0.14em;
+    }
+
+    .metaItem p {
+        font-size: 0.75rem;
+        overflow-wrap: anywhere;
+    }
+
+    .sectionLabel {
+        font-size: 0.68rem;
+        letter-spacing: 0.16em;
+        line-height: 1.8;
+    }
+
+    .workHero h1 {
+        font-size: clamp(3rem, 13vw, 5rem);
+        line-height: 0.98;
+    }
+
+    .heroDescription {
+        margin-top: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.75;
+    }
+
+    .workHero__blueprint {
+        width: 480px;
+        right: -55%;
+        opacity: 0.06;
+    }
+
+    .scrollHint {
+        margin-top: 2.5rem;
+        gap: 0.6rem;
+    }
+
+    .scrollHint span {
+        height: 40px;
+    }
+
+    .scrollHint p {
+        font-size: 0.65rem;
+        letter-spacing: 0.12em;
+    }
+
+    .archive,
+    .archiveNavigator,
+    .archiveSection {
+        padding: 4.5rem 0;
+    }
+
+    .archiveContainer,
+    .archiveSectionHeader,
+    .navigatorContainer,
+    .statsContainer {
+        width: 88vw;
+    }
+
+    .archiveContainer {
+        gap: 2.5rem;
+    }
+
+    .archiveSectionHeader {
+        margin-bottom: 2.25rem;
+    }
+
+    .archiveSectionHeader span,
+    .navigatorHeader span {
+        font-size: 0.67rem;
+        letter-spacing: 0.16em;
+        line-height: 1.8;
+    }
+
+    .archiveSectionHeader h2 {
+        margin-top: 1rem;
+        font-size: clamp(2.6rem, 10vw, 3.8rem);
+        line-height: 1;
+    }
+
+    .navigatorHeader {
+        margin-bottom: 1.5rem;
+    }
+
+    .navigatorLinks a {
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.4rem 0;
+    }
+
+    .navigatorLinks span {
+        flex-shrink: 0;
+        font-size: 0.65rem;
+        letter-spacing: 0.12em;
+        padding-top: 0.4rem;
+    }
+
+    .navigatorLinks h3 {
+        min-width: 0;
+        font-size: clamp(1.5rem, 6vw, 1.9rem);
+        line-height: 1.15;
+        overflow-wrap: anywhere;
+    }
+
+    .projectRow {
+        padding: 2.25rem 0;
+    }
+
+    .projectMeta {
+        flex-wrap: wrap;
+        gap: 0.65rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .projectMeta span {
+        font-size: 0.63rem;
+        letter-spacing: 0.12em;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .projectRow h2 {
+        font-size: clamp(2.5rem, 10vw, 3.8rem);
+        line-height: 1;
+    }
+
+    .projectRow h3 {
+        margin-top: 0.75rem;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .projectRow p {
+        margin-top: 1rem;
+        font-size: 0.98rem;
+        line-height: 1.75;
+    }
+
+    /* Keep hover effects from shifting content on touch devices. */
+    .projectRow:hover h2,
+    .projectRow:hover h3,
+    .projectRow:hover p {
+        padding-left: 0;
+    }
+
+    .navigatorLinks a:hover h3 {
+        padding-left: 0;
+    }
+
+    .archiveStats {
+        padding: 3.5rem 0;
+    }
+
+    .stat {
+        padding: 2rem 0.6rem;
+    }
+
+    .stat h2 {
+        font-size: clamp(2.2rem, 9vw, 3.2rem);
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+    }
+
+    .stat p {
+        margin-top: 0.75rem;
+        font-size: 0.62rem;
+        letter-spacing: 0.12em;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .workCTA {
+        padding: 5.5rem 0;
+    }
+
+    .workCTAContainer {
+        width: 88vw;
+    }
+
+    .ctaLabel {
+        margin-bottom: 1.5rem;
+        font-size: 0.67rem;
+        letter-spacing: 0.16em;
+        line-height: 1.8;
+    }
+
+    .workCTA h2 {
+        font-size: clamp(3rem, 11vw, 4.5rem);
+        line-height: 0.98;
+        overflow-wrap: anywhere;
+    }
+
+    .workCTA p {
+        margin-top: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.75;
+    }
+
+    .ctaActions {
+        margin-top: 2.5rem;
+        gap: 1rem;
+        align-items: stretch;
+    }
+
+    .primaryButton,
+    .secondaryButton {
+        width: 100%;
+        max-width: 340px;
+        min-height: 52px;
+        padding: 1rem;
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-align: center;
+    }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+    .workHero__Container,
+    .archiveContainer,
+    .archiveSectionHeader,
+    .navigatorContainer,
+    .statsContainer,
+    .workCTAContainer {
+        width: 90vw;
+    }
+
+    .workHero {
+        padding-top: 7rem;
+    }
+
+    .workHero h1 {
+        font-size: clamp(2.7rem, 12vw, 3.4rem);
+    }
+
+    .workHero__meta {
+        gap: 1.25rem;
+    }
+
+    .metaItem {
+        flex-basis: 100%;
+    }
+
+    .archiveSectionHeader h2 {
+        font-size: 2.5rem;
+    }
+
+    .navigatorLinks a {
+        gap: 0.75rem;
+    }
+
+    .navigatorLinks h3 {
+        font-size: 1.4rem;
+    }
+
+    .projectRow h2 {
+        font-size: 2.35rem;
+    }
+
+    .projectRow p {
+        font-size: 0.93rem;
+    }
+
+    .stat {
+        padding: 1.75rem 0.35rem;
+    }
+
+    .stat h2 {
+        font-size: 2rem;
+    }
+
+    .stat p {
+        font-size: 0.57rem;
+        letter-spacing: 0.08em;
+    }
+
+    .workCTA h2 {
+        font-size: 2.8rem;
+    }
+
+    .primaryButton,
+    .secondaryButton {
+        font-size: 0.65rem;
+        letter-spacing: 0.08em;
+    }
+}
+
+/* ---------- Overflow safeguards ---------- */
+
+.workHero,
+.archive,
+.archiveNavigator,
+.archiveSection,
+.archiveStats,
+.workCTA {
+    max-width: 100%;
+}
+
+.workHero__Container,
+.workHero__content,
+.archiveContainer,
+.archiveList,
+.archiveSectionHeader,
+.navigatorContainer,
+.navigatorLinks,
+.projectRow,
+.workCTAContainer {
+    min-width: 0;
+}
+
+.projectRow img,
+.archive img,
+.archiveSection img {
+    max-width: 100%;
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .projectRow,
+    .projectRow h2,
+    .projectRow h3,
+    .projectRow p,
+    .navigatorLinks a,
+    .navigatorLinks h3,
+    .preview,
+    .preview img,
+    .primaryButton,
+    .secondaryButton {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .preview img {
+        transform: none !important;
+    }
+}

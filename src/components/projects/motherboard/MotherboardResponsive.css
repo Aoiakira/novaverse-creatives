@@ -1,0 +1,192 @@
+
+/* =========================================
+   MOTHERBOARD PROJECT
+   Responsive overrides for KeyFeatures.css
+   Import this file after KeyFeatures.css
+========================================= */
+
+/* ---------- Base safeguards ---------- */
+
+.technical-highlights {
+  width: min(1400px, 90vw);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.technical-highlights *,
+.technical-highlights *::before,
+.technical-highlights *::after {
+  box-sizing: border-box;
+}
+
+.technical-header h2,
+.technical-content h3,
+.technical-content p {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .technical-highlights {
+    width: 90%;
+    margin: 10rem auto;
+  }
+
+  .technical-header {
+    margin-bottom: 4rem;
+  }
+
+  .technical-card {
+    gap: 1.75rem;
+    padding: 2.5rem;
+    min-height: 220px;
+  }
+
+  .technical-number {
+    width: 55px;
+    font-size: 3.5rem;
+  }
+
+  .technical-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .technical-content p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .technical-highlights {
+    width: 88%;
+    margin: 7rem auto;
+  }
+
+  .technical-header {
+    margin-bottom: 3rem;
+  }
+
+  .section-label {
+    margin-bottom: 1.25rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+  }
+
+  .technical-header h2 {
+    width: 100%;
+    font-size: clamp(2.25rem, 5.5vw, 3.5rem);
+  }
+
+  .technical-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .technical-card {
+    gap: 2rem;
+    padding: 2.5rem;
+    min-height: auto;
+  }
+
+  .technical-number {
+    width: 60px;
+    font-size: 3.5rem;
+  }
+
+  .technical-content p {
+    max-width: 55ch;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .technical-highlights {
+    width: 90%;
+    margin: 5rem auto;
+  }
+
+  .technical-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .section-label {
+    margin-bottom: 1rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.24em;
+    line-height: 1.7;
+  }
+
+  .technical-header h2 {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    line-height: 1.12;
+  }
+
+  .technical-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .technical-card {
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 1.75rem 1.5rem;
+  }
+
+  .technical-number {
+    width: auto;
+    font-size: 2.8rem;
+  }
+
+  .technical-content h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.2rem;
+    line-height: 1.35;
+  }
+
+  .technical-content p {
+    max-width: none;
+    font-size: 0.92rem;
+    line-height: 1.8;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .technical-highlights {
+    width: 92%;
+    margin: 4rem auto;
+  }
+
+  .technical-header h2 {
+    font-size: 1.9rem;
+  }
+
+  .technical-card {
+    padding: 1.4rem 1.15rem;
+    gap: 1rem;
+  }
+
+  .technical-number {
+    font-size: 2.5rem;
+  }
+
+  .technical-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .technical-content p {
+    font-size: 0.88rem;
+  }
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .technical-card {
+    transition: none;
+  }
+}

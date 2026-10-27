@@ -22,6 +22,7 @@ import { getNextProject, getProject } from "../../archive/archiveHelpers";
 import { archive } from "../../archive/archive";
 import HeroController from "../../components/exhibition/hero/HeroController";
 import KeyFeatures from "../../components/projects/motherboard/KeyFeatures";
+import "../../components/projects/motherboard/MotherboardResponsive.css";
 import ProductStudy from "../../components/projects/luminance/ProductStudy";
 import LuminanceOverview from "../../components/projects/luminance/Overview";
 import ChallengeApproach from "../../components/projects/luminance/ChallengeApproach";
@@ -30,32 +31,38 @@ import LightingEvolution from "../../components/projects/luminance/LightingStudy
 import CompositionStudies from "../../components/projects/luminance/CompositionStudies";
 import FinalShowcase from "../../components/projects/luminance/FinalShowcase";
 import Reflection from "../../components/projects/luminance/Reflection";
+import "../../components/projects/luminance/LuminanceResponsive.css";
 import Hero from "../../components/projects/common/Hero";
 import ThesisPlate from "../../components/projects/common/ThesisPlate";
 import CuratorNote from "../../components/projects/common/CuratorNote";
+import "../../components/projects/common/SharedProjectResponsive.css";
 import SoundMixerOverview from "../../components/projects/yamaha-sound-mixer/Overview";
 import EngineeringStudy from "../../components/projects/yamaha-sound-mixer/EngineeringStudy";
 import MaterialLanguage from "../../components/projects/yamaha-sound-mixer/MaterialLanguage";
 import InterfaceDesign from "../../components/projects/yamaha-sound-mixer/InterfaceDesign";
 import ReflectionSM from "../../components/projects/yamaha-sound-mixer/Reflection";
+import "../../components/projects/yamaha-sound-mixer/YamahaMixerResponsive.css";
 import ObservationTS from "../../components/projects/therasim/Observation";
 import HeroDesTS from "../../components/projects/therasim/HeroDescription";
 import Investigation from "../../components/projects/therasim/Investigation";
 import InvChapters from "../../components/projects/therasim/Act1";
 import SolChapters from "../../components/projects/therasim/Act2";
 import ReflectionTS from "../../components/projects/therasim/Reflection";
+import "../../components/projects/therasim/TheraSimResponsive.css";
 import OverviewBR from "../../components/projects/bsnl-redesign/Overview";
 import ChallengeApproachBR from "../../components/projects/bsnl-redesign/ChallengeApproach";
 import HeroDesBR from "../../components/projects/bsnl-redesign/HeroDescription";
 import DesignStrategyBR from "../../components/projects/bsnl-redesign/DesignStrategy";
+import InvestigationBR from "../../components/projects/bsnl-redesign/Investigation";
 import ExplorationsBR from "../../components/projects/bsnl-redesign/Explorations";
 import VisualsBR from "../../components/projects/bsnl-redesign/Visuals";
 import ReflectionBR from "../../components/projects/bsnl-redesign/Reflection";
+import "../../components/projects/bsnl-redesign/DesignStrategyResponsive.css";
 import HiddenPolaroid from "../../components/projects/hidden-polaroid/HiddenPolaroid";
+import "../../components/projects/hidden-polaroid/HiddenPolaroidResponsive.css";
 import GoogleAnalytics from "../../components/common/GoogleAnalytics.astro";
 
 import { exhibits } from "../../lib/exhibits";
-import InvestigationBR from "../../components/projects/bsnl-redesign/Investigation";
 
 export async function getStaticPaths() {
   return exhibits.map((exhibit) => ({
@@ -68,6 +75,7 @@ const { exhibit } = Astro.props;
 const nextProject = getNextProject(exhibit.slug);
 const project = getProject(exhibit.slug);
 ---
+
 <GoogleAnalytics />
 <Navbar client:load />
 <Layout title={exhibit.title}>

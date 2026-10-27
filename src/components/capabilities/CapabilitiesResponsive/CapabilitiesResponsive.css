@@ -1,0 +1,383 @@
+
+/* NOVAVERSE CREATIVES
+   Capabilities page responsive overrides
+*/
+
+@media (max-width: 1200px) {
+  .capHero__container {
+    grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+    gap: clamp(40px, 7vw, 88px);
+  }
+
+  .navigatorContainer {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+    gap: clamp(40px, 7vw, 88px);
+  }
+
+  .navItem {
+    gap: 24px;
+  }
+
+  .navItem h3 {
+    font-size: clamp(1.8rem, 2.5vw, 2.3rem);
+  }
+}
+
+@media (max-width: 1024px) {
+  .capHero {
+    min-height: auto;
+    padding: 150px 0 120px;
+  }
+
+  .capHero__container {
+    width: min(100% - 48px, 800px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    margin-top: 2rem;
+  }
+
+  .capHero__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 36px;
+  }
+
+  .capHero h1 {
+    font-size: clamp(3.5rem, 9vw, 6.5rem);
+    overflow-wrap: anywhere;
+  }
+
+  .heroDescription {
+    width: min(680px, 100%);
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+
+  .capHero__blueprint {
+    width: min(78vw, 700px);
+    right: -14vw;
+    opacity: 0.12;
+  }
+
+  /* Anchor the scroll hint to the hero instead of a fixed pixel position. */
+  .scrollHint {
+    top: auto;
+    bottom: 24px;
+  }
+
+  .navigatorContainer {
+    width: min(100% - 48px, 800px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .navigatorPreview {
+    position: static;
+    max-width: 680px;
+  }
+
+  .navigatorPreview img {
+    width: 100%;
+    height: auto;
+  }
+
+  .processContainer,
+  .faqContainer {
+    width: min(100% - 48px, 800px);
+  }
+
+  .processStep {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 28px;
+    padding: 44px 0;
+  }
+
+  .faqItem button {
+    grid-template-columns: 56px minmax(0, 1fr) 32px;
+    gap: 20px;
+  }
+
+  .faqAnswer p {
+    padding-left: 76px;
+  }
+
+  .cta {
+    min-height: auto;
+    padding: 140px 0 120px;
+  }
+
+  .ctaFooter {
+    width: min(100% - 48px, 800px);
+    gap: 20px;
+  }
+
+  .ctaBlueprint img {
+    width: min(80vw, 900px);
+  }
+}
+
+@media (max-width: 768px) {
+  .capHero {
+    padding: 124px 0 92px;
+  }
+
+  .capHero__container,
+  .navigatorContainer,
+  .processContainer,
+  .faqContainer {
+    width: calc(100% - 40px);
+  }
+
+  .capHero__container {
+    gap: 32px;
+    margin-top: 1rem;
+  }
+
+  .metaItem span {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+  }
+
+  .metaItem p {
+    font-size: 0.78rem;
+    overflow-wrap: anywhere;
+  }
+
+  .sectionLabel {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    line-height: 1.6;
+  }
+
+  .capHero h1 {
+    font-size: clamp(2.8rem, 13vw, 5rem);
+    line-height: 0.98;
+  }
+
+  .heroDescription {
+    margin-top: 28px;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .capHero__blueprint {
+    width: 120vw;
+    right: -45vw;
+    top: 58%;
+    opacity: 0.08;
+  }
+
+  .scrollHint {
+    bottom: 16px;
+    gap: 8px;
+  }
+
+  .scrollHint span {
+    height: 36px;
+  }
+
+  .scrollHint p {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+  }
+
+  .navigator,
+  .process,
+  .faq {
+    padding: 88px 0;
+  }
+
+  .navigatorContainer {
+    gap: 40px;
+  }
+
+  .navItem {
+    gap: 16px;
+    padding: 26px 0;
+  }
+
+  .navItem span {
+    flex: 0 0 36px;
+    width: 36px;
+    font-size: 0.75rem;
+  }
+
+  .navItem h3 {
+    min-width: 0;
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+
+  .navItem:hover h3,
+  .navItem.active h3 {
+    transform: translateX(6px);
+  }
+
+  .navigatorPreview img {
+    margin-bottom: 24px;
+  }
+
+  .navigatorPreview h3 {
+    font-size: 1.65rem;
+    line-height: 1.15;
+  }
+
+  .navigatorPreview p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .processHeader,
+  .faqHeader {
+    margin-bottom: 48px;
+  }
+
+  .processHeader h2,
+  .faqHeader h2 {
+    font-size: clamp(2.45rem, 10vw, 3.8rem);
+    line-height: 1.02;
+  }
+
+  .processStep {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 32px 0;
+  }
+
+  .processStep h3 {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.15;
+  }
+
+  .processStep p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .faqItem button {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px;
+    padding: 24px 0;
+  }
+
+  .faqItem span {
+    display: none;
+  }
+
+  .faqItem h3 {
+    min-width: 0;
+    font-size: 1.15rem;
+    line-height: 1.4;
+  }
+
+  .faqIcon {
+    font-size: 1.6rem;
+  }
+
+  .faqAnswer p {
+    padding: 0 0 28px;
+    font-size: 0.98rem;
+    line-height: 1.8;
+  }
+
+  /* Allow longer FAQ answers to expand without clipping. */
+  .faqItem.active .faqAnswer {
+    max-height: 600px;
+  }
+
+  .cta {
+    padding: 100px 0 32px;
+  }
+
+  .cta__container {
+    width: calc(100% - 40px);
+  }
+
+  .cta h2 {
+    margin: 24px 0 28px;
+    font-size: clamp(2.8rem, 13vw, 5rem);
+    line-height: 0.98;
+    overflow-wrap: anywhere;
+  }
+
+  .ctaDescription {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .ctaLinks {
+    margin-top: 44px;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+  }
+
+  .ctaLinks a {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-align: center;
+  }
+
+  .ctaFooter {
+    position: static;
+    width: calc(100% - 40px);
+    margin: 72px auto 0;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    font-size: 0.62rem;
+    line-height: 1.6;
+    letter-spacing: 0.1em;
+  }
+
+  .ctaBlueprint img {
+    width: 120vw;
+  }
+}
+
+@media (max-width: 380px) {
+  .capHero__container,
+  .navigatorContainer,
+  .processContainer,
+  .faqContainer,
+  .cta__container {
+    width: calc(100% - 32px);
+  }
+
+  .capHero h1 {
+    font-size: clamp(2.5rem, 12vw, 3.2rem);
+  }
+
+  .navItem {
+    gap: 12px;
+  }
+
+  .navItem span {
+    flex-basis: 28px;
+    width: 28px;
+  }
+
+  .navItem h3 {
+    font-size: 1.45rem;
+  }
+
+  .faqItem h3 {
+    font-size: 1.05rem;
+  }
+
+  .ctaFooter {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navItem,
+  .navItem h3,
+  .ctaLinks a,
+  .ctaLinks a::after,
+  .faqAnswer {
+    transition: none;
+  }
+}

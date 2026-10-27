@@ -1,0 +1,1134 @@
+
+/* =========================================================
+   NOVAVERSE CREATIVES — HOME RESPONSIVE OVERRIDES
+   Load after all original Home page stylesheets.
+   ========================================================= */
+
+/* ---------- Shared safeguards ---------- */
+
+.homeHero,
+.heroGrid,
+.prologue,
+.prologueContainer,
+.philosophy,
+.philosophyContainer,
+.practice,
+.practiceContainer,
+.atelier,
+.featuredProjects,
+.projectCard,
+.homeGallery,
+.galleryItem,
+.laboratory,
+.laboratoryContainer,
+.chapter,
+.chapterContainer,
+.epilogue,
+.epilogueContainer,
+.archive {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.homeHero *,
+.prologue *,
+.philosophy *,
+.practice *,
+.atelier *,
+.featuredProjects *,
+.homeGallery *,
+.laboratory *,
+.chapter *,
+.epilogue *,
+.archive * {
+  box-sizing: border-box;
+}
+
+.homeHero img,
+.heroObject img,
+.atelier img,
+.projectImage img,
+.galleryImage img,
+.experimentImage img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Large laptops ---------- */
+
+@media (max-width: 1200px) {
+  .homeHero {
+    padding-inline: 4vw;
+  }
+
+  .heroGrid {
+    width: 92%;
+    max-width: 100%;
+    gap: 4rem;
+  }
+
+  .heroTitle {
+    font-size: clamp(4.5rem, 8vw, 7rem);
+  }
+
+  .heroSubtitle {
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+  }
+
+  .philosophy {
+    padding-block: 9rem;
+  }
+
+  .philosophyHero {
+    margin-bottom: 7rem;
+  }
+
+  .philosophyGrid {
+    gap: 2.5rem;
+  }
+
+  .discipline {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    gap: 3rem;
+  }
+
+  .atelier {
+    width: 92%;
+    padding-block: 12rem;
+  }
+
+  .atelier-intro {
+    margin-bottom: 7rem;
+  }
+
+  .atelier-content {
+    gap: 4rem;
+  }
+
+  .atelier-hero {
+    margin-bottom: 9rem;
+  }
+
+  .featuredProjects {
+    padding-block: 9rem;
+  }
+
+  .projectCard {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 4rem;
+  }
+
+  .projectInfo h3 {
+    font-size: clamp(3.3rem, 5vw, 5rem);
+  }
+
+  .homeGallery {
+    padding-block: 10rem;
+  }
+
+  .galleryList {
+    gap: 7rem;
+  }
+
+  .laboratory {
+    padding-block: 8rem 10rem;
+  }
+
+  .experiment {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 3rem;
+  }
+
+  .archive {
+    padding-block: 12rem;
+  }
+}
+
+/* ---------- Tablets and smaller laptops ---------- */
+
+@media (max-width: 960px) {
+  .homeHero {
+    min-height: auto;
+    padding: 9rem 5vw 6rem;
+  }
+
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .heroContent {
+    max-width: 700px;
+    margin-inline: auto;
+  }
+
+  .heroAct,
+  .heroLabel {
+    line-height: 1.8;
+  }
+
+  .heroTitle {
+    font-size: clamp(4.5rem, 11vw, 7.5rem);
+    line-height: 0.95;
+    overflow-wrap: anywhere;
+  }
+
+  .heroSubtitle {
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+  }
+
+  .heroDescription {
+    margin-inline: auto;
+    font-size: 1rem;
+  }
+
+  .heroCTA {
+    justify-content: center;
+  }
+
+  .heroVisual img {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .prologueContainer {
+    width: 90%;
+    margin-top: 7rem;
+  }
+
+  .prologueMeta {
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .prologue h1 {
+    font-size: clamp(4rem, 11vw, 7rem);
+    overflow-wrap: anywhere;
+  }
+
+  .heroObject {
+    margin-block: 5rem;
+  }
+
+  .chapterMeta,
+  .epilogueMeta {
+    gap: 1.5rem;
+  }
+
+  .philosophy {
+    padding-block: 7rem;
+  }
+
+  .philosophyContainer,
+  .practiceContainer,
+  .laboratoryContainer {
+    width: 90%;
+  }
+
+  .philosophyHero {
+    margin-bottom: 5rem;
+  }
+
+  .philosophyHero h2 {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .philosophyGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .philosophyGrid article {
+    padding-top: 1.5rem;
+  }
+
+  .philosophyGrid span {
+    margin-bottom: 1rem;
+  }
+
+  .practice {
+    padding-block: 6rem 8rem;
+  }
+
+  .practice .chapterMeta,
+  .philosophy .chapterMeta {
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 4rem;
+  }
+
+  .discipline {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-block: 3rem;
+  }
+
+  .disciplineLeft {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .disciplineRight p {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .atelier {
+    padding-block: 9rem;
+  }
+
+  .atelier-intro {
+    margin-bottom: 5rem;
+  }
+
+  .atelier-title {
+    font-size: clamp(3.5rem, 8vw, 5rem);
+  }
+
+  .atelier-hero {
+    min-height: auto;
+    margin-bottom: 7rem;
+  }
+
+  .atelier-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .atelier-note {
+    margin-bottom: 5rem;
+  }
+
+  .atelier-block {
+    padding-block: 3rem;
+  }
+
+  .atelier-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  blockquote {
+    margin-top: 9rem;
+    font-size: clamp(3rem, 7vw, 5rem);
+  }
+
+  .atelier-quote {
+    margin-top: 6rem;
+  }
+
+  .atelier-timeline {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    row-gap: 1.25rem;
+  }
+
+  .atelier-timeline span {
+    width: 35px;
+  }
+
+  .featuredProjects {
+    padding-block: 7rem;
+  }
+
+  .featuredHeader {
+    margin-bottom: 5rem;
+  }
+
+  .galleryTitle {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .projectList {
+    gap: 6rem;
+  }
+
+  .projectCard {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .projectInfo h3 {
+    font-size: clamp(3.5rem, 9vw, 5.5rem);
+  }
+
+  .projectNote {
+    max-width: 600px;
+  }
+
+  .projectLink {
+    margin-top: 2.5rem;
+  }
+
+  .homeGallery {
+    padding-block: 7rem;
+  }
+
+  .galleryHeader {
+    margin-bottom: 5rem;
+  }
+
+  .galleryList {
+    gap: 5rem;
+  }
+
+  .galleryMeta h3 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  .viewArchive {
+    margin-top: 6rem;
+  }
+
+  .laboratory {
+    padding-block: 7rem 8rem;
+  }
+
+  .experiment {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding-block: 3rem;
+  }
+
+  .experimentInfo h3 {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+  }
+
+  .chapter {
+    min-height: auto;
+    padding-block: 8rem;
+  }
+
+  .chapter h2 {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .epilogue {
+    min-height: auto;
+    padding-block: 8rem;
+  }
+
+  .epilogue h2 {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .archive {
+    padding-block: 9rem;
+  }
+
+  .archive-intro {
+    margin-bottom: 6rem;
+  }
+
+  .archive h2 {
+    font-size: clamp(3.5rem, 8vw, 5rem);
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .homeHero {
+    padding: 7rem 1.25rem 4rem;
+  }
+
+  .heroGrid {
+    width: 100%;
+    gap: 2.5rem;
+  }
+
+  .heroAct,
+  .heroLabel {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+  }
+
+  .heroTitle {
+    font-size: clamp(3.3rem, 14vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+
+  .heroSubtitle {
+    margin-top: 1.5rem;
+    font-size: clamp(1.6rem, 7vw, 2.3rem);
+    line-height: 1.15;
+  }
+
+  .heroDescription {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .heroCTA {
+    margin-top: 2.5rem;
+    gap: 0.6rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+
+  .heroVisual img {
+    max-width: 100%;
+  }
+
+  .prologue {
+    min-height: auto;
+    padding-block: 7rem 4rem;
+  }
+
+  .prologueContainer {
+    width: calc(100% - 2.5rem);
+    margin-top: 2rem;
+  }
+
+  .prologueMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin-bottom: 3rem;
+  }
+
+  .prologueMeta span,
+  .chapterMeta span,
+  .epilogueMeta span {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+  }
+
+  .prologue h1 {
+    font-size: clamp(3.1rem, 14vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+  }
+
+  .prologue h2 {
+    font-size: clamp(1.8rem, 7vw, 2.5rem);
+    line-height: 1.15;
+  }
+
+  .prologue p {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .heroObject {
+    width: 100%;
+    margin: 3rem auto;
+  }
+
+  .scrollIndicator {
+    margin-top: 2rem;
+  }
+
+  .scrollIndicator span {
+    font-size: 0.65rem;
+  }
+
+  .scrollIndicator .line {
+    height: 50px;
+  }
+
+  .philosophy {
+    padding: 5rem 0;
+  }
+
+  .philosophyContainer,
+  .practiceContainer,
+  .laboratoryContainer {
+    width: calc(100% - 2.5rem);
+  }
+
+  .philosophy .chapterMeta,
+  .practice .chapterMeta {
+    margin-bottom: 3rem;
+  }
+
+  .chapterMeta span {
+    font-size: 0.65rem;
+    line-height: 1.8;
+  }
+
+  .philosophyHero {
+    margin-bottom: 3.5rem;
+  }
+
+  .philosophyHero h2 {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+
+  .philosophyGrid {
+    gap: 2rem;
+  }
+
+  .philosophyGrid article {
+    padding-top: 1.25rem;
+  }
+
+  .philosophyGrid span {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 0.9rem;
+  }
+
+  .philosophyGrid p {
+    font-size: 0.98rem;
+    line-height: 1.85;
+  }
+
+  .practice {
+    padding: 5rem 0 6rem;
+  }
+
+  .discipline {
+    padding-block: 2.25rem;
+    gap: 1.25rem;
+  }
+
+  .disciplineLeft {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .disciplineLeft span {
+    font-size: 0.68rem;
+  }
+
+  .disciplineLeft h3 {
+    font-size: clamp(1.9rem, 7vw, 2.6rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .disciplineRight p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .practiceFooter {
+    margin-top: 3rem;
+  }
+
+  .practiceFooter a {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+
+  .atelier {
+    width: 100%;
+    padding: 6rem 1.25rem;
+  }
+
+  .atelier-intro {
+    margin-bottom: 3.5rem;
+  }
+
+  .atelier-title {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+
+  .atelier-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .atelier-hero {
+    margin-bottom: 4.5rem;
+  }
+
+  .atelier-hero img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .atelier-content {
+    gap: 2rem;
+  }
+
+  .atelier-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .atelier-note {
+    margin-bottom: 3rem;
+  }
+
+  .atelier-note p:last-child,
+  .atelier-block p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .atelier-block {
+    padding-block: 2.5rem;
+  }
+
+  .atelier-block h3 {
+    font-size: 1.8rem;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+  }
+
+  .atelier-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .atelier-columns h3 {
+    font-size: 1.4rem;
+  }
+
+  .atelier-columns h4 {
+    font-size: 0.72rem;
+    line-height: 1.8;
+  }
+
+  .atelier-columns li {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  blockquote {
+    margin-top: 5rem;
+    font-size: clamp(2.5rem, 10vw, 3.7rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+
+  .atelier-quote {
+    margin-top: 4rem;
+    font-size: clamp(2.2rem, 8vw, 3rem);
+    line-height: 1.15;
+  }
+
+  .atelier-workstation {
+    width: 100%;
+  }
+
+  .atelier-workstation img {
+    border-radius: 8px;
+  }
+
+  .atelier-plaque {
+    width: min(280px, 100%);
+  }
+
+  .atelier-timeline {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .atelier-timeline div {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+  }
+
+  .atelier-timeline span {
+    width: 1px;
+    height: 22px;
+    margin-left: 0.25rem;
+  }
+
+  .principle {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .principle p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .featuredProjects {
+    padding: 5rem 0;
+  }
+
+  .featuredHeader {
+    width: calc(100% - 2.5rem);
+    margin-bottom: 3.5rem;
+  }
+
+  .galleryTitle {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+
+  .galleryDescription {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .projectList {
+    gap: 4rem;
+  }
+
+  .projectCard {
+    width: calc(100% - 2.5rem);
+    gap: 1.75rem;
+  }
+
+  .projectNumber,
+  .projectCategory {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+  }
+
+  .projectCategory {
+    margin-top: 1.25rem;
+  }
+
+  .projectInfo h3 {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin: 0.8rem 0 1.25rem;
+    overflow-wrap: anywhere;
+  }
+
+  .projectNote {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .projectLink {
+    margin-top: 2rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .homeGallery {
+    padding: 5rem 0;
+  }
+
+  .galleryHeader {
+    width: calc(100% - 2.5rem);
+    margin-bottom: 3.5rem;
+  }
+
+  .galleryHeader p {
+    width: 100%;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .galleryHeader h2 {
+    font-size: clamp(3rem, 11vw, 4.3rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .galleryList {
+    gap: 3.5rem;
+  }
+
+  .galleryItem {
+    width: calc(100% - 2.5rem);
+  }
+
+  .galleryImage {
+    aspect-ratio: 4 / 3;
+  }
+
+  .galleryMeta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .galleryMeta span {
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+  }
+
+  .galleryMeta h3 {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+    line-height: 1;
+    margin: 0.5rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .galleryMeta p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .enter {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .viewArchive {
+    margin-top: 4rem;
+    padding-inline: 1.25rem;
+  }
+
+  .viewArchive a {
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    line-height: 1.8;
+  }
+
+  .laboratory {
+    padding: 5rem 0 6rem;
+  }
+
+  .laboratory .chapterMeta {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 3rem;
+  }
+
+  .experiment {
+    gap: 1.5rem;
+    padding-block: 2.5rem;
+  }
+
+  .experimentInfo span {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+  }
+
+  .experimentInfo h3 {
+    font-size: clamp(2.4rem, 9vw, 3.5rem);
+    line-height: 1.05;
+    margin-bottom: 1rem;
+    overflow-wrap: anywhere;
+  }
+
+  .experimentInfo p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .enterLab {
+    margin-top: 2rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+  }
+
+  .laboratoryFooter {
+    margin-top: 3rem;
+  }
+
+  .laboratoryFooter a {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+
+  .chapter {
+    padding: 6rem 1.25rem;
+  }
+
+  .chapterContainer {
+    width: 100%;
+  }
+
+  .chapterMeta {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .chapter h2 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+
+  .chapter p {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .epilogue {
+    padding: 6rem 1.25rem;
+  }
+
+  .epilogueContainer {
+    width: 100%;
+  }
+
+  .epilogueMeta {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .epilogue h2 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+
+  .epilogue p {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .epilogueButton {
+    margin-top: 3rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+
+  .archive {
+    width: 100%;
+    padding: 6rem 1.25rem;
+  }
+
+  .archive-intro {
+    margin-bottom: 3.5rem;
+  }
+
+  .archive h2 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-entry {
+    padding-block: 3rem;
+  }
+
+  .archive-number {
+    font-size: 0.8rem;
+    letter-spacing: 0.25em;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-entry h3 {
+    font-size: clamp(1.7rem, 7vw, 2.2rem);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-entry h4 {
+    font-size: 1.25rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-tags {
+    gap: 0.6rem;
+  }
+
+  .archive-tags span {
+    font-size: 0.8rem;
+    padding: 0.45rem 0.8rem;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-entry button {
+    margin-top: 2.5rem;
+    font-size: 0.7rem;
+    line-height: 1.8;
+  }
+}
+
+/* ---------- Very narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .homeHero {
+    padding-inline: 1rem;
+  }
+
+  .heroTitle {
+    font-size: clamp(2.9rem, 13vw, 3.8rem);
+  }
+
+  .prologue h1 {
+    font-size: clamp(2.8rem, 13vw, 3.8rem);
+  }
+
+  .philosophyContainer,
+  .practiceContainer,
+  .laboratoryContainer {
+    width: calc(100% - 2rem);
+  }
+
+  .atelier {
+    padding-inline: 1rem;
+  }
+
+  .featuredHeader,
+  .galleryHeader,
+  .projectCard,
+  .galleryItem {
+    width: calc(100% - 2rem);
+  }
+
+  .projectInfo h3,
+  .galleryMeta h3 {
+    font-size: clamp(2.5rem, 11vw, 3.2rem);
+  }
+
+  .galleryMeta {
+    gap: 0.5rem;
+  }
+
+  .principle {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .atelier-plaque {
+    padding: 0.8rem;
+  }
+
+  .chapter h2,
+  .epilogue h2 {
+    font-size: clamp(2.7rem, 11vw, 3.5rem);
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .homeHero *,
+  .prologue *,
+  .philosophy *,
+  .practice *,
+  .atelier *,
+  .featuredProjects *,
+  .homeGallery *,
+  .laboratory *,
+  .chapter *,
+  .epilogue *,
+  .archive * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

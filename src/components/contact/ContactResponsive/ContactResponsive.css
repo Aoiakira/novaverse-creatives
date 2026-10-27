@@ -1,0 +1,506 @@
+
+/* =========================================================
+   NOVAVERSE CREATIVES — CONTACT PAGE RESPONSIVE OVERRIDES
+   Load after all existing Contact page stylesheets.
+   ========================================================= */
+
+/* ---------- Large laptops and smaller desktops ---------- */
+
+@media (max-width: 1200px) {
+  .contactHero {
+    width: 90%;
+    padding: 180px 6vw;
+  }
+
+  .contactHero__title {
+    font-size: clamp(4.5rem, 10vw, 8.5rem);
+  }
+
+  .contactInfo {
+    width: 100%;
+    padding: 160px 5vw;
+  }
+
+  .conversation {
+    width: 90%;
+    padding: 140px 5vw;
+  }
+
+  .conversationCard {
+    padding: 36px;
+    min-height: 300px;
+  }
+
+  .faq {
+    width: 90%;
+    padding: 160px 5vw;
+  }
+
+  .finale {
+    width: 100%;
+    padding: 170px 5vw;
+  }
+}
+
+/* ---------- Tablets and compact laptops ---------- */
+
+@media (max-width: 900px) {
+  .contactHero {
+    width: 100%;
+    padding: 140px 6vw;
+  }
+
+  .contactHero__title {
+    font-size: clamp(4rem, 10vw, 7rem);
+    line-height: 0.96;
+    overflow-wrap: break-word;
+  }
+
+  .contactHero__description {
+    max-width: 600px;
+    font-size: 1.05rem;
+  }
+
+  .contactInfo {
+    padding: 110px 5vw;
+  }
+
+  .contactInfoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contactInfoCard {
+    min-height: 140px;
+  }
+
+  .contactLocation {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .conversation {
+    width: 90%;
+    padding: 110px 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .conversationCard {
+    min-height: 280px;
+    padding: 30px;
+  }
+
+  .conversationCard h2 {
+    font-size: clamp(1.6rem, 3vw, 2rem);
+  }
+
+  .faq {
+    width: 90%;
+    padding: 110px 0;
+  }
+
+  .faq h2 {
+    margin-bottom: 55px;
+  }
+
+  .faqItem {
+    gap: 1.5rem;
+    padding: 28px 0;
+  }
+
+  .finale {
+    padding: 130px 5vw;
+  }
+
+  .finale h2 {
+    font-size: clamp(4rem, 10vw, 7rem);
+    margin-bottom: 55px;
+  }
+}
+
+/* ---------- Mobile landscape and portrait ---------- */
+
+@media (max-width: 640px) {
+  .contactHero {
+    padding: 110px 1.25rem 90px;
+  }
+
+  .contactHero__act {
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .contactHero__title {
+    font-size: clamp(3.4rem, 14vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+    margin-bottom: 30px;
+  }
+
+  .contactHero__description {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .contactInfo {
+    width: 100%;
+    padding: 80px 1.25rem;
+  }
+
+  .contactInfoGrid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .contactInfoCard {
+    min-height: 120px;
+    padding: 1.1rem;
+    gap: 1.5rem;
+  }
+
+  .contactInfoValue {
+    font-size: 1rem;
+  }
+
+  .contactLocation {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+  }
+
+  .contactLocationValue {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .formContainer {
+    width: calc(100% - 2.5rem);
+  }
+
+  .contactForm {
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+  }
+
+  .contactTitle {
+    font-size: clamp(3.25rem, 14vw, 5rem);
+    line-height: 0.98;
+    overflow-wrap: break-word;
+  }
+
+  .sectionLabel {
+    gap: 0.65rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+  }
+
+  .contactDescription {
+    margin-top: 1.25rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .projectForm {
+    margin-top: 3.5rem;
+    padding-top: 1.4rem;
+  }
+
+  .formSectionHeading {
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.58rem;
+  }
+
+  .formSectionHeading span:last-child {
+    max-width: 48%;
+    overflow-wrap: anywhere;
+  }
+
+  .formGrid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.5rem;
+  }
+
+  .contactForm .formField input,
+  .contactForm .formField textarea,
+  .contactForm .formField select {
+    font-size: 16px;
+  }
+
+  .contactForm .formField textarea {
+    min-height: 135px;
+  }
+
+  .formFooter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .formPrivacyNote {
+    max-width: none;
+  }
+
+  .contactForm .formSubmit {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+  }
+
+  .contactClosing {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.45rem;
+    overflow-wrap: anywhere;
+  }
+
+  .conversation {
+    width: calc(100% - 2.5rem);
+    padding: 80px 0;
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .conversationCard {
+    min-height: 235px;
+    padding: 25px;
+  }
+
+  .conversationCard h2 {
+    font-size: 1.9rem;
+    margin-bottom: 18px;
+  }
+
+  .conversationCard p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .conversationCard span {
+    margin-top: 35px;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+  }
+
+  .faq {
+    width: calc(100% - 2.5rem);
+    padding: 80px 0;
+  }
+
+  .faq h2 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+    line-height: 1.05;
+    margin-bottom: 38px;
+  }
+
+  .faqItem {
+    align-items: center;
+    gap: 1rem;
+    padding: 23px 0;
+  }
+
+  .faqItem span:first-child {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .faqItem span:last-child {
+    flex: 0 0 auto;
+    font-size: 1.7rem;
+  }
+
+  .faqItem:hover {
+    padding-left: 0;
+  }
+
+  .finale {
+    width: 100%;
+    padding: 95px 1.25rem;
+  }
+
+  .finale h2 {
+    font-size: clamp(3.3rem, 13vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+    margin-bottom: 42px;
+    overflow-wrap: break-word;
+  }
+
+  .finale a {
+    max-width: 100%;
+    gap: 0.7rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .finale a:hover {
+    letter-spacing: 0.15em;
+  }
+}
+
+/* ---------- Very narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .contactHero {
+    padding-inline: 1rem;
+  }
+
+  .contactHero__title {
+    font-size: clamp(3rem, 14vw, 4rem);
+  }
+
+  .contactInfo {
+    padding-inline: 1rem;
+  }
+
+  .contactInfoLabel,
+  .contactLocationLabel {
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+  }
+
+  .formContainer {
+    width: calc(100% - 2rem);
+  }
+
+  .contactTitle {
+    font-size: 3rem;
+  }
+
+  .formSectionHeading {
+    flex-wrap: wrap;
+  }
+
+  .formSectionHeading span:last-child {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .conversation {
+    width: calc(100% - 2rem);
+  }
+
+  .conversationCard {
+    padding: 21px;
+  }
+
+  .faq {
+    width: calc(100% - 2rem);
+  }
+
+  .finale h2 {
+    font-size: clamp(2.8rem, 13vw, 3.5rem);
+  }
+
+  .finale a {
+    font-size: 0.63rem;
+    letter-spacing: 0.1em;
+  }
+}
+
+/* ---------- Touch devices and reduced motion ---------- */
+
+@media (hover: none) {
+  .conversationCard:hover {
+    transform: none;
+  }
+
+  .faqItem:hover {
+    padding-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactHero *,
+  .contactInfo *,
+  .contactForm *,
+  .conversation *,
+  .faq *,
+  .finale * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Contact page: eliminate mobile overflow ---------- */
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.contactHero,
+.contactInfo,
+.contactForm,
+.conversation,
+.faq,
+.finale {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+}
+
+.contactHero,
+.contactInfo,
+.contactForm,
+.conversation,
+.faq,
+.finale,
+.contactHero *,
+.contactInfo *,
+.contactForm *,
+.conversation *,
+.faq *,
+.finale * {
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .contactHero {
+    padding-inline: 1.25rem;
+  }
+
+  .contactInfo {
+    padding-inline: 1.25rem;
+  }
+
+  .conversation,
+  .faq {
+    padding-inline: 1.25rem;
+  }
+
+  .contactHero__title,
+  .contactTitle,
+  .finale h2 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .contactInfoGrid,
+  .formGrid,
+  .conversation {
+    min-width: 0;
+  }
+
+  .contactInfoCard,
+  .conversationCard,
+  .formField {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .contactForm input,
+  .contactForm select,
+  .contactForm textarea {
+    max-width: 100%;
+  }
+}
