@@ -190,3 +190,190 @@
     transition: none;
   }
 }
+
+
+/* Motherboard: mobile editorial alignment */
+@media (max-width: 600px) {
+  /* Consistent box sizing */
+  .technical-highlights,
+  .technical-highlights *,
+  .experiment-grid,
+  .experiment-grid *,
+  .thesis-plate,
+  .thesis-plate * {
+    box-sizing: border-box;
+  }
+
+  /* Key features: align heading and cards */
+  .technical-highlights {
+    width: 90%;
+    margin: 4.5rem auto;
+  }
+
+  .technical-header {
+    margin-bottom: 2rem;
+  }
+
+  .technical-card {
+    padding: 1.5rem 1.25rem;
+    gap: 1rem;
+  }
+
+  /* Lighting experiments: reduce the gap above the cards */
+  .experiment-grid {
+    width: 90%;
+    margin: 3.5rem auto;
+  }
+
+  .experiment-gallery {
+    margin-top: 1.75rem;
+    gap: 0.85rem;
+  }
+
+  .experiment-info {
+    padding: 0.7rem;
+  }
+
+  /* Thesis quotes: more compact vertical rhythm */
+  .thesis-plate {
+    padding: 3.5rem 0;
+  }
+
+  .thesis-wrapper {
+    width: 90%;
+  }
+
+  .thesis-label {
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.22em;
+  }
+
+  .thesis-line {
+    margin: 2rem auto 1.5rem;
+  }
+}
+
+
+/* =========================================
+   MOTHERBOARD MOBILE EDITORIAL REFINEMENT
+   ========================================= */
+
+@media (max-width: 600px) {
+  /* Chapter rhythm */
+  .study-section {
+    width: 90%;
+    margin: 4.5rem auto;
+  }
+
+  .study-header {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .study-number {
+    margin-bottom: 1rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+  }
+
+  .study-header h2 {
+    font-size: clamp(2.2rem, 9vw, 3.2rem);
+    line-height: 1.02;
+    margin-bottom: 1.25rem;
+  }
+
+  .study-header p {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.75;
+  }
+
+  .study-content {
+    gap: 2rem;
+  }
+
+  /* Thesis transitions */
+  .transition-block {
+    width: 100%;
+    margin: 3rem auto;
+    gap: 1.5rem;
+  }
+
+  .transition-block span {
+    font-size: 0.66rem;
+    letter-spacing: 0.2em;
+  }
+
+  .transition-block blockquote {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(1.8rem, 7.5vw, 2.5rem);
+    line-height: 1.16;
+    text-wrap: balance;
+  }
+
+  /* Material specimens */
+  .material-specimen {
+    width: 100%;
+    margin: 3rem auto;
+  }
+
+  .specimen-grid {
+    gap: 1.5rem;
+  }
+
+  .specimen-title {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .specimen-meta {
+    gap: 1rem;
+  }
+
+  .specimen-divider {
+    margin: 2.5rem 0 2rem;
+  }
+
+  .observations-title {
+    margin-bottom: 1.5rem;
+  }
+
+  .observation {
+    margin-bottom: 1.75rem;
+  }
+
+  /* Lighting experiment grid */
+  .experiment-grid {
+    width: 100%;
+    margin: 3rem auto;
+  }
+
+  .experiment-grid .chapter {
+    letter-spacing: 0.15em;
+  }
+
+  .experiment-gallery {
+    margin-top: 1.75rem;
+    gap: 0.85rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .study-section {
+    width: 92%;
+    margin: 3.5rem auto;
+  }
+
+  .transition-block {
+    margin: 2.5rem auto;
+  }
+
+  .transition-block blockquote {
+    font-size: 1.8rem;
+  }
+
+  .experiment-gallery {
+    gap: 0.65rem;
+  }
+}
