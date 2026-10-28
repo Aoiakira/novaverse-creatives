@@ -164,223 +164,222 @@ const project = getProject(exhibit.slug);
             statement=" The geometry established form. 
                   The materials established character."
           />
+        </StudySection>
 
-          </StudySection>
+        <StudySection
+          number="02"
+          title="Material Language"
+          intro="Believability is created long before the final render. Every material was developed to respond naturally to light, introducing subtle imperfections and layered surface behaviour."
+        >
+          <MaterialSpecimen
+            specimen="SPECIMEN 001"
+            image="/images/exhibits/motherboard/silicon.webp"
+            imageLabel="Silicon Material"
+            name="Silicon"
+            type="Semiconductor"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "Fine micro-scratches break up perfect reflections.",
+              },
+              {
+                number: "02",
+                text: "Subtle fingerprint variation introduces human interaction.",
+              },
+              {
+                number: "03",
+                text: "Controlled roughness creates a softer highlight response.",
+              },
+            ]}
+          />
+          <MaterialSpecimen
+            specimen="SPECIMEN 002"
+            image="/images/exhibits/motherboard/aluminium.webp"
+            imageLabel="Aluminium Material"
+            name="Aluminium"
+            type="Metal"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "A brushed finish softens reflections while preserving the machined character of the surface.",
+              },
+              {
+                number: "02",
+                text: "Anisotropic highlights reinforce the directional grain produced during manufacturing.",
+              },
+              {
+                number: "03",
+                text: "Slight edge wear introduces subtle contrast, suggesting repeated handling without excessive damage.",
+              },
+            ]}
+          />
+          <MaterialSpecimen
+            specimen="SPECIMEN 003"
+            image="/images/exhibits/motherboard/gold.webp"
+            imageLabel="Gold Material"
+            name="Gold"
+            type="Non-Metal"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "High metallic reflectivity creates crisp highlights while maintaining a warm conductive finish.",
+              },
+              {
+                number: "02",
+                text: "Low surface roughness preserves clean reflections across electrical contact points.",
+              },
+              {
+                number: "03",
+                text: "Subtle tonal variation prevents the plating from appearing uniformly artificial.",
+              },
+            ]}
+          />
+          <MaterialSpecimen
+            specimen="SPECIMEN 004"
+            image="/images/exhibits/motherboard/glass.webp"
+            imageLabel="Glass Material"
+            name="Glass"
+            type="Non-Metal"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "A slightly tinted surface introduces depth while preserving the visibility of underlying details.",
+              },
+              {
+                number: "02",
+                text: "Soft Fresnel reflections strengthen edge definition without overpowering the material.",
+              },
+              {
+                number: "03",
+                text: "Minimal surface imperfections reduce visual uniformity while maintaining optical clarity.",
+              },
+            ]}
+          />
+          <MaterialSpecimen
+            specimen="SPECIMEN 005"
+            image="/images/exhibits/motherboard/painted metal.webp"
+            imageLabel="Painted Metal Material"
+            name="Painted Metal"
+            type="Metal"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "The painted coating softens metallic reflections, producing a clean industrial finish.",
+              },
+              {
+                number: "02",
+                text: "Fine micro-texture introduces subtle light breakup across broad illuminated surfaces.",
+              },
+              {
+                number: "03",
+                text: "Slight edge wear exposes the underlying metal, suggesting prolonged mechanical use.",
+              },
+            ]}
+          />
+          <MaterialSpecimen
+            specimen="SPECIMEN 006"
+            image="/images/exhibits/motherboard/pcb.webp"
+            imageLabel="PCB Material"
+            name="PCB"
+            type="Conductor"
+            application="CPU Package"
+            observations={[
+              {
+                number: "01",
+                text: "Layered procedural geometry recreates the dense visual complexity of a populated circuit board.",
+              },
+              {
+                number: "02",
+                text: "Controlled height variation enhances depth without overwhelming the primary components.",
+              },
+              {
+                number: "03",
+                text: "Alternating metallic traces and matte substrates improve visual separation under grazing light.",
+              },
+            ]}
+          />
 
-          <StudySection
-            number="02"
-            title="Material Language"
-            intro="Believability is created long before the final render. Every material was developed to respond naturally to light, introducing subtle imperfections and layered surface behaviour."
-          >
-            <MaterialSpecimen
-              specimen="SPECIMEN 001"
-              image="/images/exhibits/motherboard/silicon.webp"
-              imageLabel="Silicon Material"
-              name="Silicon"
-              type="Semiconductor"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "Fine micro-scratches break up perfect reflections.",
-                },
-                {
-                  number: "02",
-                  text: "Subtle fingerprint variation introduces human interaction.",
-                },
-                {
-                  number: "03",
-                  text: "Controlled roughness creates a softer highlight response.",
-                },
-              ]}
-            />
-            <MaterialSpecimen
-              specimen="SPECIMEN 002"
-              image="/images/exhibits/motherboard/aluminium.webp"
-              imageLabel="Aluminium Material"
-              name="Aluminium"
-              type="Metal"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "A brushed finish softens reflections while preserving the machined character of the surface.",
-                },
-                {
-                  number: "02",
-                  text: "Anisotropic highlights reinforce the directional grain produced during manufacturing.",
-                },
-                {
-                  number: "03",
-                  text: "Slight edge wear introduces subtle contrast, suggesting repeated handling without excessive damage.",
-                },
-              ]}
-            />
-            <MaterialSpecimen
-              specimen="SPECIMEN 003"
-              image="/images/exhibits/motherboard/gold.webp"
-              imageLabel="Gold Material"
-              name="Gold"
-              type="Non-Metal"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "High metallic reflectivity creates crisp highlights while maintaining a warm conductive finish.",
-                },
-                {
-                  number: "02",
-                  text: "Low surface roughness preserves clean reflections across electrical contact points.",
-                },
-                {
-                  number: "03",
-                  text: "Subtle tonal variation prevents the plating from appearing uniformly artificial.",
-                },
-              ]}
-            />
-            <MaterialSpecimen
-              specimen="SPECIMEN 004"
-              image="/images/exhibits/motherboard/glass.webp"
-              imageLabel="Glass Material"
-              name="Glass"
-              type="Non-Metal"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "A slightly tinted surface introduces depth while preserving the visibility of underlying details.",
-                },
-                {
-                  number: "02",
-                  text: "Soft Fresnel reflections strengthen edge definition without overpowering the material.",
-                },
-                {
-                  number: "03",
-                  text: "Minimal surface imperfections reduce visual uniformity while maintaining optical clarity.",
-                },
-              ]}
-            />
-            <MaterialSpecimen
-              specimen="SPECIMEN 005"
-              image="/images/exhibits/motherboard/painted metal.webp"
-              imageLabel="Painted Metal Material"
-              name="Painted Metal"
-              type="Metal"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "The painted coating softens metallic reflections, producing a clean industrial finish.",
-                },
-                {
-                  number: "02",
-                  text: "Fine micro-texture introduces subtle light breakup across broad illuminated surfaces.",
-                },
-                {
-                  number: "03",
-                  text: "Slight edge wear exposes the underlying metal, suggesting prolonged mechanical use.",
-                },
-              ]}
-            />
-            <MaterialSpecimen
-              specimen="SPECIMEN 006"
-              image="/images/exhibits/motherboard/pcb.webp"
-              imageLabel="PCB Material"
-              name="PCB"
-              type="Conductor"
-              application="CPU Package"
-              observations={[
-                {
-                  number: "01",
-                  text: "Layered procedural geometry recreates the dense visual complexity of a populated circuit board.",
-                },
-                {
-                  number: "02",
-                  text: "Controlled height variation enhances depth without overwhelming the primary components.",
-                },
-                {
-                  number: "03",
-                  text: "Alternating metallic traces and matte substrates improve visual separation under grazing light.",
-                },
-              ]}
-            />
-
-            <TransitionBlock
-              label="THESIS 002"
-              statement="Every surface tells the truth
+          <TransitionBlock
+            label="THESIS 002"
+            statement="Every surface tells the truth
                    about the light that touches it."
-            />
-          </StudySection>
+          />
+        </StudySection>
 
-          <StudySection
-            number="03"
-            title="Lighting Experiments"
-            intro="Every lighting setup explored a different relationship between hierarchy, contrast and material response."
-          >
-            <ExperimentGrid
-              experiments={[
-                {
-                  id: "01",
-                  image: "/images/exhibits/motherboard/render1.webp",
-                  title: "Warm Lighting",
-                  note: "",
-                },
+        <StudySection
+          number="03"
+          title="Lighting Experiments"
+          intro="Every lighting setup explored a different relationship between hierarchy, contrast and material response."
+        >
+          <ExperimentGrid
+            experiments={[
+              {
+                id: "01",
+                image: "/images/exhibits/motherboard/render1.webp",
+                title: "Warm Lighting",
+                note: "",
+              },
 
-                {
-                  id: "02",
-                  image: "/images/exhibits/motherboard/render2.webp",
-                  title: "Flat Lighting",
-                  note: "",
-                },
+              {
+                id: "02",
+                image: "/images/exhibits/motherboard/render2.webp",
+                title: "Flat Lighting",
+                note: "",
+              },
 
-                {
-                  id: "03",
-                  image: "/images/exhibits/motherboard/render3.webp",
-                  title: "Directional Lighting",
-                  note: "",
-                },
+              {
+                id: "03",
+                image: "/images/exhibits/motherboard/render3.webp",
+                title: "Directional Lighting",
+                note: "",
+              },
 
-                {
-                  id: "04",
-                  image: "/images/exhibits/motherboard/render4.webp",
-                  title: "Sharp Lighting",
-                  note: "",
-                },
+              {
+                id: "04",
+                image: "/images/exhibits/motherboard/render4.webp",
+                title: "Sharp Lighting",
+                note: "",
+              },
 
-                {
-                  id: "05",
-                  image: "/images/exhibits/motherboard/render5.webp",
-                  title: "Bright Lighting",
-                  note: "",
-                },
+              {
+                id: "05",
+                image: "/images/exhibits/motherboard/render5.webp",
+                title: "Bright Lighting",
+                note: "",
+              },
 
-                {
-                  id: "06",
-                  image: "/images/exhibits/motherboard/render6.webp",
-                  title: "Final Composition",
-                  note: "",
-                },
-              ]}
-            />
+              {
+                id: "06",
+                image: "/images/exhibits/motherboard/render6.webp",
+                title: "Final Composition",
+                note: "",
+              },
+            ]}
+          />
 
-            <TransitionBlock
-              label="THESIS 003"
-              statement="Every lighting setup asks a different question.
+          <TransitionBlock
+            label="THESIS 003"
+            statement="Every lighting setup asks a different question.
                    Only one tells the right story."
-            />
-          </StudySection>
+          />
+        </StudySection>
 
-          <StudySection
-            number="04"
-            title="Final Reconstruction"
-            intro="After rebuilding every element—from composition to material behaviour—the project reached a stage where every visual decision supported the same idea. The final image became a study of deliberate observation rather than technical execution."
-          >
-            <FinalExhibit
-              mediaType="video"
-              media="/videos/exhibits/motherboard/Final-Reconstruction.mp4"
-              software={["Blender", "Cycles", "Geometry Nodes", "2026"]}
-            />
-          </StudySection>
+        <StudySection
+          number="04"
+          title="Final Reconstruction"
+          intro="After rebuilding every element—from composition to material behaviour—the project reached a stage where every visual decision supported the same idea. The final image became a study of deliberate observation rather than technical execution."
+        >
+          <FinalExhibit
+            mediaType="video"
+            media="/videos/exhibits/motherboard/Final-Reconstruction.mp4"
+            software={["Blender", "Cycles", "Geometry Nodes", "2026"]}
+          />
+        </StudySection>
 
         <ReflectionBlock
           title="Light became the design language."
