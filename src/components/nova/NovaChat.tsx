@@ -1,5 +1,5 @@
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import "./NovaChat.css";
 
 type Message = {
@@ -27,10 +27,39 @@ export default function NovaChat() {
 
   const bottomRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const launcherRef = useRef<HTMLButtonElement>(null);
+
+  const closeChat = useCallback(() => {
+    setIsOpen(false);
+    launcherRef.current?.focus();
+  }, []);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    bottomRef.current?.scrollIntoView({
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
   }, [messages, isSending, isOpen]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeChat();
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [closeChat, isOpen]);
 
   useEffect(() => {
     if (isOpen) {
@@ -153,7 +182,7 @@ export default function NovaChat() {
   <button
     className="nova-close"
     type="button"
-    onClick={() => setIsOpen(false)}
+    onClick={closeChat}
     aria-label="Close chat"
   >
     ×
@@ -258,6 +287,7 @@ export default function NovaChat() {
       )}
 
       <button
+        ref={launcherRef}
         className={`nova-launcher ${isOpen ? "nova-launcher-open" : ""}`}
         type="button"
         onClick={() => setIsOpen((previous) => !previous)}

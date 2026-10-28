@@ -302,18 +302,9 @@
     padding: 23px 0;
   }
 
-  .faqItem span:first-child {
+  .faqItem h3 {
     font-size: 1rem;
     line-height: 1.6;
-  }
-
-  .faqItem span:last-child {
-    flex: 0 0 auto;
-    font-size: 1.7rem;
-  }
-
-  .faqItem:hover {
-    padding-left: 0;
   }
 
   .finale {
@@ -410,9 +401,6 @@
     transform: none;
   }
 
-  .faqItem:hover {
-    padding-left: 0;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -502,5 +490,15 @@ body {
   .contactForm select,
   .contactForm textarea {
     max-width: 100%;
+  }
+}
+
+
+/* Keep the Contact hero title from breaking inside words on phones. */
+@media (max-width: 640px) {
+  .contactHero__title {
+    font-size: clamp(2rem, 9vw, 3.4rem);
+    overflow-wrap: normal;
+    word-break: normal;
   }
 }

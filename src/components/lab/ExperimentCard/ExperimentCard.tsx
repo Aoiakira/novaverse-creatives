@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import "./ExperimentCard.css";
 
 type ExperimentCardProps = {
@@ -15,6 +16,22 @@ function isVideoSource(src: string) {
     return /\.(mp4|webm|ogg)$/i.test(src);
 }
 
+function usePrefersReducedMotion() {
+    const [prefersReducedMotion, setPrefersReducedMotion] = useState(true);
+
+    useEffect(() => {
+        const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const updatePreference = () => setPrefersReducedMotion(mediaQuery.matches);
+
+        updatePreference();
+        mediaQuery.addEventListener("change", updatePreference);
+
+        return () => mediaQuery.removeEventListener("change", updatePreference);
+    }, []);
+
+    return prefersReducedMotion;
+}
+
 export default function ExperimentCard({
     category,
     number,
@@ -25,6 +42,7 @@ export default function ExperimentCard({
     date,
     tags,
 }: ExperimentCardProps) {
+    const prefersReducedMotion = usePrefersReducedMotion();
 
     return (
 
@@ -38,7 +56,7 @@ export default function ExperimentCard({
                             <video
                                 key={src}
                                 src={src}
-                                autoPlay
+                                autoPlay={!prefersReducedMotion}
                                 loop
                                 muted
                                 playsInline
@@ -56,7 +74,7 @@ export default function ExperimentCard({
                 ) : isVideoSource(image) ? (
                     <video
                         src={image}
-                        autoPlay
+                        autoPlay={!prefersReducedMotion}
                         loop
                         muted
                         playsInline

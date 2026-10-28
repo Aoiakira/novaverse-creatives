@@ -37,7 +37,7 @@ export default function Hero() {
 
                 </aside>
 
-                <main className="aboutHero__content">
+                <div className="aboutHero__content">
 
                     <p className="sectionLabel">
                         ABOUT THE CURATOR
@@ -64,7 +64,7 @@ export default function Hero() {
 
                     </p>
 
-                </main>
+                </div>
 
             </div>
 

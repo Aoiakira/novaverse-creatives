@@ -58,7 +58,7 @@
 
     letter-spacing:.22em;
 
-    color:rgba(255,255,255,.35);
+    color:var(--color-secondary);
 
 }
 

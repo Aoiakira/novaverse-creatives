@@ -39,8 +39,6 @@
 @media (max-width: 1200px) {
   .labHero__container {
     width: 92%;
-    grid-template-columns: 180px minmax(0, 1fr);
-    gap: 4rem;
   }
 
   .labHero h1 {
@@ -82,6 +80,13 @@
 
   .labCTA {
     padding-block: 10rem;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .labHero__container {
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 4rem;
   }
 }
 

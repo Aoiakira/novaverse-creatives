@@ -1,11 +1,12 @@
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "./Navbar.css";
 import { navItems } from "./navItems";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
 
   // Detect page scrolling.
   useEffect(() => {
@@ -27,6 +28,7 @@ export default function Navbar() {
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setMenuOpen(false);
+        mobileMenuButtonRef.current?.focus();
       }
     };
 
@@ -89,6 +91,7 @@ export default function Navbar() {
           </a>
 
           <button
+            ref={mobileMenuButtonRef}
             className="mobileMenuButton"
             type="button"
             aria-expanded={menuOpen}

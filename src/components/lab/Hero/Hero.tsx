@@ -47,7 +47,7 @@ export default function Hero() {
 
                 </aside>
 
-                <main className="labHero__content">
+                <div className="labHero__content">
 
                     <p className="sectionLabel">
 
@@ -76,7 +76,7 @@ export default function Hero() {
 
                     </p>
 
-                </main>
+                </div>
                 
                 <div className="scrollHint">
 

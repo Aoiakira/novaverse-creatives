@@ -76,3 +76,21 @@
     height:100%;
 
 }
+
+/* Preserve the full project artwork on phone-sized screens. */
+@media (max-width: 600px) {
+    .hero-frame {
+        height: auto;
+    }
+
+    .hero-scroll,
+    .hero-mouse,
+    .hero-camera {
+        height: auto;
+    }
+
+    .hero-camera img {
+        height: auto;
+        object-fit: contain;
+    }
+}

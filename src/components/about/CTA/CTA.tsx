@@ -35,6 +35,10 @@ export default function CTA() {
 
                 </p>
 
+                <div className="ctaLinks">
+                    <a href="/contact">Start a conversation</a>
+                </div>
+
              </div>   
 
         </section>

@@ -29,11 +29,11 @@ export default function FinalExhibit({
 
     <video
       className="hero-video"
-      autoPlay
       muted
       loop
       playsInline
       preload="metadata"
+      controls
     >
 
       <source

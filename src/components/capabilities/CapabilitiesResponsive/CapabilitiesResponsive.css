@@ -9,17 +9,19 @@
     gap: clamp(40px, 7vw, 88px);
   }
 
-  .navigatorContainer {
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
-    gap: clamp(40px, 7vw, 88px);
-  }
-
   .navItem {
     gap: 24px;
   }
 
   .navItem h3 {
     font-size: clamp(1.8rem, 2.5vw, 2.3rem);
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1200px) {
+  .navigatorContainer {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+    gap: clamp(40px, 7vw, 88px);
   }
 }
 

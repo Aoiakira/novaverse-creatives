@@ -7,17 +7,17 @@ const sections = [
         title: "Object Philosophy"
     },
     {
-        id: "lighting-studies",
+        id: "light-studies",
         number: "02",
         title: "Light Studies"
     },
     {
-        id: "material-library",
+        id: "material-study",
         number: "03",
-        title: "Material Library"
+        title: "Material Studies"
     },
     {
-        id: "motion-studies",
+        id: "motion-study",
         number: "04",
         title: "Motion Studies"
     },
@@ -38,7 +38,7 @@ export default function Navigator() {
         if (!element) return;
 
         element.scrollIntoView({
-            behavior: "smooth",
+            behavior: "auto",
             block: "start"
         });
 

@@ -179,7 +179,7 @@
 
     justify-content:space-between;
 
-    color:rgba(255,255,255,.35);
+    color:var(--color-secondary);
 
     font-family:"Neue Montreal";
 

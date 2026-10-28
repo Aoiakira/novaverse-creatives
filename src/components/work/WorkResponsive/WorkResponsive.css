@@ -8,8 +8,6 @@
 
 @media (max-width: 1200px) {
     .workHero__Container {
-        grid-template-columns: 190px minmax(0, 1fr);
-        gap: 4rem;
         width: 90vw;
     }
 
@@ -42,6 +40,13 @@
     .archiveNavigator,
     .archiveSection {
         padding: 8rem 0;
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .workHero__Container {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 4rem;
     }
 }
 

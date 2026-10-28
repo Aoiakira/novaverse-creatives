@@ -19,7 +19,7 @@ INEVITABLE.
 </h2>
 
 <a
-href="mailto:novaversecreatives@gmail.com"
+href="mailto:akira@novaversecreatives.com"
 >
 
 START THE CONVERSATION &rarr;

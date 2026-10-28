@@ -3,39 +3,39 @@ import "./ArchiveNavigator.css";
 const sections = [
 
     {
-        id:"experience-design",
+        id:"NV-SP-001",
         number:"01",
-        title:"Experience Design"
+        title:"Motherboard"
     },
 
     {
-        id:"product-visualization",
+        id:"NV-PV-002",
         number:"02",
-        title:"Product Visualization"
+        title:"Luminance"
     },
 
     {
-        id:"branding",
+        id:"NV-IP-003",
         number:"03",
-        title:"Branding & Identity"
+        title:"Yamaha Sound Mixer"
     },
 
     {
-        id:"immersive",
+        id:"NV-VR-004",
         number:"04",
-        title:"Immersive Experiences"
+        title:"TheraSim"
     },
 
     {
-        id:"motion",
+        id:"NV-ED-005",
         number:"05",
-        title:"Motion Design"
+        title:"The Hidden Polaroid"
     },
 
     {
-        id:"industrial",
+        id:"NV-BI-006",
         number:"06",
-        title:"Industrial Design"
+        title:"BSNL Brand Identity"
     }
 
 ];

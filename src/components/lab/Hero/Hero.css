@@ -56,7 +56,7 @@
     text-transform:uppercase;
     letter-spacing:.18em;
     font-size:.72rem;
-    color:rgba(255,255,255,.38);
+    color:var(--color-secondary);
     margin-bottom:8px;
 }
 

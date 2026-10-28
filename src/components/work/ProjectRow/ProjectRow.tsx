@@ -25,6 +25,8 @@ return(
 
 <a
 
+id={project.id}
+
 href={project.href}
 
 className="projectRow"

@@ -157,7 +157,7 @@
 
 .contactForm .formField input::placeholder,
 .contactForm .formField textarea::placeholder {
-  color: #77766f;
+  color: var(--contact-muted);
   opacity: 1;
 }
 
@@ -170,7 +170,7 @@
 .contactForm .formField input:focus-visible,
 .contactForm .formField textarea:focus-visible,
 .contactForm .formField select:focus-visible {
-  outline: 2px solid rgba(218, 197, 167, 0.45);
+  outline: 2px solid var(--contact-gold);
   outline-offset: 4px;
 }
 
@@ -181,7 +181,7 @@
 
 .contactForm .formField select:invalid,
 .contactForm .formField select:has(option:checked[value=""]) {
-  color: #77766f;
+  color: var(--contact-muted);
 }
 
 .contactForm .formField select option {

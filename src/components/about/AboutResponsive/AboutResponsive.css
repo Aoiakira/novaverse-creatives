@@ -5,11 +5,6 @@
 */
 
 @media (max-width: 1200px) {
-  .aboutHero__container {
-    grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
-    gap: clamp(40px, 7vw, 88px);
-  }
-
   .studio__container,
   .curator__container {
     gap: clamp(48px, 7vw, 88px);
@@ -22,6 +17,13 @@
 
   .timeline::before {
     left: 140px;
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1200px) {
+  .aboutHero__container {
+    grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+    gap: clamp(40px, 7vw, 88px);
   }
 }
 

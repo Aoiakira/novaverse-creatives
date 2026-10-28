@@ -56,15 +56,22 @@ export default function FAQ() {
 
                 <div className="faqList">
 
-                    {faqs.map((item,index)=>(
+                    {faqs.map((item,index)=>{
+                        const isExpanded = open === index;
+                        const answerId = `capabilities-faq-answer-${index}`;
+
+                        return (
 
                         <article
                             key={index}
-                            className={`faqItem ${open===index ? "active":""}`}
+                            className={`faqItem ${isExpanded ? "active":""}`}
                         >
 
                             <button
-                                onClick={()=>setOpen(open===index?-1:index)}
+                                type="button"
+                                aria-expanded={isExpanded}
+                                aria-controls={answerId}
+                                onClick={()=>setOpen(isExpanded?-1:index)}
                             >
 
                                 <span>
@@ -89,6 +96,8 @@ export default function FAQ() {
 
                             <div
                                 className="faqAnswer"
+                                id={answerId}
+                                aria-hidden={!isExpanded}
                             >
 
                                 <p>
@@ -101,7 +110,8 @@ export default function FAQ() {
 
                         </article>
 
-                    ))}
+                        );
+                    })}
 
                 </div>
 

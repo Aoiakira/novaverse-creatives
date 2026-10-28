@@ -74,514 +74,517 @@ const nextProject = getNextProject(exhibit.slug);
 const project = getProject(exhibit.slug);
 ---
 
-<GoogleAnalytics />
-<Navbar client:load />
 <Layout title={exhibit.title}>
-  <ExhibitionHero exhibit={exhibit} />
+  <GoogleAnalytics />
+  <Navbar client:load />
 
-  {
-    exhibit.slug === "motherboard" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
+  <main>
+    <ExhibitionHero exhibit={exhibit} />
 
-        <ExhibitionThesis exhibit={exhibit} />
+    {
+      exhibit.slug === "motherboard" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
 
-        <ArchiveCard exhibit={exhibit} />
+          <ExhibitionThesis exhibit={exhibit} />
 
-        <Overview
-          title=""
-          text="Rather than creating another static product render, this project explored how the visual complexity of manufactured electronics could be recreated procedurally. Every element—from the PCB surface to the metallic contacts and material variations—was built to study how layered procedural workflows can replace traditional texture-heavy pipelines while maintaining realism."
-        />
+          <ArchiveCard exhibit={exhibit} />
 
-        <StudySection
-          number="01"
-          title="Rebuilding Light"
-          intro="The original motherboard render wasn't technically wrong. It simply lacked intention. This chapter explores how lighting transformed the visual language of the scene."
-        >
-          <CompareBlock
-            beforeImage="/images/exhibits/motherboard/before.webp"
-            afterImage="/images/exhibits/motherboard/after.webp"
-            beforeLabel="2024 EXHIBIT"
-            afterLabel="2026 EXHIBIT"
-            observation="The project began by revisiting an earlier motherboard render. Instead of making cosmetic improvements, every major component—including materials, lighting, and surface definition—was rebuilt from the ground up."
+          <Overview
+            title=""
+            text="Rather than creating another static product render, this project explored how the visual complexity of manufactured electronics could be recreated procedurally. Every element—from the PCB surface to the metallic contacts and material variations—was built to study how layered procedural workflows can replace traditional texture-heavy pipelines while maintaining realism."
           />
 
-          <CNA
-            title1=""
-            challenge="Modern electronic components contain thousands of subtle surface details that are difficult to reproduce convincingly without relying on photographic textures. The objective was to recreate that complexity using procedural techniques while preserving believable material response under multiple lighting conditions."
-            title2=""
-            approach="The scene was built around a modular procedural workflow. Individual materials were developed independently before being combined into a complete motherboard assembly. Multiple lighting studies were then used to evaluate how roughness, metallic response, and micro-surface variation behaved under different environments."
-          />
+          <StudySection
+            number="01"
+            title="Rebuilding Light"
+            intro="The original motherboard render wasn't technically wrong. It simply lacked intention. This chapter explores how lighting transformed the visual language of the scene."
+          >
+            <CompareBlock
+              beforeImage="/images/exhibits/motherboard/before.webp"
+              afterImage="/images/exhibits/motherboard/after.webp"
+              beforeLabel="2024 EXHIBIT"
+              afterLabel="2026 EXHIBIT"
+              observation="The project began by revisiting an earlier motherboard render. Instead of making cosmetic improvements, every major component—including materials, lighting, and surface definition—was rebuilt from the ground up."
+            />
 
-          <KeyFeatures />
+            <CNA
+              title1=""
+              challenge="Modern electronic components contain thousands of subtle surface details that are difficult to reproduce convincingly without relying on photographic textures. The objective was to recreate that complexity using procedural techniques while preserving believable material response under multiple lighting conditions."
+              title2=""
+              approach="The scene was built around a modular procedural workflow. Individual materials were developed independently before being combined into a complete motherboard assembly. Multiple lighting studies were then used to evaluate how roughness, metallic response, and micro-surface variation behaved under different environments."
+            />
 
-          <FeatureImage
-            image="/images/exhibits/motherboard/lighting-study.webp"
-            alt="Lighting Study"
-            caption="Lighting Study"
-            description="Once the lighting direction was established, every subsequent decision—from camera placement to material response—was evaluated against it. Instead of illuminating the scene uniformly, light was treated as a compositional tool that guided the viewer's attention."
-          />
+            <KeyFeatures />
 
-          <DetailGrid
-            items={[
-              {
-                image: "/images/exhibits/motherboard/clay.webp",
-                title: "Clay Render",
-                description:
-                  "Evaluating proportions and silhouette without material influence.",
-              },
+            <FeatureImage
+              image="/images/exhibits/motherboard/lighting-study.webp"
+              alt="Lighting Study"
+              caption="Lighting Study"
+              description="Once the lighting direction was established, every subsequent decision—from camera placement to material response—was evaluated against it. Instead of illuminating the scene uniformly, light was treated as a compositional tool that guided the viewer's attention."
+            />
 
-              {
-                image: "/images/exhibits/motherboard/wireframe.webp",
-                title: "Geometry",
-                description:
-                  "A clean topology prepared for close-up rendering.",
-              },
+            <DetailGrid
+              items={[
+                {
+                  image: "/images/exhibits/motherboard/clay.webp",
+                  title: "Clay Render",
+                  description:
+                    "Evaluating proportions and silhouette without material influence.",
+                },
 
-              {
-                image: "/images/exhibits/motherboard/material.webp",
-                title: "Material Pass",
-                description:
-                  "Surface response refined through layered roughness and metallic variation.",
-              },
+                {
+                  image: "/images/exhibits/motherboard/wireframe.webp",
+                  title: "Geometry",
+                  description:
+                    "A clean topology prepared for close-up rendering.",
+                },
 
-              {
-                image: "/images/exhibits/motherboard/lighting.webp",
-                title: "Lighting Pass",
-                description:
-                  "Focused illumination establishing hierarchy and depth.",
-              },
-            ]}
-          />
+                {
+                  image: "/images/exhibits/motherboard/material.webp",
+                  title: "Material Pass",
+                  description:
+                    "Surface response refined through layered roughness and metallic variation.",
+                },
+
+                {
+                  image: "/images/exhibits/motherboard/lighting.webp",
+                  title: "Lighting Pass",
+                  description:
+                    "Focused illumination establishing hierarchy and depth.",
+                },
+              ]}
+            />
+
+            <ReflectionBlock
+              title="Light became the design language."
+              text="The reconstruction proved that realism alone does not create compelling imagery. Strong visual hierarchy, controlled lighting and deliberate composition transformed the render into a more intentional piece of visual communication."
+            />
+
+            <TransitionBlock
+              label="THESIS 001 "
+              statement=" The geometry established form. 
+                  The materials established character."
+            />
+          </StudySection>
+
+          <StudySection
+            number="02"
+            title="Material Language"
+            intro="Believability is created long before the final render. Every material was developed to respond naturally to light, introducing subtle imperfections and layered surface behaviour."
+          >
+            <MaterialSpecimen
+              specimen="SPECIMEN 001"
+              image="/images/exhibits/motherboard/silicon.webp"
+              imageLabel="Silicon Material"
+              name="Silicon"
+              type="Semiconductor"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "Fine micro-scratches break up perfect reflections.",
+                },
+                {
+                  number: "02",
+                  text: "Subtle fingerprint variation introduces human interaction.",
+                },
+                {
+                  number: "03",
+                  text: "Controlled roughness creates a softer highlight response.",
+                },
+              ]}
+            />
+            <MaterialSpecimen
+              specimen="SPECIMEN 002"
+              image="/images/exhibits/motherboard/aluminium.webp"
+              imageLabel="Aluminium Material"
+              name="Aluminium"
+              type="Metal"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "A brushed finish softens reflections while preserving the machined character of the surface.",
+                },
+                {
+                  number: "02",
+                  text: "Anisotropic highlights reinforce the directional grain produced during manufacturing.",
+                },
+                {
+                  number: "03",
+                  text: "Slight edge wear introduces subtle contrast, suggesting repeated handling without excessive damage.",
+                },
+              ]}
+            />
+            <MaterialSpecimen
+              specimen="SPECIMEN 003"
+              image="/images/exhibits/motherboard/gold.webp"
+              imageLabel="Gold Material"
+              name="Gold"
+              type="Non-Metal"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "High metallic reflectivity creates crisp highlights while maintaining a warm conductive finish.",
+                },
+                {
+                  number: "02",
+                  text: "Low surface roughness preserves clean reflections across electrical contact points.",
+                },
+                {
+                  number: "03",
+                  text: "Subtle tonal variation prevents the plating from appearing uniformly artificial.",
+                },
+              ]}
+            />
+            <MaterialSpecimen
+              specimen="SPECIMEN 004"
+              image="/images/exhibits/motherboard/glass.webp"
+              imageLabel="Glass Material"
+              name="Glass"
+              type="Non-Metal"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "A slightly tinted surface introduces depth while preserving the visibility of underlying details.",
+                },
+                {
+                  number: "02",
+                  text: "Soft Fresnel reflections strengthen edge definition without overpowering the material.",
+                },
+                {
+                  number: "03",
+                  text: "Minimal surface imperfections reduce visual uniformity while maintaining optical clarity.",
+                },
+              ]}
+            />
+            <MaterialSpecimen
+              specimen="SPECIMEN 005"
+              image="/images/exhibits/motherboard/painted metal.webp"
+              imageLabel="Painted Metal Material"
+              name="Painted Metal"
+              type="Metal"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "The painted coating softens metallic reflections, producing a clean industrial finish.",
+                },
+                {
+                  number: "02",
+                  text: "Fine micro-texture introduces subtle light breakup across broad illuminated surfaces.",
+                },
+                {
+                  number: "03",
+                  text: "Slight edge wear exposes the underlying metal, suggesting prolonged mechanical use.",
+                },
+              ]}
+            />
+            <MaterialSpecimen
+              specimen="SPECIMEN 006"
+              image="/images/exhibits/motherboard/pcb.webp"
+              imageLabel="PCB Material"
+              name="PCB"
+              type="Conductor"
+              application="CPU Package"
+              observations={[
+                {
+                  number: "01",
+                  text: "Layered procedural geometry recreates the dense visual complexity of a populated circuit board.",
+                },
+                {
+                  number: "02",
+                  text: "Controlled height variation enhances depth without overwhelming the primary components.",
+                },
+                {
+                  number: "03",
+                  text: "Alternating metallic traces and matte substrates improve visual separation under grazing light.",
+                },
+              ]}
+            />
+
+            <TransitionBlock
+              label="THESIS 002"
+              statement="Every surface tells the truth
+                   about the light that touches it."
+            />
+          </StudySection>
+
+          <StudySection
+            number="03"
+            title="Lighting Experiments"
+            intro="Every lighting setup explored a different relationship between hierarchy, contrast and material response."
+          >
+            <ExperimentGrid
+              experiments={[
+                {
+                  id: "01",
+                  image: "/images/exhibits/motherboard/render1.webp",
+                  title: "Warm Lighting",
+                  note: "",
+                },
+
+                {
+                  id: "02",
+                  image: "/images/exhibits/motherboard/render2.webp",
+                  title: "Flat Lighting",
+                  note: "",
+                },
+
+                {
+                  id: "03",
+                  image: "/images/exhibits/motherboard/render3.webp",
+                  title: "Directional Lighting",
+                  note: "",
+                },
+
+                {
+                  id: "04",
+                  image: "/images/exhibits/motherboard/render4.webp",
+                  title: "Sharp Lighting",
+                  note: "",
+                },
+
+                {
+                  id: "05",
+                  image: "/images/exhibits/motherboard/render5.webp",
+                  title: "Bright Lighting",
+                  note: "",
+                },
+
+                {
+                  id: "06",
+                  image: "/images/exhibits/motherboard/render6.webp",
+                  title: "Final Composition",
+                  note: "",
+                },
+              ]}
+            />
+
+            <TransitionBlock
+              label="THESIS 003"
+              statement="Every lighting setup asks a different question.
+                   Only one tells the right story."
+            />
+          </StudySection>
+
+          <StudySection
+            number="04"
+            title="Final Reconstruction"
+            intro="After rebuilding every element—from composition to material behaviour—the project reached a stage where every visual decision supported the same idea. The final image became a study of deliberate observation rather than technical execution."
+          >
+            <FinalExhibit
+              mediaType="video"
+              media="/videos/exhibits/motherboard/Final-Reconstruction.mp4"
+              software={["Blender", "Cycles", "Geometry Nodes", "2026"]}
+            />
+          </StudySection>
 
           <ReflectionBlock
             title="Light became the design language."
             text="The reconstruction proved that realism alone does not create compelling imagery. Strong visual hierarchy, controlled lighting and deliberate composition transformed the render into a more intentional piece of visual communication."
           />
+        </>
+      )
+    }
 
-          <TransitionBlock
-            label="THESIS 001 "
-            statement=" The geometry established form. 
-                  The materials established character."
-          />
-        </StudySection>
+    {
+      exhibit.slug === "luminance" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
 
-        <StudySection
-          number="02"
-          title="Material Language"
-          intro="Believability is created long before the final render. Every material was developed to respond naturally to light, introducing subtle imperfections and layered surface behaviour."
-        >
-          <MaterialSpecimen
-            specimen="SPECIMEN 001"
-            image="/images/exhibits/motherboard/silicon.webp"
-            imageLabel="Silicon Material"
-            name="Silicon"
-            type="Semiconductor"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "Fine micro-scratches break up perfect reflections.",
-              },
-              {
-                number: "02",
-                text: "Subtle fingerprint variation introduces human interaction.",
-              },
-              {
-                number: "03",
-                text: "Controlled roughness creates a softer highlight response.",
-              },
-            ]}
-          />
-          <MaterialSpecimen
-            specimen="SPECIMEN 002"
-            image="/images/exhibits/motherboard/aluminium.webp"
-            imageLabel="Aluminium Material"
-            name="Aluminium"
-            type="Metal"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "A brushed finish softens reflections while preserving the machined character of the surface.",
-              },
-              {
-                number: "02",
-                text: "Anisotropic highlights reinforce the directional grain produced during manufacturing.",
-              },
-              {
-                number: "03",
-                text: "Slight edge wear introduces subtle contrast, suggesting repeated handling without excessive damage.",
-              },
-            ]}
-          />
-          <MaterialSpecimen
-            specimen="SPECIMEN 003"
-            image="/images/exhibits/motherboard/gold.webp"
-            imageLabel="Gold Material"
-            name="Gold"
-            type="Non-Metal"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "High metallic reflectivity creates crisp highlights while maintaining a warm conductive finish.",
-              },
-              {
-                number: "02",
-                text: "Low surface roughness preserves clean reflections across electrical contact points.",
-              },
-              {
-                number: "03",
-                text: "Subtle tonal variation prevents the plating from appearing uniformly artificial.",
-              },
-            ]}
-          />
-          <MaterialSpecimen
-            specimen="SPECIMEN 004"
-            image="/images/exhibits/motherboard/glass.webp"
-            imageLabel="Glass Material"
-            name="Glass"
-            type="Non-Metal"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "A slightly tinted surface introduces depth while preserving the visibility of underlying details.",
-              },
-              {
-                number: "02",
-                text: "Soft Fresnel reflections strengthen edge definition without overpowering the material.",
-              },
-              {
-                number: "03",
-                text: "Minimal surface imperfections reduce visual uniformity while maintaining optical clarity.",
-              },
-            ]}
-          />
-          <MaterialSpecimen
-            specimen="SPECIMEN 005"
-            image="/images/exhibits/motherboard/painted metal.webp"
-            imageLabel="Painted Metal Material"
-            name="Painted Metal"
-            type="Metal"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "The painted coating softens metallic reflections, producing a clean industrial finish.",
-              },
-              {
-                number: "02",
-                text: "Fine micro-texture introduces subtle light breakup across broad illuminated surfaces.",
-              },
-              {
-                number: "03",
-                text: "Slight edge wear exposes the underlying metal, suggesting prolonged mechanical use.",
-              },
-            ]}
-          />
-          <MaterialSpecimen
-            specimen="SPECIMEN 006"
-            image="/images/exhibits/motherboard/pcb.webp"
-            imageLabel="PCB Material"
-            name="PCB"
-            type="Conductor"
-            application="CPU Package"
-            observations={[
-              {
-                number: "01",
-                text: "Layered procedural geometry recreates the dense visual complexity of a populated circuit board.",
-              },
-              {
-                number: "02",
-                text: "Controlled height variation enhances depth without overwhelming the primary components.",
-              },
-              {
-                number: "03",
-                text: "Alternating metallic traces and matte substrates improve visual separation under grazing light.",
-              },
-            ]}
+          <ExhibitionThesis exhibit={exhibit} />
+
+          <ArchiveCard exhibit={exhibit} />
+
+          <LuminanceOverview />
+
+          <ChallengeApproach />
+
+          <ProductStudy />
+
+          <BrandEvolution />
+
+          <LightingEvolution />
+
+          <CompositionStudies />
+
+          <FinalShowcase />
+
+          <Reflection />
+        </>
+      )
+    }
+
+    {
+      exhibit.slug === "yamaha-sound-mixer" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
+
+          <ExhibitionThesis exhibit={exhibit} />
+
+          <ArchiveCard exhibit={exhibit} />
+
+          <ThesisPlate
+            client:load
+            number="007"
+            quote="Precision becomes invisible when every interaction feels inevitable."
           />
 
-          <TransitionBlock
-            label="THESIS 002"
-            statement="Every surface tells the truth
-                   about the light that touches it."
-          />
-        </StudySection>
-
-        <StudySection
-          number="03"
-          title="Lighting Experiments"
-          intro="Every lighting setup explored a different relationship between hierarchy, contrast and material response."
-        >
-          <ExperimentGrid
-            experiments={[
-              {
-                id: "01",
-                image: "/images/exhibits/motherboard/render1.webp",
-                title: "Warm Lighting",
-                note: "",
-              },
-
-              {
-                id: "02",
-                image: "/images/exhibits/motherboard/render2.webp",
-                title: "Flat Lighting",
-                note: "",
-              },
-
-              {
-                id: "03",
-                image: "/images/exhibits/motherboard/render3.webp",
-                title: "Directional Lighting",
-                note: "",
-              },
-
-              {
-                id: "04",
-                image: "/images/exhibits/motherboard/render4.webp",
-                title: "Sharp Lighting",
-                note: "",
-              },
-
-              {
-                id: "05",
-                image: "/images/exhibits/motherboard/render5.webp",
-                title: "Bright Lighting",
-                note: "",
-              },
-
-              {
-                id: "06",
-                image: "/images/exhibits/motherboard/render6.webp",
-                title: "Final Composition",
-                note: "",
-              },
-            ]}
+          <CuratorNote
+            client:load
+            note="A sound mixer is more than a collection of knobs and sliders. Every control has a purpose, every surface supports the way it's used, and every detail contributes to the product's identity. Recreating this object was an opportunity to study how engineering and design come together to create something that feels both functional and intuitive. The focus was on capturing the balance between functionality and form—where every detail serves a purpose without drawing attention to itself."
           />
 
-          <TransitionBlock
-            label="THESIS 003"
-            statement="Every lighting setup asks a different question.
-                   Only one tells the right story."
+          <SoundMixerOverview />
+
+          <EngineeringStudy />
+
+          <ThesisPlate
+            number="008"
+            quote="Precision begins with proportion, not detail."
           />
-        </StudySection>
 
-        <StudySection
-          number="04"
-          title="Final Reconstruction"
-          intro="After rebuilding every element—from composition to material behaviour—the project reached a stage where every visual decision supported the same idea. The final image became a study of deliberate observation rather than technical execution."
-        >
-          <FinalExhibit
-            mediaType="video"
-            media="/videos/exhibits/motherboard/Final-Reconstruction.mp4"
-            software={["Blender", "Cycles", "Geometry Nodes", "2026"]}
+          <MaterialLanguage />
+
+          <ThesisPlate
+            number="009"
+            quote="Materials communicate purpose before they communicate beauty."
           />
-        </StudySection>
 
-        <ReflectionBlock
-          title="Light became the design language."
-          text="The reconstruction proved that realism alone does not create compelling imagery. Strong visual hierarchy, controlled lighting and deliberate composition transformed the render into a more intentional piece of visual communication."
-        />
-      </>
-    )
-  }
+          <InterfaceDesign />
 
-  {
-    exhibit.slug === "luminance" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
+          <ThesisPlate
+            number="010"
+            quote="The best interfaces explain themselves."
+          />
 
-        <ExhibitionThesis exhibit={exhibit} />
+          <ReflectionSM />
+        </>
+      )
+    }
 
-        <ArchiveCard exhibit={exhibit} />
+    {
+      exhibit.slug === "therasim" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
 
-        <LuminanceOverview />
+          <ExhibitionThesis exhibit={exhibit} />
 
-        <ChallengeApproach />
+          <ArchiveCard exhibit={exhibit} />
 
-        <ProductStudy />
+          <ObservationTS />
 
-        <BrandEvolution />
+          <HeroDesTS />
 
-        <LightingEvolution />
-
-        <CompositionStudies />
-
-        <FinalShowcase />
-
-        <Reflection />
-      </>
-    )
-  }
-
-  {
-    exhibit.slug === "yamaha-sound-mixer" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
-
-        <ExhibitionThesis exhibit={exhibit} />
-
-        <ArchiveCard exhibit={exhibit} />
-
-        <ThesisPlate
-          client:load
-          number="007"
-          quote="Precision becomes invisible when every interaction feels inevitable."
-        />
-
-        <CuratorNote
-          client:load
-          note="A sound mixer is more than a collection of knobs and sliders. Every control has a purpose, every surface supports the way it's used, and every detail contributes to the product's identity. Recreating this object was an opportunity to study how engineering and design come together to create something that feels both functional and intuitive. The focus was on capturing the balance between functionality and form—where every detail serves a purpose without drawing attention to itself."
-        />
-
-        <SoundMixerOverview />
-
-        <EngineeringStudy />
-
-        <ThesisPlate
-          number="008"
-          quote="Precision begins with proportion, not detail."
-        />
-
-        <MaterialLanguage />
-
-        <ThesisPlate
-          number="009"
-          quote="Materials communicate purpose before they communicate beauty."
-        />
-
-        <InterfaceDesign />
-
-        <ThesisPlate
-          number="010"
-          quote="The best interfaces explain themselves."
-        />
-
-        <ReflectionSM />
-      </>
-    )
-  }
-
-  {
-    exhibit.slug === "therasim" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
-
-        <ExhibitionThesis exhibit={exhibit} />
-
-        <ArchiveCard exhibit={exhibit} />
-
-        <ObservationTS />
-
-        <HeroDesTS />
-
-        <CuratorNote
-          client:load
-          note="While exploring the world of psychology education, one question kept resurfacing: how do students prepare for conversations they have never had?
+          <CuratorNote
+            client:load
+            note="While exploring the world of psychology education, one question kept resurfacing: how do students prepare for conversations they have never had?
 
           Cognitive Behavioural Therapy is taught through lectures, textbooks, observation, and supervised learning. These methods build knowledge, but they leave little room for something equally important—practice. Confidence isn't developed by understanding every concept. It grows through repetition, reflection, and experience.
 
           TheraSim began as an attempt to explore that missing space. Rather than redesigning therapy itself, the project asks how future therapists might develop confidence before stepping into their first real clinical conversation."
-        />
+          />
 
-        <Investigation />
+          <Investigation />
 
-        <InvChapters />
+          <InvChapters />
 
-        <SolChapters />
+          <SolChapters />
 
-        <ReflectionTS />
-      </>
-    )
-  }
+          <ReflectionTS />
+        </>
+      )
+    }
 
-  {
-    exhibit.slug === "hidden-polaroid" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
+    {
+      exhibit.slug === "hidden-polaroid" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
 
-        <ExhibitionThesis exhibit={exhibit} />
+          <ExhibitionThesis exhibit={exhibit} />
 
-        <ArchiveCard exhibit={exhibit} />
+          <ArchiveCard exhibit={exhibit} />
 
-        <CuratorNote
-          client:load
-          note="An exploration of Chandigarh beyond its familiar landmarks, where discovery becomes a personal collection of places, stories, and moments."
-        />
+          <CuratorNote
+            client:load
+            note="An exploration of Chandigarh beyond its familiar landmarks, where discovery becomes a personal collection of places, stories, and moments."
+          />
 
-        <HiddenPolaroid />
-      </>
-    )
-  }
+          <HiddenPolaroid />
+        </>
+      )
+    }
 
-  {
-    exhibit.slug === "bsnl-redesign" && (
-      <>
-        <HeroArtwork exhibit={exhibit} />
+    {
+      exhibit.slug === "bsnl-redesign" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
 
-        <ExhibitionThesis exhibit={exhibit} />
+          <ExhibitionThesis exhibit={exhibit} />
 
-        <ArchiveCard exhibit={exhibit} />
+          <ArchiveCard exhibit={exhibit} />
 
-        <OverviewBR />
+          <OverviewBR />
 
-        <ChallengeApproachBR />
+          <ChallengeApproachBR />
 
-        <HeroDesBR />
+          <HeroDesBR />
 
-        <CuratorNote
-          client:load
-          note="Every enduring identity eventually reaches a point where recognition alone is no longer enough. This redesign explores how a national telecom brand can communicate innovation while preserving the familiarity that generations have come to trust. The result is an identity that respects its legacy while confidently speaking to the future."
-        />
+          <CuratorNote
+            client:load
+            note="Every enduring identity eventually reaches a point where recognition alone is no longer enough. This redesign explores how a national telecom brand can communicate innovation while preserving the familiarity that generations have come to trust. The result is an identity that respects its legacy while confidently speaking to the future."
+          />
 
-        <InvestigationBR />
+          <InvestigationBR />
 
-        <ThesisPlate
-          number="014"
-          quote="The strongest identities don't erase their history.
+          <ThesisPlate
+            number="014"
+            quote="The strongest identities don't erase their history.
 They refine it for the future."
-        />
+          />
 
-        <DesignStrategyBR />
+          <DesignStrategyBR />
 
-        <ThesisPlate
-          number="015"
-          quote="Every meaningful symbol begins with a meaningful intention."
-        />
+          <ThesisPlate
+            number="015"
+            quote="Every meaningful symbol begins with a meaningful intention."
+          />
 
-        <ExplorationsBR />
+          <ExplorationsBR />
 
-        <ThesisPlate number="016" quote="Meaning lives in the details." />
+          <ThesisPlate number="016" quote="Meaning lives in the details." />
 
-        <VisualsBR />
+          <VisualsBR />
 
-        <ThesisPlate
-          number="017"
-          quote="An identity is measured by how consistently it lives."
-        />
+          <ThesisPlate
+            number="017"
+            quote="An identity is measured by how consistently it lives."
+          />
 
-        <ReflectionBR />
-      </>
-    )
-  }
+          <ReflectionBR />
+        </>
+      )
+    }
 
-  <ArchivePlaque
-    client:load
-    title={project.title}
-    subtitle={project.subtitle}
-    designer={project.designer}
-    year={project.year}
-    software={project.software}
-    focus={project.focus}
-    quote={project.quote}
-    currentArchiveNumber={project.number}
-    nextArchiveNumber={nextProject.number}
-    nextProject={nextProject.title}
-    nextHref={`/projects/${nextProject.slug}`}
-    archive={archive}
-    currentSlug={project.slug}
-  />
+    <ArchivePlaque
+      client:load
+      title={project.title}
+      subtitle={project.subtitle}
+      designer={project.designer}
+      year={project.year}
+      software={project.software}
+      focus={project.focus}
+      quote={project.quote}
+      currentArchiveNumber={project.number}
+      nextArchiveNumber={nextProject.number}
+      nextProject={nextProject.title}
+      nextHref={`/projects/${nextProject.slug}`}
+      archive={archive}
+      currentSlug={project.slug}
+    />
+  </main>
 </Layout>

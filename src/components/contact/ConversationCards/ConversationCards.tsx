@@ -10,7 +10,7 @@ description:
 
 button:"Begin Project",
 
-href:"mailto:novaversecreatives@gmail.com"
+href:"mailto:akira@novaversecreatives.com"
 },
 
 {
@@ -21,7 +21,7 @@ description:
 
 button:"Schedule Conversation",
 
-href:"mailto:novaversecreatives@gmail.com"
+href:"mailto:akira@novaversecreatives.com"
 },
 
 {

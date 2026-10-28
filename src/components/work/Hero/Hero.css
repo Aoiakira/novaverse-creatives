@@ -58,7 +58,7 @@
 
     letter-spacing:.22em;
 
-    color:rgba(255,255,255,.38);
+    color:var(--color-secondary);
 
 }
 
@@ -223,7 +223,7 @@
 
 @media(max-width:1024px){
 
-    .workHero__container{
+    .workHero__Container{
 
         grid-template-columns:1fr;
 

@@ -54,6 +54,11 @@
     right: -16%;
   }
 
+  .scrollHint {
+    top: auto;
+    bottom: 24px;
+  }
+
   .methodStep__container {
     width: 92%;
     gap: 4rem;

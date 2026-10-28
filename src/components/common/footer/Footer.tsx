@@ -59,7 +59,7 @@ export default function Footer() {
 
         <div className="footerMiddle">
 
-          <nav className="footerNav">
+          <nav className="footerNav" aria-label="Footer navigation">
 
             {navigation.map((item) => (
 
@@ -74,7 +74,7 @@ export default function Footer() {
 
           </nav>
 
-          <nav className="footerSocials">
+          <nav className="footerSocials" aria-label="Social media links">
 
             {socials.map((item) => (
 
