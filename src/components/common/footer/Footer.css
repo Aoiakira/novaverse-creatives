@@ -44,20 +44,14 @@
 
 }
 
-.footerTitle{
-
-    font-family:"Canela";
-
-    font-size:clamp(4rem,10vw,8rem);
-
-    line-height:.9;
-
-    font-weight:400;
-
-    margin-bottom:32px;
-
-    letter-spacing:-.04em;
-
+.footerTitle {
+  font-family: "Canela";
+  font-size: clamp(2.5rem, 7vw, 8rem);
+  line-height: 0.95;
+  font-weight: 400;
+  margin-bottom: 32px;
+  letter-spacing: -0.04em;
+  overflow-wrap: break-word;
 }
 
 .footerDescription{
@@ -172,28 +166,55 @@
 
 }
 
-@media (max-width:900px){
 
-.footerMiddle{
+@media (max-width: 900px) {
+  .footer {
+    padding: 100px 0 32px;
+  }
 
-    flex-direction:column;
+  .footerMiddle {
+    flex-direction: column;
+    gap: 40px;
+  }
 
-    gap:48px;
+  .footerBottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
 
+  .footerNav,
+  .footerSocials {
+    gap: 24px;
+  }
 }
 
-.footerBottom{
+@media (max-width: 480px) {
+  .footer {
+    padding-top: 72px;
+  }
 
-    flex-direction:column;
+  .footerTitle {
+    font-size: clamp(2.2rem, 10vw, 3.2rem);
+  }
 
-    align-items:flex-start;
+  .footerDivider {
+    margin: 48px 0;
+  }
 
-}
+  .footerNav,
+  .footerSocials {
+    gap: 18px;
+  }
 
-.footerTitle{
+  .footerNav a,
+  .footerSocials a {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+  }
 
-    font-size:4rem;
-
-}
-
+  .footerBottom p {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+  }
 }

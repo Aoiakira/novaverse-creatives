@@ -1,105 +1,131 @@
+
 import { useEffect, useState } from "react";
 import "./Navbar.css";
 import { navItems } from "./navItems";
 
 export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-    const [scrolled, setScrolled] = useState(false);
-    const [menuOpen, setMenuOpen] = useState(false);
+  // Detect page scrolling.
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
 
-    useEffect(() => {
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
-        const handleScroll = () => {
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
-            setScrolled(window.scrollY > 20);
+  // Close the mobile menu when Escape is pressed.
+  useEffect(() => {
+    if (!menuOpen) return;
 
-        };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+      }
+    };
 
-        window.addEventListener("scroll", handleScroll);
+    window.addEventListener("keydown", handleKeyDown);
 
-        return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [menuOpen]);
 
-    }, []);
+  // Prevent background scrolling while the mobile menu is open.
+  useEffect(() => {
+    if (!menuOpen) return;
 
-    return (
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
 
-        <>
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [menuOpen]);
 
-            <header className={`navbar ${scrolled ? "scrolled" : ""}`}>
+  // Close the menu when navigating to another page.
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
 
-                <a
-                    href="/"
-                    className="navbarLogo"
-                    aria-label="Novaverse Home"
-                >
+  return (
+    <>
+      <header className={`navbar ${scrolled ? "scrolled" : ""}`}>
+        <a
+          href="/"
+          className="navbarLogo"
+          aria-label="Novaverse Creatives home"
+          onClick={closeMenu}
+        >
+          <img
+            src="/logo.png"
+            alt=""
+            className="navbarLogoDesktop"
+          />
 
-                    <img
-                        src="/logo.png"
-                        alt="Novaverse"
-                        className="navbarLogoDesktop"
-                    />
+          <span>NOVAVERSE CREATIVES</span>
+        </a>
 
-                      NOVAVERSE CREATIVES
+        <nav className="navbarLinks" aria-label="Main navigation">
+          {navItems.map((item) => (
+            <a key={item.title} href={item.href}>
+              {item.title}
+            </a>
+          ))}
+        </nav>
 
-                </a>
+        <div className="navbarActions">
+          <a
+            href="/contact"
+            className="startProject"
+          >
+            CONTACT US
+          </a>
 
-                <nav className="navbarLinks">
+          <button
+            className="mobileMenuButton"
+            type="button"
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? "CLOSE" : "MENU"}
+          </button>
+        </div>
+      </header>
 
-                    {navItems.map(item => (
+      <nav
+        id="mobile-navigation"
+        className={`mobileMenu ${menuOpen ? "open" : ""}`}
+        aria-label="Mobile navigation"
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
+      >
+        {navItems.map((item) => (
+          <a
+            key={item.title}
+            href={item.href}
+            onClick={closeMenu}
+            tabIndex={menuOpen ? 0 : -1}
+          >
+            {item.title}
+          </a>
+        ))}
 
-                        <a
-                            key={item.title}
-                            href={item.href}
-                        >
-
-                            {item.title}
-
-                        </a>
-
-                    ))}
-
-                </nav>
-
-                <div className="navbarActions">
-
-                    <a
-                        href="/contact"
-                        className="startProject"
-                    >
-                        CONTACT US
-                    </a>
-
-                    <button
-                        className="mobileMenuButton"
-                        onClick={() => setMenuOpen(!menuOpen)}
-                    >
-                        MENU
-                    </button>
-
-                </div>
-
-            </header>
-
-            <div className={`mobileMenu ${menuOpen ? "open" : ""}`}>
-
-                {navItems.map(item => (
-
-                    <a
-                        key={item.title}
-                        href={item.href}
-                        onClick={() => setMenuOpen(false)}
-                    >
-
-                        {item.title}
-
-                    </a>
-
-                ))}
-
-            </div>
-
-        </>
-
-    );
-
+        <a
+          href="/contact"
+          onClick={closeMenu}
+          tabIndex={menuOpen ? 0 : -1}
+        >
+          CONTACT US
+        </a>
+      </nav>
+    </>
+  );
 }

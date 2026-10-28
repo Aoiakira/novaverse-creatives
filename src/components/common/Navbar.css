@@ -283,3 +283,47 @@
     }
 
 }
+
+.navbar a:focus-visible,
+.navbar button:focus-visible,
+.mobileMenu a:focus-visible {
+  outline: 2px solid #DAC5A7;
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar,
+  .navbarLogo,
+  .navbarLogo img,
+  .navbarLinks a,
+  .navbarLinks a::after,
+  .mobileMenu {
+    transition-duration: 0.01ms;
+  }
+}
+
+
+/* Mobile navigation: ensure Contact Us is visible */
+@media (max-width: 900px) {
+  .mobileMenu {
+    padding: 100px 20px 40px;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: clamp(20px, 4vh, 32px);
+  }
+
+  .mobileMenu a {
+    display: block;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    line-height: 1.15;
+  }
+
+  .mobileMenu.open {
+    transform: translateY(0);
+  }
+}
