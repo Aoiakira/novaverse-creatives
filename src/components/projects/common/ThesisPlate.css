@@ -113,3 +113,66 @@ gap:.8rem;
 .thesis-divider{
     transform-origin:center;
 }
+
+
+
+/* =========================================
+   THESIS PLATE: MOBILE RESPONSIVE FIX
+========================================= */
+
+@media (max-width: 600px) {
+  .thesis-plate {
+    padding: 4rem 0;
+  }
+
+  .thesis-wrapper {
+    width: 90%;
+  }
+
+  .thesis-label {
+    margin-bottom: 1.75rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.22em;
+  }
+
+  .thesis-text {
+    width: 100%;
+    margin: 0;
+    font-size: clamp(1.8rem, 7.5vw, 2.5rem);
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  .thesis-line {
+    width: 100%;
+    max-width: 140px;
+    margin: 2.5rem auto 1.75rem;
+  }
+
+  .thesis-meta {
+    flex-direction: column;
+    gap: 0.65rem;
+    font-size: 0.64rem;
+    letter-spacing: 0.16em;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 380px) {
+  .thesis-plate {
+    padding: 3rem 0;
+  }
+
+  .thesis-label {
+    margin-bottom: 1.5rem;
+  }
+
+  .thesis-text {
+    font-size: 1.75rem;
+    line-height: 1.25;
+  }
+
+  .thesis-line {
+    margin: 2rem auto 1.5rem;
+  }
+}
