@@ -10,7 +10,7 @@ export const motherboard: Exhibit = {
 
   category: "Spatial Vizualization",
 
-  year: 2026,
+  year: 2023,
 
   descriptions: {
 
@@ -56,7 +56,7 @@ export const motherboard: Exhibit = {
 
     status: "Permanent Collection",
 
-    year: 2026
+    year: 2023
 
   },
 

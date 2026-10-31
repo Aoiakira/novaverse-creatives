@@ -157,7 +157,7 @@ export const archive = [
 
     designer:"Akira",
 
-    year:"2025",
+    year:"2024",
 
     software:[
         "Blender",

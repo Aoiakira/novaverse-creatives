@@ -102,6 +102,65 @@ const socialImage =
   exhibit.slug === "motherboard"
     ? "/images/exhibits/motherboard/final.webp"
     : exhibit.hero.src;
+
+const siteUrl = "https://www.novaversecreatives.com";
+
+const projectUrl = new URL(
+  `/projects/${exhibit.slug}/`,
+  siteUrl
+).toString();
+
+const projectImage = new URL(
+  socialImage,
+  siteUrl
+).toString();
+
+const projectStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": `${projectUrl}#creative-work`,
+  name: exhibit.title,
+  description: exhibit.descriptions.long,
+  url: projectUrl,
+  image: projectImage,
+  genre: exhibit.category,
+  keywords: exhibit.metadata.focus,
+  dateCreated: String(exhibit.year),
+  creator: {
+    "@type": "Person",
+    name: project.designer
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "NOVAVERSE CREATIVES",
+    url: `${siteUrl}/`
+  }
+};
+
+const breadcrumbStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: `${siteUrl}/`
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Work",
+      item: `${siteUrl}/work/`
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
+      name: exhibit.title,
+      item: projectUrl
+    }
+  ]
+};
 ---
 
 <Layout
@@ -622,4 +681,13 @@ They refine it for the future."
       currentSlug={project.slug}
     />
   </main>
+  <script
+  type="application/ld+json"
+  set:html={JSON.stringify(projectStructuredData).replace(/</g, "\\u003c")}
+/>
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, "\\u003c")}
+/>
 </Layout>

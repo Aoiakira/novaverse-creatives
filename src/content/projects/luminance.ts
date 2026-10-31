@@ -69,7 +69,7 @@ export const luminance: Exhibit = {
 
     status: "Permanent Collection",
 
-    year: 2026
+    year: 2025
 
   },
 
