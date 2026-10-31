@@ -1,28 +1,22 @@
 ---
-import "../styles/globals.css";
-import { exhibits } from "../lib/exhibits";
 import Hero from "../components/about/Hero/Hero";
-import Navbar from "../components/common/Navbar";
 import Curator from "../components/about/Curator/Curator";
 import Philosophy from "../components/about/Philosophy/Philosophy";
 import Journey from "../components/about/Journey/Journey";
 import Disciplines from "../components/about/Disciplines/Disciplines";
 import Studio from "../components/about/Studio/Studio";
 import CTA from "../components/about/CTA/CTA";
-import Footer from "../components/common/footer/Footer";
 import "../components/about/AboutResponsive/AboutResponsive.css";
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
-import SEO from "../components/common/SEO.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-  <SEO
-    title="About NOVAVERSE CREATIVES | Independent Design Studio"
-    description="Meet NOVAVERSE CREATIVES, an independent multidisciplinary design studio combining research, visual craft and thoughtful experience design."
-  />
-</head>
-<GoogleAnalytics />
-<Navbar client:load />
+<BaseLayout
+  title="About NOVAVERSE CREATIVES | Independent Design Studio"
+  description="Meet NOVAVERSE CREATIVES, an independent multidisciplinary design studio combining research, visual craft and thoughtful experience design."
+>
+
+
+
 <main>
   <Hero client:load />
 
@@ -38,5 +32,4 @@ import SEO from "../components/common/SEO.astro";
 
   <CTA />
 </main>
-
-<Footer />
+</BaseLayout>

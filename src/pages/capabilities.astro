@@ -1,26 +1,20 @@
 ---
-import "../styles/globals.css";
-import { exhibits } from "../lib/exhibits";
 import Hero from "../components/capabilities/Hero/Hero";
-import Navbar from "../components/common/Navbar";
 import Navigator from "../components/capabilities/Navigator/Navigator";
 import Process from "../components/capabilities/Process/Process";
 import FAQ from "../components/capabilities/FAQ/FAQ";
 import CTA from "../components/capabilities/CTA/CTA";
-import Footer from "../components/common/footer/Footer";
 import "../components/capabilities/CapabilitiesResponsive/CapabilitiesResponsive.css";
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
-import SEO from "../components/common/SEO.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-  <SEO
-    title="Design Services | NOVAVERSE CREATIVES"
-    description="Explore UX/UI and experience design, 3D and architectural visualization, motion, branding, product design, and XR/VR services."
-  />
-</head>
-<GoogleAnalytics />
-<Navbar client:load />
+<BaseLayout
+  title="Design Services | NOVAVERSE CREATIVES"
+  description="Explore UX/UI and experience design, 3D and architectural visualization, motion, branding, product design, and XR/VR services."
+>
+
+
+
 <main>
   <Hero client:load />
 
@@ -32,5 +26,4 @@ import SEO from "../components/common/SEO.astro";
 
   <CTA client:load />
 </main>
-
-<Footer />
+</BaseLayout>

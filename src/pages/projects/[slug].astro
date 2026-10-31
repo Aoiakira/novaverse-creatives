@@ -1,7 +1,6 @@
 ---
 import Layout from "../../layouts/BaseLayout.astro";
 
-import Navbar from "../../components/common/Navbar";
 import ExhibitionHero from "../../components/exhibition/hero/ExhibitionHero";
 import HeroArtwork from "../../components/exhibition/hero/HeroArtwork";
 import ArchiveCard from "../../components/exhibition/hero/ArchiveCard";
@@ -58,8 +57,6 @@ import ReflectionBR from "../../components/projects/bsnl-redesign/Reflection";
 import "../../components/projects/bsnl-redesign/DesignStrategyResponsive.css";
 import HiddenPolaroid from "../../components/projects/hidden-polaroid/HiddenPolaroid";
 import "../../components/projects/hidden-polaroid/HiddenPolaroidResponsive.css";
-import GoogleAnalytics from "../../components/common/GoogleAnalytics.astro";
-
 import { exhibits } from "../../lib/exhibits";
 
 export async function getStaticPaths() {
@@ -115,9 +112,7 @@ const socialImage =
   openGraphImageAlt={metadata.imageAlt}
   openGraphType="article"
 >
-  <GoogleAnalytics />
-  <Navbar client:load />
-
+  
   <main>
     <ExhibitionHero exhibit={exhibit} />
 

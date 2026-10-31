@@ -1,28 +1,22 @@
 ---
-import "../styles/globals.css";
-import { exhibits } from "../lib/exhibits";
 
-import Navbar from "../components/common/Navbar";
 import Hero from "../components/contact/Hero/Hero";
 import ContactForm from "../components/contact/ContactForm/ContactForm";
 import ConversationCards from "../components/contact/ConversationCards/ConversationCards";
 import ContactInfo from "../components/contact/ContactInfo/ContactInfo";
 import FAQ from "../components/contact/FAQ/FAQ";
 import Finale from "../components/contact/Finale/Finale";
-import Footer from "../components/common/footer/Footer";
 import "../components/contact/ContactResponsive/ContactResponsive.css";
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
-import SEO from "../components/common/SEO.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-  <SEO
-    title="Contact NOVAVERSE CREATIVES | Project Inquiries"
-    description="Start a project conversation with NOVAVERSE CREATIVES about UX/UI, visualization, branding, motion, product design or immersive experiences."
-  />
-</head>
-<GoogleAnalytics />
-<Navbar client:load />
+<BaseLayout
+  title="Contact NOVAVERSE CREATIVES | Project Inquiries"
+  description="Start a project conversation with NOVAVERSE CREATIVES about UX/UI, visualization, branding, motion, product design or immersive experiences."
+>
+
+
+
 
 <main>
   <Hero client:load />
@@ -37,5 +31,4 @@ import SEO from "../components/common/SEO.astro";
 
   <Finale />
 </main>
-
-<Footer />
+</BaseLayout>

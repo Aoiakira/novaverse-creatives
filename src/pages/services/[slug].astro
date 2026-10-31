@@ -1,7 +1,5 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import Navbar from "../../components/common/Navbar";
-import GoogleAnalytics from "../../components/common/GoogleAnalytics.astro";
 import ServiceLanding from "../../components/services/ServiceLanding.astro";
 import "../../components/services/ServiceLanding.css";
 import { services } from "../../content/services";
@@ -41,9 +39,7 @@ const serviceSchema = {
   openGraphImage="/images/home/typewriter.webp"
   openGraphImageAlt="NOVAVERSE CREATIVES studio identity"
 >
-  <GoogleAnalytics />
-  <Navbar client:load />
-  <main>
+    <main>
     <ServiceLanding service={service} />
   </main>
   <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />

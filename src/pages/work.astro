@@ -1,25 +1,19 @@
 ---
 import { exhibits } from "../lib/exhibits";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Navbar from "../components/common/Navbar";
-
 import Hero from "../components/work/Hero/Hero";
 import ArchiveNavigator from "../components/work/ArchiveNavigator/ArchiveNavigator";
 import ArchiveStats from "../components/work/ArchiveStats/ArchiveStats";
 import Archive from "../components/work/Archive/Archive";
 import CTA from "../components/work/CTA/CTA";
-import Footer from "../components/common/footer/Footer";
 import "../components/work/WorkResponsive/WorkResponsive.css";
 
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
 ---
 
-<GoogleAnalytics />
 <BaseLayout
   title="Selected Work | Design and Visualization Projects | NOVAVERSE CREATIVES"
   description="Explore selected UX, branding, product visualization, industrial design and immersive experience projects by NOVAVERSE CREATIVES."
 >
-  <Navbar client:load />
 
   <main>
     <Hero client:load />

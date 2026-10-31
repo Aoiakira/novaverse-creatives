@@ -1,7 +1,4 @@
 ---
-import "../styles/globals.css";
-import { exhibits } from "../lib/exhibits";
-import Navbar from "../components/common/Navbar";
 
 import NovaChat from "../components/nova/NovaChat";
 import Prologue from "../components/home/prologue/Prologue";
@@ -10,22 +7,19 @@ import Gallery from "../components/home/gallery/Gallery";
 import Practice from "../components/home/practice/Practice";
 import Laboratory from "../components/home/laboratory/Laboratory";
 import Epilogue from "../components/home/epilogue/Epilogue";
-import Footer from "../components/common/footer/Footer";
 import "../components/home/HomeResponsive/HomeResponsive.css";
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
-import SEO from "../components/common/SEO.astro";
 import OrganizationSchema from "../components/common/OrganizationSchema.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-  <SEO
-    title="Novaverse Creatives | Multidisciplinary Design Studio India"
-    description="Multidisciplinary design studio serving Delhi NCR and India, creating UX/UI experiences, 3D visualization, brand identities, motion, product design and immersive work."
-  />
-  <OrganizationSchema />
-</head>
-<GoogleAnalytics />
-<Navbar client:load />
+<BaseLayout
+  title="Novaverse Creatives | Multidisciplinary Design Studio India"
+  description="Multidisciplinary design studio serving Delhi NCR and India, creating UX/UI experiences, 3D visualization, brand identities, motion, product design and immersive work."
+>
+<OrganizationSchema />
+
+
+
 
 <main>
   <Prologue />
@@ -41,6 +35,7 @@ import OrganizationSchema from "../components/common/OrganizationSchema.astro";
   <Epilogue />
 </main>
 
-<Footer />
+
 
 <NovaChat client:load />
+</BaseLayout>

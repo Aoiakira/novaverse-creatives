@@ -1,25 +1,19 @@
 ---
-import "../styles/globals.css";
-import { exhibits } from "../lib/exhibits";
-import Navbar from "../components/common/Navbar";
 import Collection from "../components/lab/Collection/Collection";
 import Hero from "../components/lab/Hero/Hero";
 import Navigator from "../components/lab/Navigator/Navigator";
 import CTA from "../components/lab/CTA/CTA";
-import Footer from "../components/common/footer/Footer";
 import "../components/lab/LabResponsive/LabResponsive.css";
-import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
-import SEO from "../components/common/SEO.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-  <SEO
-    title="The Lab | Creative Experiments by NOVAVERSE CREATIVES"
-    description="Explore visual experiments, material and lighting studies, motion explorations and independent design studies from the NOVAVERSE CREATIVES Lab."
-  />
-</head>
-<GoogleAnalytics />
-<Navbar client:load />
+<BaseLayout
+  title="The Lab | Creative Experiments by NOVAVERSE CREATIVES"
+  description="Explore visual experiments, material and lighting studies, motion explorations and independent design studies from the NOVAVERSE CREATIVES Lab."
+>
+
+
+
 <main>
   <Hero client:load />
 
@@ -274,5 +268,4 @@ import SEO from "../components/common/SEO.astro";
 
   <CTA />
 </main>
-
-<Footer />
+</BaseLayout>
