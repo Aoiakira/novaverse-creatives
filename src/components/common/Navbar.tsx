@@ -79,7 +79,13 @@ export default function Navbar() {
           aria-label="Novaverse Creatives home"
           onClick={closeMenu}
         >
-          <img src="/logo.png" alt="" className="navbarLogoDesktop" />
+          <img
+  src="/logo.webp"
+  alt=""
+  className="navbarLogoDesktop"
+  width="256"
+  height="194"
+/>
           <span>NOVAVERSE CREATIVES</span>
         </a>
 

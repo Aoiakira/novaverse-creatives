@@ -3,28 +3,32 @@ import "./Gallery.css";
 const projects = [
 
     {
-        id:"001",
-        title:"Luminance",
-        category:"Luxury Product Visualization",
-        image:"/images/gallery/luminance.webp",
-        href:"/projects/luminance"
-    },
-
-    {
-        id:"002",
-        title:"BSNL Brand Identity",
-        category:"UX Design & Branding",
-        image:"/images/gallery/bsnl.webp",
-        href:"/projects/bsnl-redesign"
-    },
-
-    {
-        id:"003",
-        title:"TheraSim",
-        category:"Virtual Reality Healthcare",
-        image:"/images/gallery/therasim.webp",
-        href:"/projects/therasim"
-    }
+  id: "001",
+  title: "Luminance",
+  category: "Luxury Product Visualization",
+  image: "/images/gallery/luminance.webp",
+  width: 1301,
+  height: 732,
+  href: "/projects/luminance"
+},
+{
+  id: "002",
+  title: "BSNL Brand Identity",
+  category: "UX Design & Branding",
+  image: "/images/gallery/bsnl.webp",
+  width: 1302,
+  height: 868,
+  href: "/projects/bsnl-redesign"
+},
+{
+  id: "003",
+  title: "TheraSim",
+  category: "Virtual Reality Healthcare",
+  image: "/images/gallery/therasim.webp",
+  width: 1302,
+  height: 868,
+  href: "/projects/therasim"
+}
 
 ];
 
@@ -66,10 +70,12 @@ className="galleryItem"
 <div className="galleryImage">
 
 <img
-    src={project.image}
-    alt={project.title}
-    loading="lazy"
-    decoding="async"
+  src={project.image}
+  alt={project.title}
+  width={project.width}
+  height={project.height}
+  loading="lazy"
+  decoding="async"
 />
 
 </div>
