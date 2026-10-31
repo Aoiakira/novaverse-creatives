@@ -36,6 +36,7 @@ description:"Technical visualization exploring cinematic lighting and material r
 
 image:"/images/work/motherboard.webp",
 
+
 href:"/projects/motherboard"
 
 },
@@ -171,6 +172,10 @@ onLeave={()=>setActive(null)}
 src={active.image}
 
 alt={active.title}
+
+loading="lazy"
+
+decoding="async"
 
 />
 

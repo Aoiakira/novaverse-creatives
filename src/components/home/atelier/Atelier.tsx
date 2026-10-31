@@ -37,9 +37,11 @@ export default function Atelier() {
     <div className="atelier-workstation">
 
         <img
-            src="/images/atelier/motherboard-workspace.webp"
-            alt="Blender Motherboard Workspace"
-        />
+    src="/images/atelier/motherboard-workspace.webp"
+    alt="Blender Motherboard Workspace"
+    loading="lazy"
+    decoding="async"
+/>
 
         <div className="atelier-plaque">
 

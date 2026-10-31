@@ -65,11 +65,10 @@ className="experiment"
 <div className="experimentImage">
 
 <img
-
-src={experiment.image}
-
-alt={experiment.title}
-
+    src={experiment.image}
+    alt={experiment.title}
+    loading="lazy"
+    decoding="async"
 />
 
 </div>

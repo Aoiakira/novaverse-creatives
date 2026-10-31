@@ -60,9 +60,12 @@ export default function Prologue() {
                 <div className="heroObject">
 
                     <img
-                        src="/images/home/typewriter.webp"
-                        alt="Typewriter"
-                    />
+    src="/images/home/typewriter.webp"
+    alt="Typewriter"
+    loading="eager"
+    fetchPriority="high"
+    decoding="async"
+/>
 
                 </div>
 

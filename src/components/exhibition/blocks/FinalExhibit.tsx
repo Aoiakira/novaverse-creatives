@@ -21,9 +21,10 @@ export default function FinalExhibit({
   {mediaType === "image" ? (
 
     <img
-      src={media}
-      className="hero-image"
-    />
+  src={media}
+  className="hero-image"
+  alt="Final visual presentation of the project"
+/>
 
   ) : (
 

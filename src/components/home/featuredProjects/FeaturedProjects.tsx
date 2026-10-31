@@ -96,8 +96,10 @@ ENTER EXHIBIT &rarr;
 <div className="projectImage">
 
 <img
-src={project.image}
-alt={project.title}
+    src={project.image}
+    alt={project.title}
+    loading="lazy"
+    decoding="async"
 />
 
 </div>
