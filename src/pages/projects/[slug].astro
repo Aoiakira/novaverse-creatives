@@ -45,7 +45,7 @@ import HeroDesTS from "../../components/projects/therasim/HeroDescription";
 import Investigation from "../../components/projects/therasim/Investigation";
 import InvChapters from "../../components/projects/therasim/Act1";
 import SolChapters from "../../components/projects/therasim/Act2";
-import "../../components/projects/therasim/TheraSimResponsive.css";
+import "../../components/projects/therasim/TherasimResponsive.css";
 import ReflectionTS from "../../components/projects/therasim/Reflection";
 import OverviewBR from "../../components/projects/bsnl-redesign/Overview";
 import ChallengeApproachBR from "../../components/projects/bsnl-redesign/ChallengeApproach";
@@ -101,9 +101,10 @@ const projectMetadata: Record<string, { title: string; imageAlt: string }> = {
 };
 
 const metadata = projectMetadata[exhibit.slug];
-const socialImage = exhibit.slug === "motherboard"
-  ? "/images/exhibits/motherboard/final.webp"
-  : exhibit.hero.src;
+const socialImage =
+  exhibit.slug === "motherboard"
+    ? "/images/exhibits/motherboard/final.webp"
+    : exhibit.hero.src;
 ---
 
 <Layout
