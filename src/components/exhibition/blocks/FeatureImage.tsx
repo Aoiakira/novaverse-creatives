@@ -1,4 +1,5 @@
 import "./FeatureImage.css";
+import ResponsiveImage from "../../common/ResponsiveImage";
 
 interface Props {
   image: string;
@@ -15,20 +16,18 @@ export default function FeatureImage({
 }: Props) {
   return (
     <section className="feature-image">
-
-      <img
+      <ResponsiveImage
         src={image}
         alt={alt}
+        sizes="(max-width: 900px) 92vw, 1000px"
+        loading="lazy"
+        decoding="async"
       />
 
       <div className="feature-copy">
-
         <h3>{caption}</h3>
-
         <p>{description}</p>
-
       </div>
-
     </section>
   );
 }

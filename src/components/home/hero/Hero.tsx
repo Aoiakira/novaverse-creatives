@@ -1,4 +1,5 @@
 import "./Hero.css";
+import ResponsiveImage from "../../common/ResponsiveImage";
 
 export default function Hero() {
   return (
@@ -42,8 +43,8 @@ export default function Hero() {
         <div className="heroVisual">
 
           <img
-  src="/public/images/home/logo.webp"
-  alt="Vintage typewriter in a dark studio setting"
+  src="/logo.webp"
+  alt="novaverse logo"
   width="1302"
   height="1302"
   fetchPriority="high"

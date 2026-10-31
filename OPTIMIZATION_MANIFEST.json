@@ -1,0 +1,171 @@
+{
+  "assets": {
+    "/images/lab/material-study.webp": {
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "width": 480,
+          "path": "/images/lab/material-study-480.webp"
+        },
+        {
+          "width": 768,
+          "path": "/images/lab/material-study-768.webp"
+        },
+        {
+          "width": 1100,
+          "path": "/images/lab/material-study-1100.webp"
+        },
+        {
+          "width": 1536,
+          "path": "/images/lab/material-study-1536.webp"
+        }
+      ]
+    },
+    "/images/gallery/bsnl.webp": {
+      "width": 1302,
+      "height": 868,
+      "variants": [
+        {
+          "width": 480,
+          "path": "/images/gallery/bsnl-480.webp"
+        },
+        {
+          "width": 768,
+          "path": "/images/gallery/bsnl-768.webp"
+        },
+        {
+          "width": 1100,
+          "path": "/images/gallery/bsnl-1100.webp"
+        },
+        {
+          "width": 1302,
+          "path": "/images/gallery/bsnl-1302.webp"
+        }
+      ]
+    },
+    "/images/gallery/therasim.webp": {
+      "width": 1302,
+      "height": 868,
+      "variants": [
+        {
+          "width": 480,
+          "path": "/images/gallery/therasim-480.webp"
+        },
+        {
+          "width": 768,
+          "path": "/images/gallery/therasim-768.webp"
+        },
+        {
+          "width": 1100,
+          "path": "/images/gallery/therasim-1100.webp"
+        },
+        {
+          "width": 1302,
+          "path": "/images/gallery/therasim-1302.webp"
+        }
+      ]
+    },
+    "/images/home/typewriter.webp": {
+      "width": 1302,
+      "height": 1302,
+      "variants": [
+        {
+          "width": 480,
+          "path": "/images/home/typewriter-480.webp"
+        },
+        {
+          "width": 768,
+          "path": "/images/home/typewriter-768.webp"
+        },
+        {
+          "width": 1100,
+          "path": "/images/home/typewriter-1100.webp"
+        },
+        {
+          "width": 1302,
+          "path": "/images/home/typewriter-1302.webp"
+        }
+      ]
+    },
+    "/images/gallery/luminance.webp": {
+      "width": 1301,
+      "height": 732,
+      "variants": [
+        {
+          "width": 480,
+          "path": "/images/gallery/luminance-480.webp"
+        },
+        {
+          "width": 768,
+          "path": "/images/gallery/luminance-768.webp"
+        },
+        {
+          "width": 1100,
+          "path": "/images/gallery/luminance-1100.webp"
+        },
+        {
+          "width": 1301,
+          "path": "/images/gallery/luminance-1301.webp"
+        }
+      ]
+    },
+    "/logo.webp": {
+      "width": 256,
+      "height": 194,
+      "variants": [
+        {
+          "width": 96,
+          "path": "/logo-96.webp"
+        },
+        {
+          "width": 180,
+          "path": "/logo-180.webp"
+        },
+        {
+          "width": 256,
+          "path": "/logo-256.webp"
+        }
+      ]
+    }
+  },
+  "generated_files": [
+    "README.txt",
+    "public/logo-256.webp",
+    "public/logo-180.webp",
+    "public/logo-96.webp",
+    "public/images/lab/material-study-1100.webp",
+    "public/images/lab/material-study-768.webp",
+    "public/images/lab/material-study-1536.webp",
+    "public/images/lab/material-study-480.webp",
+    "public/images/home/typewriter-1302.webp",
+    "public/images/home/typewriter-480.webp",
+    "public/images/home/typewriter-768.webp",
+    "public/images/home/typewriter-1100.webp",
+    "public/images/gallery/bsnl-768.webp",
+    "public/images/gallery/luminance-1100.webp",
+    "public/images/gallery/luminance-1301.webp",
+    "public/images/gallery/therasim-1302.webp",
+    "public/images/gallery/therasim-480.webp",
+    "public/images/gallery/luminance-768.webp",
+    "public/images/gallery/bsnl-1302.webp",
+    "public/images/gallery/therasim-768.webp",
+    "public/images/gallery/luminance-480.webp",
+    "public/images/gallery/bsnl-1100.webp",
+    "public/images/gallery/bsnl-480.webp",
+    "public/images/gallery/therasim-1100.webp",
+    "src/layouts/BaseLayout.astro",
+    "src/styles/typography.css",
+    "src/components/common/ResponsiveImage.tsx",
+    "src/components/gallery/Exhibit.tsx",
+    "src/components/projects/common/ImageSection.tsx",
+    "src/components/projects/common/Gallery.tsx",
+    "src/components/projects/common/ImagePair.tsx",
+    "src/components/home/hero/Hero.tsx",
+    "src/components/home/prologue/Prologue.tsx",
+    "src/components/home/laboratory/Laboratory.tsx",
+    "src/components/home/gallery/Gallery.tsx",
+    "src/components/exhibition/blocks/GalleryBlock.tsx",
+    "src/components/exhibition/blocks/FeatureImage.tsx"
+  ]
+}

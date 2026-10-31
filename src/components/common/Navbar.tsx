@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import "./Navbar.css";
 import { navItems } from "./navItems";
 import { services } from "../../content/services";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -79,12 +80,14 @@ export default function Navbar() {
           aria-label="Novaverse Creatives home"
           onClick={closeMenu}
         >
-          <img
+          <ResponsiveImage
   src="/logo.webp"
   alt="novaverse logo"
   className="navbarLogoDesktop"
-  width="256"
-  height="194"
+  width={256}
+  height={194}
+  sizes="90px"
+  decoding="async"
 />
           <span>NOVAVERSE CREATIVES</span>
         </a>
