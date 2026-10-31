@@ -12,6 +12,7 @@ type AssetDefinition = {
 };
 
 const responsiveAssets: Record<string, AssetDefinition> = {
+  "/images/lab/object.webp": { width: 1536, height: 1024, variants: [{ width: 480, src: "/images/lab/object-480.webp" }, { width: 768, src: "/images/lab/object-768.webp" }, { width: 1100, src: "/images/lab/object-1100.webp" }, { width: 1536, src: "/images/lab/object-1536.webp" }] },
   "/images/lab/material-study.webp": { width: 1536, height: 1024, variants: [{ width: 480, src: "/images/lab/material-study-480.webp" }, { width: 768, src: "/images/lab/material-study-768.webp" }, { width: 1100, src: "/images/lab/material-study-1100.webp" }, { width: 1536, src: "/images/lab/material-study-1536.webp" }] },
   "/images/gallery/bsnl.webp": { width: 1302, height: 868, variants: [{ width: 480, src: "/images/gallery/bsnl-480.webp" }, { width: 768, src: "/images/gallery/bsnl-768.webp" }, { width: 1100, src: "/images/gallery/bsnl-1100.webp" }, { width: 1302, src: "/images/gallery/bsnl-1302.webp" }] },
   "/images/gallery/therasim.webp": { width: 1302, height: 868, variants: [{ width: 480, src: "/images/gallery/therasim-480.webp" }, { width: 768, src: "/images/gallery/therasim-768.webp" }, { width: 1100, src: "/images/gallery/therasim-1100.webp" }, { width: 1302, src: "/images/gallery/therasim-1302.webp" }] },

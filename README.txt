@@ -7,7 +7,7 @@ CONTENTS
 - Updated React image components
 - Updated src/styles/typography.css (font-display: swap)
 - Updated src/layouts/BaseLayout.astro (three local font preloads)
-- public/images/... responsive WebP variants for six Lighthouse-identified assets
+- public/images/... responsive WebP variants for seven optimized assets, including the 373 KB object.webp
 
 IMPORTANT
 1. Back up your current project before applying this patch.
@@ -18,6 +18,7 @@ IMPORTANT
    material-study-768.webp
    material-study-1100.webp
    material-study-1536.webp
+   object-480.webp, object-768.webp, object-1100.webp, object-1536.webp
 5. ResponsiveImage only emits srcset for the six explicitly mapped assets.
    Other images continue to use their original src and remain visually unchanged.
 6. The existing image classes and CSS layout rules are preserved.
