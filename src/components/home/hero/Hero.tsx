@@ -42,7 +42,7 @@ export default function Hero() {
         <div className="heroVisual">
 
           <img
-  src="/images/home/typewriter.webp"
+  src="/public/images/home/logo.webp"
   alt="Vintage typewriter in a dark studio setting"
   width="1302"
   height="1302"
