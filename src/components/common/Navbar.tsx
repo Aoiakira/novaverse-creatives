@@ -80,7 +80,7 @@ export default function Navbar() {
           onClick={closeMenu}
         >
           <img
-  src="/images/logo.webp"
+  src="/logo.webp"
   alt="novaverse logo"
   className="navbarLogoDesktop"
   width="256"
