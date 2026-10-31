@@ -1,5 +1,4 @@
 ---
-
 import NovaChat from "../components/nova/NovaChat";
 import Prologue from "../components/home/prologue/Prologue";
 import Philosophy from "../components/home/philosophy/Philosophy";
@@ -15,27 +14,25 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 <BaseLayout
   title="Novaverse Creatives | Multidisciplinary Design Studio India"
   description="Multidisciplinary design studio serving Delhi NCR and India, creating UX/UI experiences, 3D visualization, brand identities, motion, product design and immersive work."
+  openGraphImage="/images/hero/typewriter-hero.webp"
+  openGraphImageAlt="A typewriter in the NOVAVERSE CREATIVES studio"
 >
-<OrganizationSchema />
 
+  <OrganizationSchema />
 
+  <main>
+    <Prologue />
 
+    <Gallery />
 
-<main>
-  <Prologue />
+    <Philosophy />
 
-  <Gallery />
+    <Practice />
 
-  <Philosophy />
+    <Laboratory />
 
-  <Practice />
+    <Epilogue />
+  </main>
 
-  <Laboratory />
-
-  <Epilogue />
-</main>
-
-
-
-<NovaChat client:load />
+  <NovaChat client:load />
 </BaseLayout>
