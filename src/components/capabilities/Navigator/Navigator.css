@@ -163,3 +163,22 @@
     }
 
 }
+.navigatorExploreLink{
+    display:inline-flex;
+    width:max-content;
+    margin-top:28px;
+    padding-bottom:10px;
+    border-bottom:1px solid rgba(199,166,106,.65);
+    color:#DAC5A7;
+    font-family:"IBM Plex Mono";
+    font-size:.68rem;
+    letter-spacing:.14em;
+    transition:color .25s,border-color .25s;
+}
+.navigatorExploreLink:hover{
+    color:#F4EFE8;
+    border-color:#F4EFE8;
+}
+@media(prefers-reduced-motion:reduce){
+    .navigatorExploreLink{transition:none}
+}

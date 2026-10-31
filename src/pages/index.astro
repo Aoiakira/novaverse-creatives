@@ -13,8 +13,17 @@ import Epilogue from "../components/home/epilogue/Epilogue";
 import Footer from "../components/common/footer/Footer";
 import "../components/home/HomeResponsive/HomeResponsive.css";
 import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
+import SEO from "../components/common/SEO.astro";
+import OrganizationSchema from "../components/common/OrganizationSchema.astro";
 ---
 
+<head>
+  <SEO
+    title="Novaverse Creatives | Multidisciplinary Design Studio India"
+    description="Multidisciplinary design studio serving Delhi NCR and India, creating UX/UI experiences, 3D visualization, brand identities, motion, product design and immersive work."
+  />
+  <OrganizationSchema />
+</head>
 <GoogleAnalytics />
 <Navbar client:load />
 

@@ -1,59 +1,73 @@
-
 import { useEffect, useRef, useState } from "react";
 import "./Navbar.css";
 import { navItems } from "./navItems";
+import { services } from "../../content/services";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
+  const servicesDropdownRef = useRef<HTMLDivElement>(null);
 
-  // Detect page scrolling.
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-
+    const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close the mobile menu when Escape is pressed.
+  // Escape closes either navigation layer. Restore focus to the relevant trigger.
   useEffect(() => {
-    if (!menuOpen) return;
+    if (!menuOpen && !servicesOpen) return;
 
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
+      if (event.key !== "Escape") return;
+
+      if (menuOpen) {
         setMenuOpen(false);
+        setMobileServicesOpen(false);
         mobileMenuButtonRef.current?.focus();
+      } else {
+        setServicesOpen(false);
+        servicesDropdownRef.current?.querySelector("button")?.focus();
       }
     };
 
     window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      window.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [menuOpen]);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [menuOpen, servicesOpen]);
 
   // Prevent background scrolling while the mobile menu is open.
   useEffect(() => {
     if (!menuOpen) return;
-
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-
     return () => {
       document.body.style.overflow = previousOverflow;
     };
   }, [menuOpen]);
 
-  // Close the menu when navigating to another page.
+  // Close the desktop dropdown when clicking elsewhere.
+  useEffect(() => {
+    if (!servicesOpen) return;
+
+    const handlePointerDown = (event: PointerEvent) => {
+      if (
+        servicesDropdownRef.current &&
+        !servicesDropdownRef.current.contains(event.target as Node)
+      ) {
+        setServicesOpen(false);
+      }
+    };
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    return () => document.removeEventListener("pointerdown", handlePointerDown);
+  }, [servicesOpen]);
+
   const closeMenu = () => {
     setMenuOpen(false);
+    setMobileServicesOpen(false);
   };
 
   return (
@@ -65,12 +79,7 @@ export default function Navbar() {
           aria-label="Novaverse Creatives home"
           onClick={closeMenu}
         >
-          <img
-            src="/logo.png"
-            alt=""
-            className="navbarLogoDesktop"
-          />
-
+          <img src="/logo.png" alt="" className="navbarLogoDesktop" />
           <span>NOVAVERSE CREATIVES</span>
         </a>
 
@@ -80,16 +89,43 @@ export default function Navbar() {
               {item.title}
             </a>
           ))}
+
+          <div
+            className={`navbarDropdown ${servicesOpen ? "is-open" : ""}`}
+            ref={servicesDropdownRef}
+          >
+            <button
+              type="button"
+              className="navbarDropdownTrigger"
+              aria-expanded={servicesOpen}
+              aria-haspopup="true"
+              aria-controls="desktop-services-menu"
+              onClick={() => setServicesOpen((open) => !open)}
+            >
+              Services <span className="dropdownChevron" aria-hidden="true" />
+            </button>
+            <div
+              id="desktop-services-menu"
+              className="navbarDropdownMenu"
+              aria-label="Services"
+              aria-hidden={!servicesOpen}
+            >
+              <a className="navbarDropdownOverview" href="/services/">
+                All services <span aria-hidden="true">↗</span>
+              </a>
+              {services.map((service) => (
+                <a key={service.slug} href={`/services/${service.slug}/`}>
+                  {service.name}
+                </a>
+              ))}
+            </div>
+          </div>
         </nav>
 
         <div className="navbarActions">
-          <a
-            href="/contact"
-            className="startProject"
-          >
+          <a href="/contact" className="startProject">
             CONTACT US
           </a>
-
           <button
             ref={mobileMenuButtonRef}
             className="mobileMenuButton"
@@ -120,6 +156,42 @@ export default function Navbar() {
             {item.title}
           </a>
         ))}
+
+        <div className={`mobileServices ${mobileServicesOpen ? "is-open" : ""}`}>
+          <button
+            type="button"
+            className="mobileServicesTrigger"
+            aria-expanded={mobileServicesOpen}
+            aria-controls="mobile-services-list"
+            onClick={() => setMobileServicesOpen((open) => !open)}
+            tabIndex={menuOpen ? 0 : -1}
+          >
+            SERVICES <span className="dropdownChevron" aria-hidden="true" />
+          </button>
+          <div
+            id="mobile-services-list"
+            className="mobileServicesList"
+            aria-hidden={!mobileServicesOpen}
+          >
+            <a
+              href="/services/"
+              onClick={closeMenu}
+              tabIndex={menuOpen && mobileServicesOpen ? 0 : -1}
+            >
+              All Services
+            </a>
+            {services.map((service) => (
+              <a
+                key={service.slug}
+                href={`/services/${service.slug}/`}
+                onClick={closeMenu}
+                tabIndex={menuOpen && mobileServicesOpen ? 0 : -1}
+              >
+                {service.name}
+              </a>
+            ))}
+          </div>
+        </div>
 
         <a
           href="/contact"

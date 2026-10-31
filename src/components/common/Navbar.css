@@ -1,329 +1,317 @@
-.navbar{
 
-    position:fixed;
-
-    top:0;
-    left:0;
-    right:0;
-
-    height:78px;
-
-    padding:0 56px;
-
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
-    z-index:999;
-
-    transition:.35s ease;
-
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 78px;
+  padding: 0 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+  transition: background .35s ease, border-color .35s ease, backdrop-filter .35s ease;
 }
 
-.navbar.scrolled{
-
-    background:rgba(11,13,16,.72);
-
-    backdrop-filter:blur(24px);
-
-    border-bottom:1px solid rgba(255,255,255,.06);
-
+.navbar.scrolled {
+  background: rgba(12, 13, 13, .88);
+  backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(244, 241, 235, .08);
 }
 
-.navbarLogo{
-
-    display:flex;
-
-    align-items:center;
-
-    font-size:.95rem;
-
-    font-family:"Canela";
-
-    color:#DAC5A7;
-
-    text-decoration:none;
-
-    letter-spacing:.18em;
-
-    transition:.3s ease;
-
-
-
+.navbarLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Canela", serif;
+  font-size: .95rem;
+  color: #DAC5A7;
+  text-decoration: none;
+  letter-spacing: .18em;
+  transition: opacity .3s ease;
 }
 
-.navbarLogo img{
-
-    display:block;
-
-    height:46px;
-
-    width:36px;
-
-    transition:.35s ease;
-
+.navbarLogo img {
+  display: block;
+  height: 46px;
+  width: 36px;
+  object-fit: contain;
+  transition: transform .35s ease;
 }
 
-.navbarLogo:hover{
+.navbarLogo:hover { opacity: .85; }
+.navbarLogoDesktop { display: block; }
+.navbarLogoMobile { display: none; }
 
-    opacity:.85;
-
+.navbarLinks {
+  display: flex;
+  align-items: center;
+  gap: 38px;
 }
 
-.navbarLogoDesktop{
-
-    display:block;
-
+.navbarLinks > a,
+.navbarDropdownTrigger {
+  position: relative;
+  color: #F4F1EB;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .75rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color .25s ease;
 }
 
-.navbarLogoMobile{
-
-    display:none;
-
+.navbarLinks > a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 1px;
+  background: #C7A66A;
+  transition: width .3s ease;
 }
 
-.navbarLinks{
-
-    display:flex;
-
-    gap:42px;
-
+.navbarLinks > a:hover,
+.navbarLinks > a:focus-visible,
+.navbarDropdownTrigger:hover,
+.navbarDropdown.is-open .navbarDropdownTrigger {
+  color: #C7A66A;
 }
 
-.navbarLinks a{
+.navbarLinks > a:hover::after,
+.navbarLinks > a:focus-visible::after { width: 100%; }
 
-    position:relative;
-
-    text-decoration:none;
-
-    color:#F4EFE8;
-
-    font-family:"IBM Plex Mono";
-
-    text-transform:uppercase;
-
-    letter-spacing:.18em;
-
-    font-size:.75rem;
-
-    transition:.3s;
-
+.navbarActions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
 }
 
-.navbarLinks a::after{
-
-    content:"";
-
-    position:absolute;
-
-    left:0;
-
-    bottom:-8px;
-
-    width:0;
-
-    height:1px;
-
-    background:#DAC5A7;
-
-    transition:.35s;
-
+.startProject {
+  color: #F4F1EB;
+  font-family: "Canela", serif;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: color .25s ease;
 }
 
-.navbarLinks a:hover{
+.startProject:hover { color: #C7A66A; }
 
-    color:#DAC5A7;
-
+.mobileMenuButton {
+  display: none;
+  background: none;
+  border: 0;
+  color: #F4F1EB;
+  cursor: pointer;
+  font-family: "IBM Plex Mono", monospace;
+  letter-spacing: .18em;
+  text-transform: uppercase;
 }
 
-.navbarLinks a:hover::after{
-
-    width:100%;
-
+/* The mobile overlay must not exist visually on desktop.
+   This prevents its large Canela links from appearing behind the desktop navbar. */
+.mobileMenu {
+  display: none;
 }
 
-.navbarActions{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:32px;
-
+.navbarDropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
 }
 
-.startProject{
-
-    text-decoration:none;
-
-    font-family:"Canela";
-
-    font-size:.95rem;
-
-    color:#F4EFE8;
-
-    transition:.3s;
-
+.navbarDropdownTrigger,
+.mobileServicesTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #F4F1EB;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .75rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color .25s ease;
 }
 
-.startProject:hover{
-
-    color:#DAC5A7;
-
+.dropdownChevron {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform .25s ease;
 }
 
-.mobileMenuButton{
-
-    display:none;
-
-    background:none;
-
-    border:none;
-
-    color:#F4EFE8;
-
-    cursor:pointer;
-
-    font-family:"IBM Plex Mono";
-
-    letter-spacing:.18em;
-
-    text-transform:uppercase;
-
+.navbarDropdown.is-open .dropdownChevron,
+.mobileServices.is-open .dropdownChevron {
+  transform: translateY(2px) rotate(225deg);
 }
 
-.mobileMenu{
-
-    position:fixed;
-
-    inset:0;
-
-    background:#0B0D10;
-
-    display:flex;
-
-    flex-direction:column;
-
-    justify-content:center;
-
-    align-items:center;
-
-    gap:32px;
-
-    transform:translateY(-100%);
-
-    transition:.45s ease;
-
-    z-index:998;
-
+.navbarDropdownMenu {
+  position: absolute;
+  top: calc(100% + 22px);
+  left: -22px;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  padding: 12px 0;
+  background: rgba(12, 13, 13, .98);
+  border: 1px solid rgba(199, 166, 106, .24);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .35);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .22s ease, transform .22s ease, visibility .22s ease;
+  z-index: 1001;
 }
 
-.mobileMenu.open{
-
-    transform:translateY(0);
-
+.navbarDropdown.is-open .navbarDropdownMenu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
-.mobileMenu a{
-
-    text-decoration:none;
-
-    font-family:"Canela";
-
-    font-size:clamp(2.5rem,6vw,4rem);
-
-    color:#F4EFE8;
-
+.navbarDropdownMenu a {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 20px;
+  color: #F4F1EB;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .68rem;
+  letter-spacing: .08em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color .2s ease, background .2s ease;
 }
 
-@media(max-width:900px){
-
-    .navbar{
-
-        padding:0 24px;
-
-    }
-
-    .navbarLinks{
-
-        display:none;
-
-    }
-
-    .startProject{
-
-        display:none;
-
-    }
-
-    .mobileMenuButton{
-
-        display:block;
-
-    }
-
+.navbarDropdownMenu a::after { display: none; }
+.navbarDropdownMenu a:hover,
+.navbarDropdownMenu a:focus-visible {
+  color: #C7A66A;
+  background: rgba(199, 166, 106, .08);
 }
 
-@media (max-width:900px){
-
-    .navbarLogoDesktop{
-
-        display:none;
-
-    }
-
-    .navbarLogoMobile{
-
-        display:block;
-
-        height:42px;
-
-    }
-
+.navbarDropdownMenu .navbarDropdownOverview {
+  margin-bottom: 7px;
+  padding-bottom: 14px;
+  color: #C7A66A;
+  border-bottom: 1px solid rgba(244, 241, 235, .10);
 }
 
 .navbar a:focus-visible,
 .navbar button:focus-visible,
-.mobileMenu a:focus-visible {
-  outline: 2px solid #DAC5A7;
+.mobileMenu a:focus-visible,
+.mobileMenu button:focus-visible {
+  outline: 2px solid #C7A66A;
   outline-offset: 5px;
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .navbar { padding-inline: 32px; }
+  .navbarLinks { gap: 22px; }
+  .navbarLinks > a,
+  .navbarDropdownTrigger { font-size: .68rem; letter-spacing: .12em; }
+}
+
+@media (max-width: 900px) {
+  .navbar { padding: 0 24px; }
+  .navbarLinks { display: none; }
+  .startProject { display: none; }
+  .mobileMenuButton { display: block; }
+  .navbarLogoDesktop { display: none; }
+  .navbarLogoMobile { display: block; height: 42px; }
+
+  .mobileMenu {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(18px, 3.5vh, 30px);
+    padding: 100px 24px 40px;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: #0C0D0D;
+    z-index: 998;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-100%);
+    transition: opacity .3s ease, transform .4s ease, visibility .3s ease;
+  }
+
+  .mobileMenu.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .mobileMenu > a {
+    display: block;
+    flex-shrink: 0;
+    color: #F4F1EB;
+    font-family: "Canela", serif;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    line-height: 1.15;
+    text-decoration: none;
+    text-align: center;
+  }
+
+  .mobileServices {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .mobileServicesTrigger {
+    color: #F4F1EB;
+    font-size: .8rem;
+  }
+
+  .mobileServicesList {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+  }
+
+  .mobileServices.is-open .mobileServicesList { display: flex; }
+
+  .mobileServicesList a {
+    color: #C7A66A;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .68rem;
+    letter-spacing: .08em;
+    text-align: center;
+    text-transform: uppercase;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .navbar,
   .navbarLogo,
   .navbarLogo img,
-  .navbarLinks a,
-  .navbarLinks a::after,
-  .mobileMenu {
-    transition-duration: 0.01ms;
-  }
-}
-
-
-/* Mobile navigation: ensure Contact Us is visible */
-@media (max-width: 900px) {
-  .mobileMenu {
-    padding: 100px 20px 40px;
-    height: 100vh;
-    height: 100dvh;
-    overflow-y: auto;
-    box-sizing: border-box;
-    justify-content: center;
-    gap: clamp(20px, 4vh, 32px);
-  }
-
-  .mobileMenu a {
-    display: block;
-    flex-shrink: 0;
-    text-align: center;
-    font-size: clamp(2rem, 7vw, 3.5rem);
-    line-height: 1.15;
-  }
-
-  .mobileMenu.open {
-    transform: translateY(0);
+  .navbarLinks > a,
+  .navbarLinks > a::after,
+  .navbarDropdownMenu,
+  .mobileMenu,
+  .dropdownChevron {
+    transition-duration: .01ms !important;
   }
 }

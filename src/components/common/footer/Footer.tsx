@@ -4,6 +4,7 @@ const navigation = [
   { title: "ARCHIVE", href: "/work" },
   { title: "ABOUT", href: "/about" },
   { title: "CAPABILITIES", href: "/capabilities" },
+  { title: "SERVICES", href: "/services/" },
   { title: "METHOD", href: "/method" },
   { title: "LAB", href: "/lab" },
   { title: "CONTACT", href: "/contact" },

@@ -1,0 +1,98 @@
+---
+import type { ServiceDefinition } from "../../content/services";
+
+interface Props {
+  service: ServiceDefinition;
+}
+
+const { service } = Astro.props;
+---
+
+<section class="serviceHero">
+  <div class="serviceShell">
+    <nav class="serviceBreadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>/</span><a href="/capabilities/">Capabilities</a><span>/</span><span>{service.name}</span>
+    </nav>
+    <p class="serviceEyebrow">{service.eyebrow}</p>
+    <h1>{service.title}</h1>
+    <p class="serviceLead">{service.description}</p>
+    <div class="serviceHeroMeta">
+      <span>NOVAVERSE CREATIVES</span>
+      <span>INDEPENDENT MULTIDISCIPLINARY DESIGN STUDIO</span>
+      <span>INDIA</span>
+    </div>
+  </div>
+</section>
+
+<section class="serviceIntro">
+  <div class="serviceShell serviceIntroGrid">
+    <p class="serviceLabel">THE DISCIPLINE</p>
+    <div>
+      <h2>{service.name}, shaped around purpose.</h2>
+      <p>{service.intro}</p>
+    </div>
+  </div>
+</section>
+
+<section class="serviceScope">
+  <div class="serviceShell">
+    <div class="serviceSectionHead">
+      <p class="serviceLabel">AREAS OF FOCUS</p>
+      <h2>What the work can include.</h2>
+    </div>
+    <p class="serviceScopeText">{service.focus}</p>
+  </div>
+</section>
+
+<section class="serviceApproach">
+  <div class="serviceShell serviceApproachGrid">
+    <p class="serviceLabel">OUR APPROACH</p>
+    <div>
+      <h2>Thoughtful from first question to final form.</h2>
+      <p>{service.approach}</p>
+    </div>
+  </div>
+</section>
+
+<section class="serviceDeliverables">
+  <div class="serviceShell">
+    <div class="serviceSectionHead">
+      <p class="serviceLabel">POSSIBLE OUTPUTS</p>
+      <h2>Designed to move ideas forward.</h2>
+    </div>
+    <ul class="serviceDeliverableList">
+      {service.deliverables.map((item, index) => (
+        <li><span>{String(index + 1).padStart(2, "0")}</span><p>{item}</p></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+{service.work.length > 0 && (
+  <section class="serviceWork">
+    <div class="serviceShell">
+      <div class="serviceSectionHead">
+        <p class="serviceLabel">RELATED WORK</p>
+        <h2>Selected projects from the archive.</h2>
+      </div>
+      <div class="serviceWorkGrid">
+        {service.work.map((project) => (
+          <a class="serviceWorkCard" href={project.href}>
+            <span>EXPLORE PROJECT ↗</span>
+            <h3>{project.title}</h3>
+            <p>{project.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<section class="serviceCTA">
+  <div class="serviceShell">
+    <p class="serviceLabel">HAVE A PROJECT IN MIND?</p>
+    <h2>Let's give the idea<br />a considered direction.</h2>
+    <p>Tell us what you are exploring, what needs to work better, or what you would like to bring into the world.</p>
+    <a href="/contact/">START A CONVERSATION <span>↗</span></a>
+  </div>
+</section>

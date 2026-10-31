@@ -12,8 +12,15 @@ import CTA from "../components/about/CTA/CTA";
 import Footer from "../components/common/footer/Footer";
 import "../components/about/AboutResponsive/AboutResponsive.css";
 import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
+import SEO from "../components/common/SEO.astro";
 ---
 
+<head>
+  <SEO
+    title="About NOVAVERSE CREATIVES | Independent Design Studio"
+    description="Meet NOVAVERSE CREATIVES, an independent multidisciplinary design studio combining research, visual craft and thoughtful experience design."
+  />
+</head>
 <GoogleAnalytics />
 <Navbar client:load />
 <main>

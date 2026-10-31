@@ -1,0 +1,66 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  openGraphTitle?: string;
+  openGraphDescription?: string;
+  openGraphUrl?: string;
+  openGraphImage?: string;
+  openGraphImageAlt?: string;
+  openGraphType?: "website" | "article";
+  twitterCard?: "summary" | "summary_large_image";
+  twitterTitle?: string;
+  twitterDescription?: string;
+  twitterImage?: string;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  openGraphTitle = title,
+  openGraphDescription = description,
+  openGraphUrl,
+  openGraphImage = "/images/hero/typewriter-hero.webp",
+  openGraphImageAlt = "A typewriter in a warm, dark studio setting",
+  openGraphType = "website",
+  twitterCard = "summary_large_image",
+  twitterTitle = openGraphTitle,
+  twitterDescription = openGraphDescription,
+  twitterImage = openGraphImage,
+} = Astro.props;
+
+const siteUrl = "https://www.novaversecreatives.com";
+const canonicalPageUrl = new URL(new URL(canonicalPath, siteUrl).pathname, siteUrl);
+if (canonicalPageUrl.pathname !== "/" && !canonicalPageUrl.pathname.endsWith("/")) {
+  canonicalPageUrl.pathname += "/";
+}
+const canonicalUrl = canonicalPageUrl.toString();
+const openGraphPageUrl = openGraphUrl
+  ? new URL(openGraphUrl, siteUrl).toString()
+  : canonicalUrl;
+const openGraphImageUrl = new URL(openGraphImage, siteUrl).toString();
+const twitterImageUrl = new URL(twitterImage, siteUrl).toString();
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<link rel="canonical" href={canonicalUrl} />
+<meta property="og:type" content={openGraphType} />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:site_name" content="NOVAVERSE CREATIVES" />
+<meta property="og:title" content={openGraphTitle} />
+<meta property="og:description" content={openGraphDescription} />
+<meta property="og:url" content={openGraphPageUrl} />
+<meta property="og:image" content={openGraphImageUrl} />
+<meta property="og:image:alt" content={openGraphImageAlt} />
+<meta name="twitter:card" content={twitterCard} />
+<meta name="twitter:title" content={twitterTitle} />
+<meta name="twitter:description" content={twitterDescription} />
+<meta name="twitter:image" content={twitterImageUrl} />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />

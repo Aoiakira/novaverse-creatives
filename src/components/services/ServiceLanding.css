@@ -1,0 +1,269 @@
+
+/* NOVAVERSE CREATIVES | Service pages
+   Uses the existing site tokens from src/styles/tokens.css:
+   background #0C0D0D, surface #1D1D1D, elevated #272727,
+   primary #F4F1EB, secondary #B7B3AA, accent #C7A66A.
+*/
+.serviceShell {
+  width: min(1280px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.serviceHero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 156px 0 112px;
+  background: var(--color-background, #0C0D0D);
+  color: var(--color-primary, #F4F1EB);
+}
+
+.serviceBreadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 82px;
+  color: rgba(183, 179, 170, .62);
+  font: .68rem/1.5 var(--font-mono, "IBM Plex Mono"), monospace;
+  letter-spacing: .08em;
+}
+
+.serviceBreadcrumb a,
+.serviceEyebrow,
+.serviceLabel {
+  color: var(--color-accent, #C7A66A);
+}
+
+.serviceEyebrow,
+.serviceLabel {
+  font: .72rem/1.6 var(--font-mono, "IBM Plex Mono"), monospace;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.serviceHero h1 {
+  max-width: 1050px;
+  margin: 28px 0 30px;
+  color: var(--color-primary, #F4F1EB);
+  font: 400 clamp(3.3rem, 8vw, 7.5rem)/.98 var(--font-display, "Canela"), serif;
+  letter-spacing: -.045em;
+}
+
+.serviceLead {
+  max-width: 760px;
+  color: var(--color-secondary, #B7B3AA);
+  font: 400 clamp(1.05rem, 1.5vw, 1.28rem)/1.85 var(--font-body, "Neue Montreal"), sans-serif;
+}
+
+.serviceHeroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 40px;
+  margin-top: 82px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border, #2E2E2E);
+  color: rgba(183, 179, 170, .58);
+  font: .64rem/1.6 var(--font-mono, "IBM Plex Mono"), monospace;
+  letter-spacing: .12em;
+}
+
+.serviceIntro,
+.serviceApproach,
+.serviceWork {
+  padding: 130px 0;
+  background: var(--color-surface, #1D1D1D);
+  color: var(--color-primary, #F4F1EB);
+}
+
+.serviceIntroGrid,
+.serviceApproachGrid {
+  display: grid;
+  grid-template-columns: minmax(160px, .65fr) 2fr;
+  gap: 9vw;
+}
+
+.serviceIntro h2,
+.serviceApproach h2,
+.serviceSectionHead h2 {
+  max-width: 850px;
+  color: var(--color-primary, #F4F1EB);
+  font: 400 clamp(2.5rem, 5vw, 4.8rem)/1.04 var(--font-display, "Canela"), serif;
+  letter-spacing: -.035em;
+}
+
+.serviceIntro p:not(.serviceLabel),
+.serviceApproach p:not(.serviceLabel) {
+  max-width: 780px;
+  margin-top: 30px;
+  color: var(--color-secondary, #B7B3AA);
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.serviceScope,
+.serviceDeliverables {
+  padding: 120px 0;
+  background: var(--color-background, #0C0D0D);
+  color: var(--color-primary, #F4F1EB);
+}
+
+.serviceSectionHead {
+  display: grid;
+  grid-template-columns: minmax(160px, .65fr) 2fr;
+  gap: 9vw;
+  align-items: start;
+  margin-bottom: 58px;
+}
+
+.serviceScopeText {
+  max-width: 800px;
+  margin-left: calc(32.5% + 9vw);
+  color: var(--color-secondary, #B7B3AA);
+  font-size: clamp(1.1rem, 1.8vw, 1.45rem);
+  line-height: 1.85;
+}
+
+.serviceApproach {
+  background: var(--color-elevated, #272727);
+}
+
+.serviceDeliverableList {
+  max-width: 800px;
+  margin-left: calc(32.5% + 9vw);
+  border-top: 1px solid var(--color-border, #2E2E2E);
+}
+
+.serviceDeliverableList li {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 20px;
+  align-items: baseline;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border, #2E2E2E);
+}
+
+.serviceDeliverableList span,
+.serviceWorkCard span {
+  color: var(--color-accent, #C7A66A);
+  font: .72rem var(--font-mono, "IBM Plex Mono"), monospace;
+}
+
+.serviceDeliverableList p {
+  color: var(--color-primary, #F4F1EB);
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+.serviceWork {
+  background: var(--color-surface, #1D1D1D);
+}
+
+.serviceWorkGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.serviceWorkCard {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 30px;
+  border: 1px solid rgba(244, 241, 235, .13);
+  background: rgba(12, 13, 13, .18);
+  transition: background .25s ease, border-color .25s ease, transform .25s ease;
+}
+
+.serviceWorkCard:hover {
+  background: rgba(199, 166, 106, .06);
+  border-color: rgba(199, 166, 106, .48);
+  transform: translateY(-3px);
+}
+
+.serviceWorkCard h3 {
+  margin: 42px 0 12px;
+  color: var(--color-primary, #F4F1EB);
+  font: 400 2rem/1.15 var(--font-display, "Canela"), serif;
+}
+
+.serviceWorkCard p {
+  color: var(--color-secondary, #B7B3AA);
+  line-height: 1.7;
+}
+
+.serviceCTA {
+  padding: 130px 0;
+  background: var(--color-elevated, #272727);
+  color: var(--color-primary, #F4F1EB);
+  border-top: 1px solid rgba(199, 166, 106, .18);
+}
+
+.serviceCTA h2 {
+  max-width: 1000px;
+  margin: 30px 0;
+  color: var(--color-primary, #F4F1EB);
+  font: 400 clamp(3rem, 7vw, 6.6rem)/.98 var(--font-display, "Canela"), serif;
+  letter-spacing: -.04em;
+}
+
+.serviceCTA > div > p:not(.serviceLabel) {
+  max-width: 620px;
+  color: var(--color-secondary, #B7B3AA);
+  line-height: 1.8;
+}
+
+.serviceCTA a {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 42px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(199, 166, 106, .65);
+  color: var(--color-primary, #F4F1EB);
+  font: .72rem var(--font-mono, "IBM Plex Mono"), monospace;
+  letter-spacing: .12em;
+  transition: color .2s ease, border-color .2s ease;
+}
+
+.serviceCTA a:hover {
+  color: var(--color-accent, #C7A66A);
+  border-color: var(--color-accent, #C7A66A);
+}
+
+@media (max-width: 800px) {
+  .serviceShell { width: calc(100% - 40px); }
+  .serviceHero { min-height: auto; padding: 125px 0 82px; }
+  .serviceBreadcrumb { margin-bottom: 58px; }
+  .serviceHero h1 { font-size: clamp(3rem, 12vw, 5.4rem); }
+  .serviceHeroMeta { margin-top: 58px; gap: 12px 20px; }
+  .serviceIntro,
+  .serviceApproach,
+  .serviceScope,
+  .serviceDeliverables,
+  .serviceWork,
+  .serviceCTA { padding: 86px 0; }
+  .serviceIntroGrid,
+  .serviceApproachGrid,
+  .serviceSectionHead { grid-template-columns: 1fr; gap: 28px; }
+  .serviceIntro h2,
+  .serviceApproach h2,
+  .serviceSectionHead h2 { font-size: clamp(2.4rem, 10vw, 4rem); }
+  .serviceScopeText,
+  .serviceDeliverableList { margin-left: 0; }
+  .serviceWorkGrid { grid-template-columns: 1fr; }
+  .serviceWorkCard { min-height: 190px; }
+  .serviceWorkCard h3 { margin-top: 30px; }
+}
+
+@media (max-width: 420px) {
+  .serviceShell { width: calc(100% - 32px); }
+  .serviceHero { padding-top: 112px; }
+  .serviceHero h1 { font-size: clamp(2.7rem, 12vw, 3.7rem); }
+  .serviceHeroMeta { font-size: .58rem; }
+  .serviceDeliverableList li { grid-template-columns: 36px 1fr; gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .serviceWorkCard,
+  .serviceCTA a { transition: none; }
+}

@@ -5,6 +5,7 @@ const capabilities = [
     {
         id: "01",
         title: "Experience Design",
+        href: "/services/ux-ui-design/",
         description:
             "Research-driven digital products focused on usability, accessibility and meaningful interaction.",
         projects: "TheraSim • Hidden Polaroid",
@@ -13,6 +14,7 @@ const capabilities = [
     {
         id: "02",
         title: "Spatial & 3D Design",
+        href: "/services/3d-visualization/",
         description:
             "Photorealistic visualization and immersive environments built for communication and storytelling.",
         projects: "Motherboard • Sound Mixer • Luminance",
@@ -21,6 +23,7 @@ const capabilities = [
     {
         id: "03",
         title: "Identity Systems",
+        href: "/services/branding-identity/",
         description:
             "Brands engineered with clarity, consistency and long-term recognition.",
         projects: "BSNL Brand Identity",
@@ -29,6 +32,7 @@ const capabilities = [
     {
         id: "04",
         title: "Motion & Media",
+        href: "/services/motion-design/",
         description:
             "Motion graphics and cinematic visuals that give products a voice.",
         projects: "Logo Films • Product Animation",
@@ -36,7 +40,17 @@ const capabilities = [
     },
     {
         id: "05",
+        title: "Product & Industrial Design",
+        href: "/services/product-design/",
+        description:
+            "Product concepts and industrial design studies connecting form, function, material and user experience.",
+        projects: "Rivage PM Series",
+        image: "/images/projects/sound-mixer-thumb.webp"
+    },
+    {
+        id: "06",
         title: "Emerging Technology",
+        href: "/services/xr-immersive/",
         description:
             "XR, AI-assisted workflows and interactive prototypes for future-facing experiences.",
         projects: "TheraSim",
@@ -104,6 +118,10 @@ export default function Navigator() {
                         {active.projects}
 
                     </small>
+
+                    <a className="navigatorExploreLink" href={active.href}>
+                        EXPLORE SERVICE ↗
+                    </a>
 
                 </div>
 

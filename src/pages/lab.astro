@@ -9,8 +9,15 @@ import CTA from "../components/lab/CTA/CTA";
 import Footer from "../components/common/footer/Footer";
 import "../components/lab/LabResponsive/LabResponsive.css";
 import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
+import SEO from "../components/common/SEO.astro";
 ---
 
+<head>
+  <SEO
+    title="The Lab | Creative Experiments by NOVAVERSE CREATIVES"
+    description="Explore visual experiments, material and lighting studies, motion explorations and independent design studies from the NOVAVERSE CREATIVES Lab."
+  />
+</head>
 <GoogleAnalytics />
 <Navbar client:load />
 <main>

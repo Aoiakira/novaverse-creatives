@@ -1,25 +1,58 @@
 ---
 import "../styles/globals.css";
 import Footer from "../components/common/footer/Footer";
+import SEO from "../components/common/SEO.astro";
 interface Props {
   title?: string;
+  description?: string;
+  canonicalPath?: string;
+  openGraphTitle?: string;
+  openGraphDescription?: string;
+  openGraphUrl?: string;
+  openGraphImage?: string;
+  openGraphImageAlt?: string;
+  openGraphType?: "website" | "article";
+  twitterCard?: "summary" | "summary_large_image";
+  twitterTitle?: string;
+  twitterDescription?: string;
+  twitterImage?: string;
 }
 
-const { title = "NOVAVERSE CREATIVES — Where Vision Becomes Experience" } =
+const { title = "NOVAVERSE CREATIVES | Multidisciplinary Design Studio" } =
   Astro.props;
+const {
+  description = "Independent multidisciplinary design studio in India creating digital experiences, 3D visualizations, identities, motion and immersive work.",
+  canonicalPath,
+  openGraphTitle,
+  openGraphDescription,
+  openGraphUrl,
+  openGraphImage,
+  openGraphImageAlt,
+  openGraphType,
+  twitterCard,
+  twitterTitle,
+  twitterDescription,
+  twitterImage,
+} = Astro.props;
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-
-    <title>{title}</title>
-
-    <meta
-      name="description"
-      content="NOVAVERSE CREATIVES — Independent multidisciplinary design studio crafting UX, 3D, branding, motion and immersive experiences."
+    <SEO
+      title={title}
+      description={description}
+      canonicalPath={canonicalPath}
+      openGraphTitle={openGraphTitle}
+      openGraphDescription={openGraphDescription}
+      openGraphUrl={openGraphUrl}
+      openGraphImage={openGraphImage}
+      openGraphImageAlt={openGraphImageAlt}
+      openGraphType={openGraphType}
+      twitterCard={twitterCard}
+      twitterTitle={twitterTitle}
+      twitterDescription={twitterDescription}
+      twitterImage={twitterImage}
     />
     
   </head>

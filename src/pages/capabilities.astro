@@ -10,8 +10,15 @@ import CTA from "../components/capabilities/CTA/CTA";
 import Footer from "../components/common/footer/Footer";
 import "../components/capabilities/CapabilitiesResponsive/CapabilitiesResponsive.css";
 import GoogleAnalytics from "../components/common/GoogleAnalytics.astro";
+import SEO from "../components/common/SEO.astro";
 ---
 
+<head>
+  <SEO
+    title="Design Services | NOVAVERSE CREATIVES"
+    description="Explore UX/UI and experience design, 3D and architectural visualization, motion, branding, product design, and XR/VR services."
+  />
+</head>
 <GoogleAnalytics />
 <Navbar client:load />
 <main>
