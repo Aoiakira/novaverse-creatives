@@ -80,7 +80,7 @@ export default function Navbar() {
           onClick={closeMenu}
         >
           <img
-  src="/logo.webp"
+  src="/public/logo.webp"
   alt=""
   className="navbarLogoDesktop"
   width="256"
