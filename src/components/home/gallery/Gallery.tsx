@@ -9,7 +9,7 @@ const projects = [
   image: "/images/gallery/luminance.webp",
   width: 1301,
   height: 732,
-  href: "/projects/luminance"
+  href: "/projects/luminance/"
 },
 {
   id: "002",
@@ -18,7 +18,7 @@ const projects = [
   image: "/images/gallery/bsnl.webp",
   width: 1302,
   height: 868,
-  href: "/projects/bsnl-redesign"
+  href: "/projects/bsnl-redesign/"
 },
 {
   id: "003",
@@ -27,7 +27,7 @@ const projects = [
   image: "/images/gallery/therasim.webp",
   width: 1302,
   height: 868,
-  href: "/projects/therasim"
+  href: "/projects/therasim/"
 },
 {
   id: "004",
@@ -36,7 +36,7 @@ const projects = [
   image: "/images/gallery/enodeb.webp",
   width: 1600,
   height: 899,
-  href: "/projects/enodeb"
+  href: "/projects/enodeb/"
 }
 
 ];

@@ -8,7 +8,7 @@ const exhibits = [
     note:
       "Every reflection was intentionally composed to transform an everyday skincare bottle into an object of quiet luxury.",
     image: "/images/gallery/luminance-thumb.webp",
-    href: "/projects/luminance"
+    href: "/projects/luminance/"
   },
 
   {
@@ -18,7 +18,7 @@ const exhibits = [
     note:
       "Rebranding and improving the UX of BSNL - Govt. of India Telecommunications organization.",
     image: "/images/gallery/bsnl-thumb.webp",
-    href: "/projects/bsnl-redesign"
+    href: "/projects/bsnl-redesign/"
   },
 
   {
@@ -28,7 +28,7 @@ const exhibits = [
     note:
       "Immersive therapy environments helping patients recover through interactive rehabilitation.",
     image: "/images/gallery/therasim-thumb.webp",
-    href: "/projects/therasim"
+    href: "/projects/therasim/"
   },
   {
     number: "004",
@@ -37,7 +37,7 @@ const exhibits = [
     note:
       "A BSNL-commissioned immersive training experience for 4G eNodeB installation and troubleshooting.",
     image: "/images/gallery/enodeb-thumb.webp",
-    href: "/projects/enodeb"
+    href: "/projects/enodeb/"
   }
 ];
 

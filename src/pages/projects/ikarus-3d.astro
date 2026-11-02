@@ -25,42 +25,38 @@ const media = "/images/projects/ikarus-3d";
     set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      name: "IKARUS 3D Website Redesign",
-      headline: "Believe in Your Wings.",
-      description:
-        "A UX/UI website redesign for IKARUS 3D, covering a seven-area UX audit, information architecture, creative direction, visual design system and redesigned landing-page experience.",
-      url: "https://www.novaversecreatives.com/projects/ikarus-3d/",
-      image: new URL(`${media}/hero.webp`, "https://www.novaversecreatives.com")
-        .href,
-      creator: {
+      "name": "IKARUS 3D Website Redesign",
+      "headline": "Believe in Your Wings.",
+      "description": "A UX/UI website redesign for IKARUS 3D, covering a seven-area UX audit, information architecture, creative direction, visual design system and redesigned landing-page experience.",
+      "url": "https://www.novaversecreatives.com/projects/ikarus-3d/",
+      "image": new URL(
+        `${media}/hero.webp`,
+        "https://www.novaversecreatives.com"
+      ).href,
+      "creator": {
         "@type": "Organization",
-        name: "NOVAVERSE CREATIVES",
-        url: "https://www.novaversecreatives.com/",
+        "name": "NOVAVERSE CREATIVES",
+        "url": "https://www.novaversecreatives.com/"
       },
-      genre: "UX/UI Design and Website Redesign",
-      keywords: [
+      "genre": "UX/UI Design and Website Redesign",
+      "keywords": [
         "UX/UI website redesign",
         "IKARUS 3D website",
         "UX audit",
         "information architecture",
         "3D visualization company website",
         "website redesign case study",
-        "Figma website design",
+        "Figma website design"
       ],
-      artform: "Digital interface design",
+      "artform": "Digital interface design"
     })}
   />
-
   <Navbar client:load />
 
   <main class="ikarus-page">
     <section class="ik-hero">
       <div class="ik-hero__image">
-        <img
-          src={`${media}/hero.webp`}
-          alt="IKARUS 3D hero concept: Bringing ideas to life in 3D"
-          fetchpriority="high"
-        />
+        <img src={`${media}/hero.webp`} alt="IKARUS 3D hero concept: Bringing ideas to life in 3D" fetchpriority="high" />
       </div>
       <div class="ik-hero__content ik-container">
         <p class="ik-kicker">NOVAVERSE / SELECTED WORK / UX.UI</p>
@@ -73,10 +69,7 @@ const media = "/images/projects/ikarus-3d";
         <div class="ik-meta">
           <div><span>ROLE</span><strong>UX/UI Designer</strong></div>
           <div><span>TIMELINE</span><strong>1 Week</strong></div>
-          <div>
-            <span>TOOLS</span><strong
-              >Figma · Blender · Illustrator · Photoshop</strong>
-          </div>
+          <div><span>TOOLS</span><strong>Figma · Blender · Illustrator · Photoshop</strong></div>
           <div><span>PROJECT</span><strong>Website Redesign</strong></div>
         </div>
       </div>
@@ -113,78 +106,31 @@ const media = "/images/projects/ikarus-3d";
       <div class="ik-container">
         <div class="ik-section-head">
           <p class="ik-kicker">02 / THE LANDSCAPE</p>
-          <h2>
-            The problem wasn't the content.<br /><em>It was the connection.</em>
-          </h2>
+          <h2>The problem wasn't the content.<br /><em>It was the connection.</em></h2>
           <p>
             The existing landing page already contained services, portfolio
             imagery, client information, process details, testimonials, and
-            contact information. The audit revealed that these elements did not
-            always work together as one continuous experience.
+            contact information. The audit revealed that these elements did
+            not always work together as one continuous experience.
           </p>
         </div>
         <div class="ik-audit-summary">
           <div class="ik-audit-summary__number">07</div>
           <div>
             <span class="ik-audit-summary__label">AREAS REVIEWED</span>
-            <p>
-              The original audit examined seven parts of the experience. Rather
-              than treating them as isolated visual problems, I looked at how
-              each one affected comprehension, attention, and trust.
-            </p>
+            <p>The original audit examined seven parts of the experience. Rather than treating them as isolated visual problems, I looked at how each one affected comprehension, attention, and trust.</p>
           </div>
         </div>
-        <div
-          class="ik-audit-grid"
-          aria-label="Seven areas examined during the UX audit"
-        >
-          <article>
-            <span>01 / CONTENT PRESENTATION</span><h3>Typography</h3><p>
-              Readability, typographic consistency, and the relationship between
-              display and supporting text.
-            </p>
-          </article>
-          <article>
-            <span>02 / CONTENT PRIORITY</span><h3>Hierarchy</h3><p>
-              How clearly the page prioritised information and guided visitors
-              from one section to the next.
-            </p>
-          </article>
-          <article>
-            <span>03 / USER CONTROL</span><h3>Interaction</h3><p>
-              Whether interface controls and navigation made the next step clear
-              and easy to understand.
-            </p>
-          </article>
-          <article>
-            <span>04 / VISUAL COMMUNICATION</span><h3>Imagery</h3><p>
-              How effectively visual assets communicated the quality, range, and
-              purpose of the company's work.
-            </p>
-          </article>
-          <article>
-            <span>05 / COMPONENT DESIGN</span><h3>Cards</h3><p>
-              The consistency and clarity of repeated content components across
-              the landing page.
-            </p>
-          </article>
-          <article>
-            <span>06 / WORK DISCOVERY</span><h3>Portfolio presentation</h3><p>
-              How the work was organised and presented to help prospective
-              clients understand the company's capabilities.
-            </p>
-          </article>
-          <article>
-            <span>07 / SYSTEM COHESION</span><h3>Visual consistency</h3><p>
-              Whether typography, colour, imagery, and interface elements felt
-              like parts of one system.
-            </p>
-          </article>
+        <div class="ik-audit-grid" aria-label="Seven areas examined during the UX audit">
+          <article><span>01 / CONTENT PRESENTATION</span><h3>Typography</h3><p>Readability, typographic consistency, and the relationship between display and supporting text.</p></article>
+          <article><span>02 / CONTENT PRIORITY</span><h3>Hierarchy</h3><p>How clearly the page prioritised information and guided visitors from one section to the next.</p></article>
+          <article><span>03 / USER CONTROL</span><h3>Interaction</h3><p>Whether interface controls and navigation made the next step clear and easy to understand.</p></article>
+          <article><span>04 / VISUAL COMMUNICATION</span><h3>Imagery</h3><p>How effectively visual assets communicated the quality, range, and purpose of the company's work.</p></article>
+          <article><span>05 / COMPONENT DESIGN</span><h3>Cards</h3><p>The consistency and clarity of repeated content components across the landing page.</p></article>
+          <article><span>06 / WORK DISCOVERY</span><h3>Portfolio presentation</h3><p>How the work was organised and presented to help prospective clients understand the company's capabilities.</p></article>
+          <article><span>07 / SYSTEM COHESION</span><h3>Visual consistency</h3><p>Whether typography, colour, imagery, and interface elements felt like parts of one system.</p></article>
         </div>
-        <p class="ik-audit-note">
-          <span>THE CENTRAL FINDING</span> The content was already there. The opportunity
-          was to connect it into a clearer journey.
-        </p>
+        <p class="ik-audit-note"><span>THE CENTRAL FINDING</span> The content was already there. The opportunity was to connect it into a clearer journey.</p>
       </div>
     </section>
 
@@ -195,20 +141,13 @@ const media = "/images/projects/ikarus-3d";
           <h2>Believe in <em>Your Wings.</em></h2>
           <p>
             Inspired by Icarus, the concept explores ambition, freedom, and the
-            desire to reach beyond existing limitations. Not a literal aviation
-            theme, but a metaphor for creativity and transformation.
+            desire to reach beyond existing limitations. Not a literal
+            aviation theme, but a metaphor for creativity and transformation.
           </p>
         </div>
         <figure class="ik-media ik-media--portrait">
-          <img
-            src={`${media}/moodboard.webp`}
-            alt="IKARUS 3D Believe in Your Wings creative moodboard"
-            loading="lazy"
-          />
-          <figcaption>
-            The moodboard explores ambition, freedom, flight, innovation,
-            product craft, and atmospheric visual references.
-          </figcaption>
+          <img src={`${media}/moodboard.webp`} alt="IKARUS 3D Believe in Your Wings creative moodboard" loading="lazy" />
+          <figcaption>The moodboard explores ambition, freedom, flight, innovation, product craft, and atmospheric visual references.</figcaption>
         </figure>
         <div class="ik-manifesto">
           <p>Ideas take flight.</p>
@@ -216,11 +155,7 @@ const media = "/images/projects/ikarus-3d";
           <p>3D brings them <em>to life.</em></p>
         </div>
         <figure class="ik-media ik-media--wide ik-media--secondary">
-          <img
-            src={`${media}/moodboard-detail.webp`}
-            alt="Visual references and moodboard details for the IKARUS 3D redesign"
-            loading="lazy"
-          />
+          <img src={`${media}/moodboard-detail.webp`} alt="Visual references and moodboard details for the IKARUS 3D redesign" loading="lazy" />
         </figure>
       </div>
     </section>
@@ -232,40 +167,32 @@ const media = "/images/projects/ikarus-3d";
           <h2>Design the journey before <em>designing the interface.</em></h2>
           <p>
             Before developing the visual system, I reconsidered the order in
-            which visitors should encounter information. Each section received a
-            distinct communication objective.
+            which visitors should encounter information. Each section received
+            a distinct communication objective.
           </p>
         </div>
         <div class="ik-journey">
-          {
-            [
-              ["01", "Header", "Navigation and access"],
-              ["02", "Hero", "Introduce the company"],
-              ["03", "You Can Bet on Us", "Establish credibility"],
-              ["04", "Our Services", "Explain capabilities"],
-              ["05", "Our Clients", "Demonstrate trust"],
-              ["06", "How We Work", "Remove uncertainty"],
-              ["07", "Reviews", "Reinforce confidence"],
-              ["08", "Blog Highlights", "Demonstrate expertise"],
-              ["09", "Get Started", "Encourage action"],
-              ["10", "Office Location", "Establish presence"],
-              ["11", "Footer", "Provide useful pathways"],
-            ].map(([number, name, purpose]) => (
-              <div class="ik-journey__item">
-                <>
-                  <span>{number}</span>
-                  <strong>{name}</strong>
-                  <small>{purpose}</small>
-                </>
-              </div>
-            ))
-          }
+          {[
+            ["01", "Header", "Navigation and access"],
+            ["02", "Hero", "Introduce the company"],
+            ["03", "You Can Bet on Us", "Establish credibility"],
+            ["04", "Our Services", "Explain capabilities"],
+            ["05", "Our Clients", "Demonstrate trust"],
+            ["06", "How We Work", "Remove uncertainty"],
+            ["07", "Reviews", "Reinforce confidence"],
+            ["08", "Blog Highlights", "Demonstrate expertise"],
+            ["09", "Get Started", "Encourage action"],
+            ["10", "Office Location", "Establish presence"],
+            ["11", "Footer", "Provide useful pathways"],
+          ].map(([number, name, purpose]) => (
+            <div class="ik-journey__item">
+              <span>{number}</span><strong>{name}</strong><small>{purpose}</small>
+            </div>
+          ))}
         </div>
       </div>
       <div class="ik-flow ik-container">
-        <span>INTRODUCE</span><b>→</b><span>EXPLAIN</span><b>→</b><span
-          >PROVE</span
-        ><b>→</b><span>REASSURE</span><b>→</b><span>CONVERT</span>
+        <span>INTRODUCE</span><b>→</b><span>EXPLAIN</span><b>→</b><span>PROVE</span><b>→</b><span>REASSURE</span><b>→</b><span>CONVERT</span>
       </div>
     </section>
 
@@ -280,57 +207,35 @@ const media = "/images/projects/ikarus-3d";
           </p>
         </div>
         <figure class="ik-media ik-media--wide">
-          <img
-            src={`${media}/style-guide.webp`}
-            alt="IKARUS 3D colour palette and typography style guide"
-            loading="lazy"
-          />
+          <img src={`${media}/style-guide.webp`} alt="IKARUS 3D colour palette and typography style guide" loading="lazy" />
         </figure>
         <div class="ik-palette" aria-label="IKARUS 3D colour palette">
-          {
-            [
-              ["Midnight", "#07131F"],
-              ["Charcoal", "#18232D"],
-              ["Deep Navy", "#0D263A"],
-              ["Ikarus Blue", "#1677E8"],
-              ["Electric Sky", "#4DB8FF"],
-              ["Ikarus Orange", "#FF8A3D"],
-            ].map(([name, hex]) => (
-              <div class="ik-swatch">
-                <>
-                  <span style={`--swatch:${hex}`} />
-                  <strong>{name}</strong>
-                  <small>{hex}</small>
-                </>
-              </div>
-            ))
-          }
+          {[
+            ["Midnight", "#07131F"],
+            ["Charcoal", "#18232D"],
+            ["Deep Navy", "#0D263A"],
+            ["Ikarus Blue", "#1677E8"],
+            ["Electric Sky", "#4DB8FF"],
+            ["Ikarus Orange", "#FF8A3D"],
+          ].map(([name, hex]) => (
+            <div class="ik-swatch">
+              <span style={`--swatch:${hex}`}></span><strong>{name}</strong><small>{hex}</small>
+            </div>
+          ))}
         </div>
         <div class="ik-type">
-          <div>
-            <span class="ik-kicker">TYPOGRAPHY / DISPLAY</span><strong
-              class="ik-type__space">Space Grotesk</strong>
-          </div>
-          <div>
-            <span class="ik-kicker">TYPOGRAPHY / INTERFACE</span><strong
-              class="ik-type__inter">Inter</strong>
-          </div>
+          <div><span class="ik-kicker">TYPOGRAPHY / DISPLAY</span><strong class="ik-type__space">Space Grotesk</strong></div>
+          <div><span class="ik-kicker">TYPOGRAPHY / INTERFACE</span><strong class="ik-type__inter">Inter</strong></div>
         </div>
         <figure class="ik-media ik-media--wide ik-media--secondary">
-          <img
-            src={`${media}/style-guide-type.webp`}
-            alt="IKARUS 3D typography hierarchy and type specimens"
-            loading="lazy"
-          />
+          <img src={`${media}/style-guide-type.webp`} alt="IKARUS 3D typography hierarchy and type specimens" loading="lazy" />
         </figure>
         <div class="ik-principles">
           <div><strong>Darkness</strong><span>Sophistication</span></div>
           <div><strong>Blue</strong><span>Technology & ambition</span></div>
           <div><strong>Orange</strong><span>Energy & action</span></div>
           <div><strong>3D imagery</strong><span>Craftsmanship</span></div>
-          <div>
-            <strong>Movement</strong><span>Flight & transformation</span>
-          </div>
+          <div><strong>Movement</strong><span>Flight & transformation</span></div>
           <div><strong>Whitespace</strong><span>Confidence</span></div>
         </div>
       </div>
@@ -347,104 +252,33 @@ const media = "/images/projects/ikarus-3d";
           </p>
         </div>
         <figure class="ik-media ik-media--full">
-          <img
-            src={`${media}/full-page.webp`}
-            alt="Full-page IKARUS 3D redesigned website interface"
-            loading="lazy"
-          />
-          <figcaption>
-            The redesigned landing page, from the hero and services to the
-            process, portfolio, testimonials, and footer.
-          </figcaption>
+          <img src={`${media}/full-page.webp`} alt="Full-page IKARUS 3D redesigned website interface" loading="lazy" />
+          <figcaption>The redesigned landing page, from the hero and services to the process, portfolio, testimonials, and footer.</figcaption>
         </figure>
 
         <div class="ik-feature">
-          <div class="ik-feature__text">
-            <p class="ik-kicker">07 / TRUST</p><h3>
-              The foundation of every successful partnership.
-            </h3><p>
-              The credibility section communicates the company's strengths
-              through its artist network, in-house quality assurance, and
-              project support.
-            </p>
-          </div>
-          <img
-            src={`${media}/bet-on-us.webp`}
-            alt="You Can Bet on Us redesigned section"
-            loading="lazy"
-          />
+          <div class="ik-feature__text"><p class="ik-kicker">07 / TRUST</p><h3>The foundation of every successful partnership.</h3><p>The credibility section communicates the company's strengths through its artist network, in-house quality assurance, and project support.</p></div>
+          <img src={`${media}/bet-on-us.webp`} alt="You Can Bet on Us redesigned section" loading="lazy" />
         </div>
         <div class="ik-feature ik-feature--reverse">
-          <div class="ik-feature__text">
-            <p class="ik-kicker">08 / CAPABILITIES</p><h3>
-              End-to-end 3D solutions for every industry.
-            </h3><p>
-              Eight service categories make the company's offering easier to
-              scan, compare, and explore.
-            </p>
-          </div>
-          <img
-            src={`${media}/services.webp`}
-            alt="IKARUS 3D services card grid"
-            loading="lazy"
-          />
+          <div class="ik-feature__text"><p class="ik-kicker">08 / CAPABILITIES</p><h3>End-to-end 3D solutions for every industry.</h3><p>Eight service categories make the company's offering easier to scan, compare, and explore.</p></div>
+          <img src={`${media}/services.webp`} alt="IKARUS 3D services card grid" loading="lazy" />
         </div>
         <div class="ik-feature">
-          <div class="ik-feature__text">
-            <p class="ik-kicker">09 / PROCESS</p><h3>
-              A collaborative process. Built for clarity.
-            </h3><p>
-              A six-stage engagement journey explains how a project moves from
-              initial discussion through technical planning, updates, quality
-              assurance, and delivery.
-            </p>
-          </div>
-          <img
-            src={`${media}/process.webp`}
-            alt="Six-stage IKARUS 3D working process"
-            loading="lazy"
-          />
+          <div class="ik-feature__text"><p class="ik-kicker">09 / PROCESS</p><h3>A collaborative process. Built for clarity.</h3><p>A six-stage engagement journey explains how a project moves from initial discussion through technical planning, updates, quality assurance, and delivery.</p></div>
+          <img src={`${media}/process.webp`} alt="Six-stage IKARUS 3D working process" loading="lazy" />
         </div>
         <div class="ik-feature ik-feature--reverse">
-          <div class="ik-feature__text">
-            <p class="ik-kicker">10 / PORTFOLIO</p><h3>
-              Crafted. Refined. Delivered.
-            </h3><p>
-              A restrained image-led portfolio lets the 3D work become the
-              primary communication.
-            </p>
-          </div>
-          <img
-            src={`${media}/portfolio.webp`}
-            alt="IKARUS 3D portfolio showcase"
-            loading="lazy"
-          />
+          <div class="ik-feature__text"><p class="ik-kicker">10 / PORTFOLIO</p><h3>Crafted. Refined. Delivered.</h3><p>A restrained image-led portfolio lets the 3D work become the primary communication.</p></div>
+          <img src={`${media}/portfolio.webp`} alt="IKARUS 3D portfolio showcase" loading="lazy" />
         </div>
         <div class="ik-feature">
-          <div class="ik-feature__text">
-            <p class="ik-kicker">11 / CLOSING THE JOURNEY</p><h3>
-              Ready to take your ideas higher?
-            </h3><p>
-              Client feedback and a prominent closing call to action reinforce
-              confidence and provide a clear next step.
-            </p>
-          </div>
-          <img
-            src={`${media}/testimonials.webp`}
-            alt="IKARUS 3D testimonial and final call-to-action section"
-            loading="lazy"
-          />
+          <div class="ik-feature__text"><p class="ik-kicker">11 / CLOSING THE JOURNEY</p><h3>Ready to take your ideas higher?</h3><p>Client feedback and a prominent closing call to action reinforce confidence and provide a clear next step.</p></div>
+          <img src={`${media}/testimonials.webp`} alt="IKARUS 3D testimonial and final call-to-action section" loading="lazy" />
         </div>
         <figure class="ik-media ik-media--wide ik-footer-shot">
-          <img
-            src={`${media}/footer.webp`}
-            alt="IKARUS 3D redesigned website footer"
-            loading="lazy"
-          />
-          <figcaption>
-            The footer consolidates company navigation, services, resources, and
-            contact information.
-          </figcaption>
+          <img src={`${media}/footer.webp`} alt="IKARUS 3D redesigned website footer" loading="lazy" />
+          <figcaption>The footer consolidates company navigation, services, resources, and contact information.</figcaption>
         </figure>
       </div>
     </section>
@@ -455,15 +289,12 @@ const media = "/images/projects/ikarus-3d";
           <p class="ik-kicker">12 / THE DESIGN PRINCIPLE</p>
           <h2>Don't make the visitor work to <em>understand the work.</em></h2>
           <p>
-            The most important change wasn't the colour palette, the typography,
-            or even the imagery. It was the sequence.
+            The most important change wasn't the colour palette, the
+            typography, or even the imagery. It was the sequence.
           </p>
         </div>
         <div class="ik-decision-flow">
-          <span>Attention</span><b>→</b><span>Understand</span><b>→</b><span
-            >Trust</span
-          ><b>→</b><span>Proof</span><b>→</b><span>Confidence</span><b>→</b
-          ><span>Action</span>
+          <span>Attention</span><b>→</b><span>Understand</span><b>→</b><span>Trust</span><b>→</b><span>Proof</span><b>→</b><span>Confidence</span><b>→</b><span>Action</span>
         </div>
       </div>
     </section>
@@ -472,9 +303,7 @@ const media = "/images/projects/ikarus-3d";
       <div class="ik-container ik-outcome__grid">
         <div>
           <p class="ik-kicker">13 / THE OUTCOME</p>
-          <h2>
-            A more focused digital experience for an ambitious 3D company.
-          </h2>
+          <h2>A more focused digital experience for an ambitious 3D company.</h2>
         </div>
         <ul>
           <li>Clearer information hierarchy</li>
@@ -492,15 +321,56 @@ const media = "/images/projects/ikarus-3d";
         <h2>Believe in <em>your wings.</em></h2>
         <p>
           The original website already had the right ingredients. The redesign
-          gave those ingredients a hierarchy, a visual language, a rhythm, and a
-          reason to appear where they do.
+          gave those ingredients a hierarchy, a visual language, a rhythm, and
+          a reason to appear where they do.
         </p>
         <p class="ik-epilogue__line">
-          Because IKARUS 3D isn't simply creating models or virtual
-          environments. It's helping brands take ideas that exist in their
-          imagination and give them another dimension.
+          Because IKARUS 3D isn't simply creating models or virtual environments.
+          It's helping brands take ideas that exist in their imagination and
+          give them another dimension.
         </p>
+      </div>
+    </section>
+
+    <section class="ik-related ik-section" aria-labelledby="ik-related-title">
+      <div class="ik-container ik-related__inner">
+        <p class="ik-kicker">EXPLORE RELATED WORK</p>
+        <h2 id="ik-related-title">Another dimension of <em>digital experience.</em></h2>
+        <p>Explore the BSNL website redesign, another UX/UI project focused on making a complex digital offering clearer and easier to navigate.</p>
+        <a class="ik-related__link" href="/projects/bsnl-redesign/">Explore the BSNL redesign <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 </BaseLayout>
+
+<style>
+  .ik-related__inner {
+    padding-block: clamp(3rem, 7vw, 6rem);
+    border-top: 1px solid rgba(244, 241, 235, 0.16);
+  }
+  .ik-related__inner h2 {
+    max-width: 760px;
+    margin: 1rem 0;
+  }
+  .ik-related__inner > p:not(.ik-kicker) {
+    max-width: 620px;
+    line-height: 1.8;
+    opacity: 0.76;
+  }
+  .ik-related__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-top: 1.25rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid currentColor;
+    color: inherit;
+    text-decoration: none;
+  }
+  .ik-related__link span {
+    transition: transform 180ms ease;
+  }
+  .ik-related__link:hover span {
+    transform: translate(3px, -3px);
+  }
+</style>
