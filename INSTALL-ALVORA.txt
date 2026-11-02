@@ -1,0 +1,20 @@
+NOVAVERSE CREATIVES — ALVORA CASE STUDY PATCH
+
+This is a PATCH, not a full website backup.
+It contains the ALVORA page, related project/archive/service data,
+the Work page upper Archive Index and all ALVORA media assets.
+
+INSTALL
+1. Back up your current website repository.
+2. Extract this ZIP into the ROOT of your existing Astro website.
+3. Preserve the folder structure and allow the included files to merge/replace.
+4. Run: npm install
+5. Run: npm run dev
+6. Check /work/ and /projects/alvora-coffee-machine/
+7. Run: npm run build before deploying.
+
+IMPORTANT
+- The commercial is at public/images/projects/alvora/alvora-commercial.mp4.
+- All ALVORA images are self-hosted in public/images/projects/alvora/.
+- Do not extract this ZIP into a new empty project. It is intended to overlay
+  the existing NOVAVERSE website source.

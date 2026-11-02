@@ -1,0 +1,264 @@
+---
+import Layout from "../../layouts/BaseLayout.astro";
+
+import ExhibitionHero from "../../components/exhibition/hero/ExhibitionHero";
+import HeroArtwork from "../../components/exhibition/hero/HeroArtwork";
+import ExhibitionThesis from "../../components/exhibition/blocks/ExhibitionThesis";
+import ArchiveCard from "../../components/exhibition/hero/ArchiveCard";
+import StudySection from "../../components/exhibition/sections/StudySection";
+import Overview from "../../components/projects/common/Overview";
+import CompareBlock from "../../components/exhibition/blocks/CompareBlock";
+import FeatureImage from "../../components/exhibition/blocks/FeatureImage";
+import DetailGrid from "../../components/exhibition/blocks/DetailGrid";
+import CuratorNote from "../../components/projects/common/CuratorNote";
+import ThesisPlate from "../../components/projects/common/ThesisPlate";
+import ArchivePlaque from "../../components/exhibition/blocks/ArchivePlaque";
+import { getNextProject, getProject } from "../../archive/archiveHelpers";
+import { archive } from "../../archive/archive";
+import type { Exhibit } from "../../types/exhibit";
+import "../../components/projects/common/SharedProjectResponsive.css";
+import "../../components/projects/ikarus-3d/IkarusProject.css";
+
+const exhibit: Exhibit = {
+  id: "NV-BV-007",
+  slug: "ikarus-3d",
+  title: "IKARUS 3D",
+  category: "Brand & Visual Design",
+  year: 2026,
+  descriptions: {
+    short:
+      "An independent homepage redesign concept and proposed brand direction for IKARUS 3D.",
+    medium:
+      "An independent concept exploring how a clearer visual direction, more deliberate hierarchy and purposeful 3D imagery could strengthen the IKARUS 3D homepage experience.",
+    long: "IKARUS 3D is an independent homepage redesign concept exploring brand direction, information hierarchy and visual storytelling for a 3D production studio. The work audits the existing experience, develops a proposed visual language and redesigns the homepage as a clearer journey from attention to understanding, proof and action. This is a self-initiated concept and is not presented as commissioned or implemented work.",
+  },
+  hero: {
+    type: "image",
+    src: "/images/projects/ikarus-3d/hero.webp",
+    alt: "Proposed IKARUS 3D homepage hero with sculptural 3D artwork",
+  },
+  metadata: {
+    role: "UX/UI Designer · Visual Designer · Brand Direction",
+    duration: "Independent concept",
+    software: ["Figma", "Illustrator", "Photoshop"],
+    focus: [
+      "Homepage UX/UI",
+      "Visual Direction",
+      "Brand Direction",
+      "Information Architecture",
+    ],
+    status: "Independent Concept",
+    year: 2026,
+  },
+  thesis: {
+    id: "THESIS 007",
+    label: "Design Principle",
+    statement:
+      "A strong visual identity attracts attention. A clear experience gives that attention somewhere to go.",
+  },
+  studies: [],
+};
+
+const project = getProject("ikarus-3d");
+const nextProject = getNextProject("ikarus-3d");
+const base = "/images/projects/ikarus-3d/";
+
+const pageSections = [
+  {
+    image: `${base}credibility.webp`,
+    title: "Credibility",
+    description:
+      "A compact proof layer gives visitors an early reason to trust the studio.",
+  },
+  {
+    image: `${base}services.webp`,
+    title: "Services",
+    description:
+      "A scannable service structure makes the breadth of work easier to understand.",
+  },
+  {
+    image: `${base}process.webp`,
+    title: "Process",
+    description: "Six linear steps make the working relationship tangible.",
+  },
+  {
+    image: `${base}portfolio.webp`,
+    title: "Portfolio",
+    description: "Art-directed project imagery lets dimensional work speak.",
+  },
+  {
+    image: `${base}testimonials.webp`,
+    title: "Social proof",
+    description:
+      "Testimonials connect the finished visuals to a positive collaboration.",
+  },
+  {
+    image: `${base}footer.webp`,
+    title: "Closing section",
+    description:
+      "A clear final invitation turns interest into an obvious next step.",
+  },
+];
+---
+
+<Layout
+  title="IKARUS 3D Homepage Redesign Concept | NOVAVERSE CREATIVES"
+  description={exhibit.descriptions.short}
+  canonicalPath="/projects/ikarus-3d"
+  openGraphImage={exhibit.hero.src}
+  openGraphImageAlt={exhibit.hero.alt}
+  openGraphType="article"
+>
+  <main>
+    <ExhibitionHero exhibit={exhibit} />
+
+    <HeroArtwork exhibit={exhibit} />
+
+    <ExhibitionThesis exhibit={exhibit} />
+
+    <ArchiveCard exhibit={exhibit} />
+
+    <Overview
+      title="A clearer direction for a visually driven business."
+      text="A 3D production studio has a natural advantage: its work can stop a visitor in their tracks. The challenge is helping that visitor quickly understand the studio’s capabilities, working approach and value. This independent concept explores how a more deliberate visual language and information hierarchy could make the homepage easier to understand, more visually consistent and more persuasive."
+    />
+
+    <StudySection
+      number="01"
+      title="Understanding the existing experience"
+      intro="The audit looked at the homepage as a connected journey, identifying where visual interest, content hierarchy and interaction were competing rather than working together."
+    >
+      <FeatureImage
+        image={`${base}audit.webp`}
+        alt="Seven-point audit of the original IKARUS 3D homepage"
+        caption="The experience audit"
+        description="Seven observations translated into practical design responses, from strengthening the hero relationship to improving visual consistency and trust."
+      />
+
+      <CompareBlock
+        beforeImage={`${base}before-after.webp`}
+        afterImage={`${base}structure.webp`}
+        beforeLabel="EXPERIENCE AUDIT"
+        afterLabel="PROPOSED CONTENT STRUCTURE"
+        observation="The redesign moves away from isolated content blocks and toward a deliberate sequence. Each section has a role: introduce the studio, explain its capabilities, establish trust, demonstrate the work and make the next step clear."
+      />
+    </StudySection>
+
+    <ThesisPlate
+      number="018"
+      quote="Attention is only the beginning. Clarity is what carries the experience forward."
+    />
+
+    <StudySection
+      number="02"
+      title="Defining the visual direction"
+      intro="The proposed brand direction balances expressive 3D imagery with a disciplined interface system. The imagery creates the emotional pull; typography, colour and spacing keep the message legible."
+    >
+      <FeatureImage
+        image={`${base}moodboard.webp`}
+        alt="IKARUS 3D visual moodboard exploring ambition, freedom, flight and innovation"
+        caption="A visual language built around flight"
+        description="The moodboard explores ambition, freedom, flight and innovation. The 3D and photographic references are stock/reference material used to communicate the intended art direction, not original IKARUS production."
+      />
+
+      <FeatureImage
+        image={`${base}style-guide.webp`}
+        alt="Proposed IKARUS 3D style guide with colour palette and typography"
+        caption="A repeatable visual system"
+        description="A focused palette of midnight, charcoal and deep navy is paired with IKARUS blue, electric sky and orange accents. Space Grotesk and Inter establish a clear display-to-interface hierarchy."
+      />
+
+      <FeatureImage
+        image={`${base}design-principles.webp`}
+        alt="Design principle sequence from attention to action"
+        caption="From attention to action"
+        description="The experience is structured around six stages: attention, understanding, trust, proof, confidence and action."
+      />
+    </StudySection>
+
+    <StudySection
+      number="03"
+      title="Rebuilding the homepage journey"
+      intro="The homepage redesign brings the proposed direction into a single, coherent page. The full-page view shows the overall rhythm, followed by individual sections and their roles."
+    >
+      <FeatureImage
+        image={`${base}full-homepage.webp`}
+        alt="Full-page overview of the redesigned IKARUS 3D homepage"
+        caption="The redesigned homepage"
+        description="A complete homepage concept designed to move from a strong first impression into capability, process, proof and conversion."
+      />
+
+      <DetailGrid items={pageSections} />
+    </StudySection>
+
+    <StudySection
+      number="04"
+      title="A more deliberate system"
+      intro="The design decisions are intentionally repeatable. Consistency across colour, type, cards, navigation and image treatment helps the page feel like one experience rather than a collection of unrelated sections."
+    >
+      <FeatureImage
+        image={`${base}structure.webp`}
+        alt="Homepage content sequence from introduce to convert"
+        caption="Content architecture"
+        description="Introduce, explain, prove, reassure and convert. The sequence keeps the information hierarchy predictable while allowing the visual content to remain expressive."
+      />
+    </StudySection>
+
+    <CuratorNote
+      client:load
+      note="The strongest opportunity was not to add more visual effects. It was to make the relationship between the studio’s promise, its work and its process easier to understand. When the visual language and information hierarchy support one another, the work becomes the proof rather than a distraction."
+    />
+
+    <ThesisPlate
+      number="019"
+      quote="Make the craft easy to see. Make the value easy to understand."
+    />
+
+    <StudySection
+      number="05"
+      title="The outcome"
+      intro="The concept proposes a clearer homepage structure, a more consistent visual language and a stronger relationship between the studio’s message and its 3D imagery."
+    >
+      <div class="section-container ik-outcome-grid">
+        <div>
+          <span>01</span><h3>Clearer hierarchy</h3><p>
+            Visitors can understand the offer and navigate the story with less
+            effort.
+          </p>
+        </div>
+        <div>
+          <span>02</span><h3>Purposeful imagery</h3><p>
+            3D visuals support the message instead of competing with it.
+          </p>
+        </div>
+        <div>
+          <span>03</span><h3>Stronger consistency</h3><p>
+            A repeatable visual system connects the homepage sections.
+          </p>
+        </div>
+      </div>
+      <p class="ik-disclaimer">
+        Independent concept. This redesign was self-initiated and is not
+        presented as commissioned, approved or implemented work. Selected 3D
+        imagery in the moodboard is stock/reference material.
+      </p>
+    </StudySection>
+
+    <ArchivePlaque
+      client:load
+      title={project.title}
+      subtitle={project.subtitle}
+      designer={project.designer}
+      year={project.year}
+      software={project.software}
+      focus={project.focus}
+      quote={project.quote}
+      currentArchiveNumber={project.number}
+      nextArchiveNumber={nextProject.number}
+      nextProject={nextProject.title}
+      nextHref={`/projects/${nextProject.slug}`}
+      archive={archive}
+      currentSlug={project.slug}
+    />
+  </main>
+</Layout>

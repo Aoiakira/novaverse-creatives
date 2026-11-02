@@ -28,6 +28,15 @@ const projects = [
         width: 1302,
         height: 868,
         href: "/projects/therasim"
+    },
+    {
+        id: "004",
+        title: "IKARUS 3D",
+        category: "Brand & Visual Design · Independent Concept",
+        image: "/images/work/ikarus-3d-placeholder.webp",
+        width: 1200,
+        height: 760,
+        href: "/projects/ikarus-3d"
     }
 ];
 

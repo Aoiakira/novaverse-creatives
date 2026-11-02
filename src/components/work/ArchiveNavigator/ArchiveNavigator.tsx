@@ -36,6 +36,21 @@ const sections = [
         id:"NV-BI-006",
         number:"06",
         title:"BSNL Brand Identity"
+    },
+    {
+        id:"NV-BV-007",
+        number:"07",
+        title:"IKARUS 3D"
+    },
+    {
+        id:"NV-PM-008",
+        number:"08",
+        title:"ALVORA Coffee Machine"
+    },
+    {
+        id:"NV-MA-009",
+        number:"09",
+        title:"The Space Between Notes"
     }
 
 ];

@@ -90,6 +90,12 @@ export const services: ServiceDefinition[] = [
         "href": "/projects/motherboard/",
         "desc": "A procedural 3D reconstruction and material study."
       }
+,
+      {
+        "title": "The Space Between Notes",
+        "href": "/projects/the-space-between-notes/",
+        "desc": "A cinematic grand piano study exploring detailed 3D modeling, reflective materials and controlled lighting."
+      }
     ],
     "keywords": [
       "3D visualization services India",
@@ -115,6 +121,11 @@ export const services: ServiceDefinition[] = [
       "Digital identity assets and guidelines"
     ],
     "work": [
+      {
+        "title": "IKARUS 3D",
+        "href": "/projects/ikarus-3d/",
+        "desc": "An independent homepage redesign concept exploring visual direction, brand expression and a clearer digital experience for a 3D production studio."
+      },
       {
         "title": "BSNL Rebranding",
         "href": "/projects/bsnl-redesign/",
@@ -144,7 +155,19 @@ export const services: ServiceDefinition[] = [
       "Cinematic visual sequences",
       "Edited video deliverables"
     ],
-    "work": [],
+    "work": [
+      {
+        "title": "ALVORA — The Ritual, Refined",
+        "href": "/projects/alvora-coffee-machine/",
+        "desc": "A cinematic product commercial using deliberate camera movement, material storytelling and coffee fluid simulation."
+      }
+,
+      {
+        "title": "The Space Between Notes",
+        "href": "/projects/the-space-between-notes/",
+        "desc": "A cinematic 3D animation of a grand piano, built around material detail, lighting and camera choreography."
+      }
+    ],
     "keywords": [
       "motion design studio India",
       "3D animation studio",
@@ -169,6 +192,11 @@ export const services: ServiceDefinition[] = [
       "Concept presentation visuals"
     ],
     "work": [
+      {
+        "title": "ALVORA Coffee Machine",
+        "href": "/projects/alvora-coffee-machine/",
+        "desc": "A product design and cinematic 3D commercial developed from dimensional references through modeling, materials and animation."
+      },
       {
         "title": "Rivage PM Series",
         "href": "/projects/yamaha-sound-mixer/",

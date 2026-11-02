@@ -105,15 +105,9 @@ const socialImage =
 
 const siteUrl = "https://www.novaversecreatives.com";
 
-const projectUrl = new URL(
-  `/projects/${exhibit.slug}/`,
-  siteUrl
-).toString();
+const projectUrl = new URL(`/projects/${exhibit.slug}/`, siteUrl).toString();
 
-const projectImage = new URL(
-  socialImage,
-  siteUrl
-).toString();
+const projectImage = new URL(socialImage, siteUrl).toString();
 
 const projectStructuredData = {
   "@context": "https://schema.org",
@@ -128,13 +122,13 @@ const projectStructuredData = {
   dateCreated: String(exhibit.year),
   creator: {
     "@type": "Person",
-    name: project.designer
+    name: project.designer,
   },
   publisher: {
     "@type": "Organization",
     name: "NOVAVERSE CREATIVES",
-    url: `${siteUrl}/`
-  }
+    url: `${siteUrl}/`,
+  },
 };
 
 const breadcrumbStructuredData = {
@@ -145,21 +139,21 @@ const breadcrumbStructuredData = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: `${siteUrl}/`
+      item: `${siteUrl}/`,
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Work",
-      item: `${siteUrl}/work/`
+      item: `${siteUrl}/work/`,
     },
     {
       "@type": "ListItem",
       position: 3,
       name: exhibit.title,
-      item: projectUrl
-    }
-  ]
+      item: projectUrl,
+    },
+  ],
 };
 ---
 
@@ -171,7 +165,6 @@ const breadcrumbStructuredData = {
   openGraphImageAlt={metadata.imageAlt}
   openGraphType="article"
 >
-  
   <main>
     <ExhibitionHero exhibit={exhibit} />
 
@@ -682,12 +675,12 @@ They refine it for the future."
     />
   </main>
   <script
-  type="application/ld+json"
-  set:html={JSON.stringify(projectStructuredData).replace(/</g, "\\u003c")}
-/>
+    type="application/ld+json"
+    set:html={JSON.stringify(projectStructuredData).replace(/</g, "\\u003c")}
+  />
 
-<script
-  type="application/ld+json"
-  set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, "\\u003c")}
-/>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, "\\u003c")}
+  />
 </Layout>

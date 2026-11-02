@@ -1,0 +1,48 @@
+NOVAVERSE CREATIVES — THE SPACE BETWEEN NOTES
+Project integration patch
+
+WHAT THIS ADDS
+- A complete project case-study route:
+  /projects/the-space-between-notes/
+- Six optimized still images supplied for this project.
+- The 53.8-second 1080p / 24 fps piano animation, optimized for web playback.
+- Work page Archive Index entry 09.
+- Work archive project row and hover-preview image.
+- Project archive metadata and next-project navigation.
+- Links from 3D Visualization & CGI and Motion & Media service pages.
+
+PROJECT STORY
+Portfolio title: The Space Between Notes
+Film title: The Last Unplayed Note
+Discipline: 3D Animation and Product Visualization
+Software: Blender, Cycles
+Role: 3D Artist, Animator, Visual Storyteller
+
+INSTALLATION
+1. Make a backup of your current NOVAVERSE website repository.
+2. Extract this ZIP into the ROOT of the existing Astro website repository.
+3. Preserve the folder structure and merge/replace the included files.
+4. In the project root, run:
+   npm install
+   npm run dev
+5. Test these routes:
+   /work/
+   /projects/the-space-between-notes/
+   /services/3d-visualization/
+   /services/motion-design/
+6. Test the film playback on desktop and mobile.
+7. Run:
+   npm run build
+8. If the build succeeds, commit and push the changes to the GitHub repository connected to Cloudflare Pages.
+
+CLOUDFLARE PAGES DEPLOYMENT
+If Cloudflare Pages is already connected to the GitHub repository:
+- Push the changes to the production branch (usually main).
+- Cloudflare Pages will start a deployment automatically.
+- Open the deployment details and wait for the build to finish.
+- Visit the live website and test the routes above.
+
+IMPORTANT
+This is a patch for the existing NOVAVERSE Astro website, not a complete replacement website.
+Do not extract it into an empty folder or overwrite the entire repository.
+The MP4 is self-hosted under public/images/projects/piano/.

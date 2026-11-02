@@ -178,4 +178,48 @@ export const archive = [
         "Trust should look as modern as it feels."
 },
 
+{
+    slug:"ikarus-3d",
+
+    number:"007",
+
+    title:"IKARUS 3D",
+
+    subtitle:"A clearer direction for 3D",
+
+    designer:"Akira",
+
+    year:"Concept",
+
+    software:["Figma", "Illustrator", "Photoshop"],
+
+    focus:["UX/UI Design", "Visual Design", "Brand Direction"],
+
+    quote:"A clearer path from attention to action."
+},
+
+
+{
+    slug:"alvora-coffee-machine",
+    number:"008",
+    title:"ALVORA Coffee Machine",
+    subtitle:"The Ritual, Refined",
+    designer:"Akira",
+    year:"2026",
+    software:["Blender", "AutoCAD", "FLIP Fluids"],
+    focus:["Product Design", "3D Modeling", "Product Animation", "Fluid Simulation"],
+    quote:"The ritual is in the details."
+},
+
+{
+    slug:"the-space-between-notes",
+    number:"009",
+    title:"The Space Between Notes",
+    subtitle:"A Grand Piano, Reimagined in 3D",
+    designer:"Akira",
+    year:"2026",
+    software:["Blender", "Cycles"],
+    focus:["3D Modeling", "Material Development", "Lighting", "Camera Animation", "Cinematic Rendering"],
+    quote:"Some things are made to outlive silence."
+},
 ];

@@ -1,0 +1,141 @@
+---
+import Layout from "../../layouts/BaseLayout.astro";
+import ExhibitionHero from "../../components/exhibition/hero/ExhibitionHero";
+import HeroArtwork from "../../components/exhibition/hero/HeroArtwork";
+import ExhibitionThesis from "../../components/exhibition/blocks/ExhibitionThesis";
+import ArchiveCard from "../../components/exhibition/hero/ArchiveCard";
+import StudySection from "../../components/exhibition/sections/StudySection";
+import Overview from "../../components/projects/common/Overview";
+import FeatureImage from "../../components/exhibition/blocks/FeatureImage";
+import DetailGrid from "../../components/exhibition/blocks/DetailGrid";
+import CuratorNote from "../../components/projects/common/CuratorNote";
+import ThesisPlate from "../../components/projects/common/ThesisPlate";
+import ArchivePlaque from "../../components/exhibition/blocks/ArchivePlaque";
+import { getNextProject, getProject } from "../../archive/archiveHelpers";
+import { archive } from "../../archive/archive";
+import alvora from "../../content/projects/alvora-coffee-machine";
+import "../../components/projects/common/SharedProjectResponsive.css";
+
+const exhibit = alvora;
+const project = getProject("alvora-coffee-machine");
+const nextProject = getNextProject("alvora-coffee-machine");
+const a = "/images/projects/alvora/";
+
+const concept = [
+  { image: `${a}concept-sketch.webp`, title: "Initial concept sketch", description: "The first hand-drawn direction explores a compact coffee maker that combines bean storage, grinding and brewing." },
+  { image: `${a}form-explorations.webp`, title: "Form exploration", description: "Alternative configurations test the position of the hopper, brewing area, controls and serving vessel." },
+  { image: `${a}detail-sketch.webp`, title: "Refining the arrangement", description: "A later sketch develops the machine's front-facing interface and the open area around the cup and carafe." },
+];
+const technical = [
+  { image: `${a}dimension-study.webp`, title: "Orthographic dimension study", description: "Front, top and side views establish the overall envelope and the placement of key components." },
+  { image: `${a}isometric-study.webp`, title: "Isometric construction drawing", description: "The isometric view clarifies how the main body, brewing assembly and base relate to one another." },
+  { image: `${a}component-map.webp`, title: "Functional component map", description: "The annotated product view identifies the bean container, grinder, water outlet, filter, brewing pot, carafe, heating plate and controls." },
+];
+const production = [
+  { image: `${a}camera-study-01.webp`, title: "Camera setup · Sequence 05", description: "A Blender camera view tests the composition of the machine and brewing area before final rendering." },
+  { image: `${a}camera-study-02.webp`, title: "Camera setup · Sequence 03", description: "A second camera study explores a closer angle and the relationship between the product, cup and scene elements." },
+  { image: `${a}lighting-studio-layout.webp`, title: "Studio and environment layout", description: "The Blender scene layout shows the product stage, backdrop, floor, camera and lighting arrangement." },
+  { image: `${a}lighting-camera-rig.webp`, title: "Lighting and camera rig", description: "The production setup uses positioned area lights and cameras to shape reflections and separate the dark product from its environment." },
+  { image: `${a}animation-particle-study.webp`, title: "Particle animation · Grinding", description: "The particle setup visualises coffee grounds falling from the grinder into the filter basket." },
+];
+const coffee = [
+  { image: `${a}coffee-brewing-flow.webp`, title: "Brewing into the carafe", description: "A close simulation frame captures coffee entering the glass carafe and interacting with the liquid already inside." },
+  { image: `${a}coffee-pour-study.webp`, title: "The pour", description: "The carafe is tilted and the coffee stream is directed into the serving cup." },
+  { image: `${a}espresso-cup-render.webp`, title: "Espresso cup study", description: "A dedicated cup render explores the glass, crema, reflections and warm coffee tones." },
+  { image: `${a}final-coffee-cup.webp`, title: "The finished coffee", description: "The final cup, crema and steam become the closing sensory image of the commercial." },
+];
+---
+
+<Layout
+  title="ALVORA Coffee Machine | Product Design & 3D Commercial | NOVAVERSE CREATIVES"
+  description={exhibit.descriptions.short}
+  canonicalPath="/projects/alvora-coffee-machine"
+  openGraphImage={`${a}alvora-machine-final.webp`}
+  openGraphImageAlt="ALVORA coffee machine final product render"
+  openGraphType="article"
+>
+  <main class="alvora-project">
+    <ExhibitionHero exhibit={exhibit} />
+    <HeroArtwork exhibit={exhibit} />
+    <ExhibitionThesis exhibit={exhibit} />
+    <ArchiveCard exhibit={exhibit} />
+
+    <Overview
+      title="A machine designed around the ritual."
+      text="ALVORA began as an exploration of how a coffee maker could bring several stages of preparation into one considered product. The work moved from hand-drawn form studies to dimensional planning, a resolved 3D product model and a commercial film. Rather than presenting the machine as a static object, the project follows the actions that give it purpose: storing, grinding, brewing, pouring and serving."
+    />
+
+    <StudySection number="01" title="Finding the form" intro="The first stage was exploratory. Hand-drawn studies tested the silhouette, the arrangement of the grinder and brewing system, and the way a cup or carafe would sit within the machine. Several directions were considered before the final configuration brought the main functions into one compact structure.">
+      <DetailGrid items={concept} />
+    </StudySection>
+
+    <ThesisPlate number="021" quote="The form had to make the process legible, not simply contain the components." />
+
+    <StudySection number="02" title="Translating sketches into dimensions" intro="Once the direction was established, the product was mapped through orthographic and isometric drawings. These views helped define the machine's overall proportions and the spatial relationships between its housing, brewing area, controls and base.">
+      <FeatureImage image={`${a}dimension-study.webp`} alt="ALVORA coffee machine orthographic dimension drawing with left, right and top views" caption="A dimensional framework" description="The technical drawing records the overall dimensions and the key measurements needed to coordinate the product envelope and component positions." />
+      <DetailGrid items={technical.slice(1)} />
+    </StudySection>
+
+    <StudySection number="03" title="Understanding the product architecture" intro="The machine was conceived as a connected system of functional zones. Each element has a place in the preparation sequence, from the bean container and grinder to the brewing pot, carafe and heating plate. The annotated assembly makes that logic visible.">
+      <FeatureImage image={`${a}component-map.webp`} alt="Annotated ALVORA coffee machine identifying its functional components" caption="One body. A sequence of functions." description="The annotated product view identifies the bean container, grind button, ground coffee outlet, water reservoir, hot water outlet, filter net, brewing pot, carafe, heating plate, function buttons and power button." />
+    </StudySection>
+
+    <StudySection number="04" title="Building the digital product" intro="The resolved design was developed as a detailed 3D object for close-up product shots and animation. The model needed to hold together from multiple viewpoints, with major surfaces, component transitions and smaller interface details reading clearly under changing light.">
+      <FeatureImage image={`${a}alvora-machine-final.webp`} alt="Final ALVORA coffee machine product render" caption="The resolved product" description="The final machine combines a dark textured body, timber frame, pale filter assembly, glass carafe and warm metallic interface details." />
+      <FeatureImage image={`${a}detail-render-board.webp`} alt="ALVORA product detail render board showing coffee, materials, machine details and final product views" caption="A closer look at the details" description="The detail board brings together close-up studies of the cup, brewing process, beans, grinder, filter assembly, wood finish and complete machine." />
+    </StudySection>
+
+    <ThesisPlate number="022" quote="Good product communication makes the relationship between parts as clear as the object itself." />
+
+    <StudySection number="05" title="Defining the visual direction" intro="ALVORA moves away from the bright, clinical language often associated with appliances. Its visual direction is built around deep espresso blacks, roasted browns, warm ivory and restrained antique-gold accents. The palette makes the machine feel tactile and considered without allowing the accents to overpower the product.">
+      <FeatureImage image={`${a}visual-direction.webp`} alt="ALVORA visual direction board with dark luxury styling and warm restrained palette" caption="Dark. Warm. Precise. Cinematic. Tactile." description="The visual direction sets the emotional tone for the product film and its supporting graphics." />
+      <FeatureImage image={`${a}color-system.webp`} alt="ALVORA colour palette, colour roles and cinematic grading reference" caption="A controlled colour system" description="Obsidian and charcoal carry the main surfaces; espresso and roast bring warmth; antique gold and champagne are reserved for selected highlights; ivory keeps typography and reflections clear." />
+      <FeatureImage image={`${a}typography-system.webp`} alt="ALVORA typography guidelines and visual application system" caption="Quiet luxury typography" description="An editorial serif gives emotional weight to the tagline, while a restrained modern sans-serif handles the brand name, labels and technical information. The type system keeps the visual language elegant but functional." />
+    </StudySection>
+
+    <StudySection number="06" title="Material, lighting and camera language" intro="The material language pairs matte dark surfaces with glass, warm wood and small metallic accents. Lighting was developed to reveal the product's geometry without flattening its dark surfaces. Camera positions were then refined to make the product and its brewing sequence readable from both wide and close-up views.">
+      <DetailGrid items={production.slice(0,4)} />
+      <FeatureImage image={`${a}detail-render-board.webp`} alt="ALVORA material and product detail renders" caption="Material studies across the product" description="Close-up views test the response of glass, wood, coffee, textured surfaces and warm accent elements." />
+    </StudySection>
+
+    <StudySection number="07" title="Animating the coffee ritual" intro="The commercial follows coffee from preparation to the final cup. Particle animation communicates the grinding stage, while liquid simulations bring the brewing and pouring sequences to life. These moments turn the machine from a static object into the centre of a tactile, sensory story.">
+      <FeatureImage image={`${a}animation-particle-study.webp`} alt="Blender particle simulation of coffee grounds falling from the grinder" caption="From whole beans to ground coffee" description="The particle animation visualises the grinding stage and the movement of coffee grounds into the filter basket." />
+      <DetailGrid items={coffee} />
+    </StudySection>
+
+    <StudySection number="08" title="The commercial film" intro="The film brings product form, material, camera movement, particle animation and coffee simulations together. Its visual progression moves from the machine and its details to the preparation sequence, the pour and finally the finished cup.">
+      <section class="alvora-film" aria-labelledby="alvora-film-title">
+        <div class="alvora-film-heading">
+          <span>THE PRODUCT FILM / 01:06</span>
+          <h3 id="alvora-film-title">ALVORA — The Ritual, Refined.</h3>
+          <p>A product commercial created in Blender, bringing the machine and the ritual around it into one continuous visual story.</p>
+        </div>
+        <video class="alvora-film-video" controls playsinline preload="metadata" poster={`${a}commercial-poster.webp`} aria-label="ALVORA coffee machine 3D commercial">
+          <source src={`${a}alvora-commercial.mp4`} type="video/mp4" />
+          Your browser does not support HTML video.
+        </video>
+        <div class="alvora-film-caption"><span>01 / COMMERCIAL FILM</span><span>1920 × 1080 · 24 FPS</span></div>
+      </section>
+    </StudySection>
+
+    <StudySection number="09" title="The finished experience" intro="ALVORA connects product exploration, technical communication and cinematic presentation. The project treats the machine as both a designed object and the starting point for a familiar daily ritual.">
+      <FeatureImage image={`${a}alvora-machine-final.webp`} alt="Final ALVORA coffee machine product render" caption="ALVORA — The Ritual, Refined." description="A coffee machine conceived around the full journey from beans to the final pour." />
+      <FeatureImage image={`${a}final-coffee-cup.webp`} alt="Final steaming coffee cup render from the ALVORA commercial" caption="A moment after the pour" description="The finished cup becomes the emotional endpoint of the sequence, with crema, steam and warm reflections." />
+    </StudySection>
+
+    <CuratorNote client:load note="ALVORA was an exercise in connecting product thinking with visual storytelling. The sketches and dimensional studies established the machine as a system; the 3D work gave that system material presence; the camera and lighting setups shaped its presentation; and particle and liquid simulations gave the commercial its rhythm. The project moves between measured drawings, detailed product renders and the everyday ritual around a cup of coffee." />
+
+    <ArchivePlaque client:load title={project.title} subtitle={project.subtitle} designer={project.designer} year={project.year} software={project.software} focus={project.focus} quote={project.quote} currentArchiveNumber={project.number} nextArchiveNumber={nextProject.number} nextProject={nextProject.title} nextHref={`/projects/${nextProject.slug}/`} archive={archive} currentSlug={project.slug} />
+  </main>
+</Layout>
+
+<style>
+  .alvora-film { width:min(1180px,100%); margin:clamp(3rem,7vw,6rem) auto; }
+  .alvora-film-heading { max-width:720px; margin:0 0 1.75rem; }
+  .alvora-film-heading > span,.alvora-film-caption { font-family:"IBM Plex Mono",monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:#b99b72; }
+  .alvora-film-heading h3 { margin:1rem 0 .75rem; font-family:"Canela",serif; font-size:clamp(2rem,4vw,3.6rem); font-weight:400; line-height:1.05; color:#f4efe8; }
+  .alvora-film-heading p { max-width:620px; font-family:"Neue Montreal",sans-serif; font-size:1rem; line-height:1.8; color:rgba(244,239,232,.72); }
+  .alvora-film-video { display:block; width:100%; aspect-ratio:16/9; background:#090909; object-fit:contain; border:1px solid rgba(218,197,167,.18); }
+  .alvora-film-caption { display:flex; justify-content:space-between; gap:1rem; padding-top:1rem; }
+  @media(max-width:640px) { .alvora-film-caption { flex-direction:column; gap:.5rem; } }
+</style>

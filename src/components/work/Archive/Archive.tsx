@@ -129,6 +129,60 @@ image:"/images/work/bsnl.webp",
 
 href:"/projects/bsnl-redesign"
 
+},
+
+{
+
+id:"NV-BV-007",
+
+title:"IKARUS 3D",
+
+category:"Brand & Visual Design",
+
+year:"Concept",
+
+description:"A complete homepage redesign and proposed brand direction for a 3D production studio.",
+
+image:"/images/work/ikarus-3d-placeholder.webp",
+
+href:"/projects/ikarus-3d"
+
+},
+
+{
+
+id:"NV-PM-008",
+
+title:"ALVORA Coffee Machine",
+
+category:"Product Design & 3D Motion",
+
+year:"2026",
+
+description:"A coffee machine developed from product references into a cinematic commercial about the ritual of coffee.",
+
+image:"/images/projects/alvora/alvora-machine-final.webp",
+
+href:"/projects/alvora-coffee-machine/"
+
+},
+
+{
+
+id:"NV-MA-009",
+
+title:"The Space Between Notes",
+
+category:"3D Animation & Product Visualization",
+
+year:"2026",
+
+description:"A cinematic Blender animation exploring the craftsmanship, materials and quiet drama of a grand piano.",
+
+image:"/images/projects/piano/piano-hero.webp",
+
+href:"/projects/the-space-between-notes/"
+
 }
 
 ];
