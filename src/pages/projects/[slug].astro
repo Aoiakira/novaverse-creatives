@@ -57,6 +57,8 @@ import ReflectionBR from "../../components/projects/bsnl-redesign/Reflection";
 import "../../components/projects/bsnl-redesign/DesignStrategyResponsive.css";
 import HiddenPolaroid from "../../components/projects/hidden-polaroid/HiddenPolaroid";
 import "../../components/projects/hidden-polaroid/HiddenPolaroidResponsive.css";
+import EnodebExperience from "../../components/projects/enodeb/EnodebExperience";
+import "../../components/projects/enodeb/EnodebExperience.css";
 import { exhibits } from "../../lib/exhibits";
 
 export async function getStaticPaths() {
@@ -97,64 +99,14 @@ const projectMetadata: Record<string, { title: string; imageAlt: string }> = {
   },
 };
 
-const metadata = projectMetadata[exhibit.slug];
+const metadata = projectMetadata[exhibit.slug] ?? {
+  title: `${project.title} | NOVAVERSE CREATIVES`,
+  imageAlt: `${project.title} project by NOVAVERSE CREATIVES`,
+};
 const socialImage =
   exhibit.slug === "motherboard"
     ? "/images/exhibits/motherboard/final.webp"
     : exhibit.hero.src;
-
-const siteUrl = "https://www.novaversecreatives.com";
-
-const projectUrl = new URL(`/projects/${exhibit.slug}/`, siteUrl).toString();
-
-const projectImage = new URL(socialImage, siteUrl).toString();
-
-const projectStructuredData = {
-  "@context": "https://schema.org",
-  "@type": "CreativeWork",
-  "@id": `${projectUrl}#creative-work`,
-  name: exhibit.title,
-  description: exhibit.descriptions.long,
-  url: projectUrl,
-  image: projectImage,
-  genre: exhibit.category,
-  keywords: exhibit.metadata.focus,
-  dateCreated: String(exhibit.year),
-  creator: {
-    "@type": "Person",
-    name: project.designer,
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "NOVAVERSE CREATIVES",
-    url: `${siteUrl}/`,
-  },
-};
-
-const breadcrumbStructuredData = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: "Home",
-      item: `${siteUrl}/`,
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Work",
-      item: `${siteUrl}/work/`,
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      name: exhibit.title,
-      item: projectUrl,
-    },
-  ],
-};
 ---
 
 <Layout
@@ -165,6 +117,7 @@ const breadcrumbStructuredData = {
   openGraphImageAlt={metadata.imageAlt}
   openGraphType="article"
 >
+  
   <main>
     <ExhibitionHero exhibit={exhibit} />
 
@@ -607,6 +560,17 @@ const breadcrumbStructuredData = {
     }
 
     {
+      exhibit.slug === "enodeb" && (
+        <>
+          <HeroArtwork exhibit={exhibit} />
+          <ExhibitionThesis exhibit={exhibit} />
+          <ArchiveCard exhibit={exhibit} />
+          <EnodebExperience />
+        </>
+      )
+    }
+
+    {
       exhibit.slug === "bsnl-redesign" && (
         <>
           <HeroArtwork exhibit={exhibit} />
@@ -674,13 +638,4 @@ They refine it for the future."
       currentSlug={project.slug}
     />
   </main>
-  <script
-    type="application/ld+json"
-    set:html={JSON.stringify(projectStructuredData).replace(/</g, "\\u003c")}
-  />
-
-  <script
-    type="application/ld+json"
-    set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, "\\u003c")}
-  />
 </Layout>

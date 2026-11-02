@@ -29,6 +29,15 @@ const exhibits = [
       "Immersive therapy environments helping patients recover through interactive rehabilitation.",
     image: "/images/gallery/therasim-thumb.webp",
     href: "/projects/therasim"
+  },
+  {
+    number: "004",
+    category: "Standalone VR Training Experience",
+    title: "eNodeB: Inside the Network",
+    note:
+      "A BSNL-commissioned immersive training experience for 4G eNodeB installation and troubleshooting.",
+    image: "/images/gallery/enodeb-thumb.webp",
+    href: "/projects/enodeb"
   }
 ];
 

@@ -1,11 +1,7 @@
-export interface ServiceWork {
-  title: string;
-  href: string;
-  desc: string;
-}
+import type { ServiceSlug } from "./projectCatalogue";
 
 export interface ServiceDefinition {
-  slug: string;
+  slug: ServiceSlug;
   name: string;
   eyebrow: string;
   title: string;
@@ -14,7 +10,7 @@ export interface ServiceDefinition {
   focus: string;
   approach: string;
   deliverables: string[];
-  work: ServiceWork[];
+  projectIds: string[];
   keywords: string[];
 }
 
@@ -34,23 +30,7 @@ export const services: ServiceDefinition[] = [
       "UI design and responsive screen systems",
       "Interactive prototypes and design documentation"
     ],
-    "work": [
-      {
-        "title": "TheraSim",
-        "href": "/projects/therasim/",
-        "desc": "An immersive learning experience concept for psychology education."
-      },
-      {
-        "title": "The Hidden Polaroid",
-        "href": "/projects/hidden-polaroid/",
-        "desc": "A travel discovery experience focused on overlooked places in Chandigarh."
-      },
-      {
-        "title": "BSNL Rebranding",
-        "href": "/projects/bsnl-redesign/",
-        "desc": "A speculative brand and digital experience redesign."
-      }
-    ],
+    "projectIds": ["NV-VR-004", "NV-ED-005", "NV-BI-006", "NV-UX-009"],
     "keywords": [
       "UI UX design agency India",
       "UX design studio",
@@ -74,29 +54,7 @@ export const services: ServiceDefinition[] = [
       "Spatial and architectural visualization",
       "Presentation-ready stills and sequences"
     ],
-    "work": [
-      {
-        "title": "Luminance",
-        "href": "/projects/luminance/",
-        "desc": "A cosmetic product visualization study."
-      },
-      {
-        "title": "Rivage PM Series",
-        "href": "/projects/yamaha-sound-mixer/",
-        "desc": "A detailed digital recreation of a professional mixing console."
-      },
-      {
-        "title": "Motherboard Reconstruction",
-        "href": "/projects/motherboard/",
-        "desc": "A procedural 3D reconstruction and material study."
-      }
-,
-      {
-        "title": "The Space Between Notes",
-        "href": "/projects/the-space-between-notes/",
-        "desc": "A cinematic grand piano study exploring detailed 3D modeling, reflective materials and controlled lighting."
-      }
-    ],
+    "projectIds": ["NV-SP-001", "NV-PV-002", "NV-IP-003", "NV-XR-007", "NV-PD-008", "NV-MO-010"],
     "keywords": [
       "3D visualization services India",
       "3D rendering services",
@@ -120,18 +78,7 @@ export const services: ServiceDefinition[] = [
       "Graphic elements and brand applications",
       "Digital identity assets and guidelines"
     ],
-    "work": [
-      {
-        "title": "IKARUS 3D",
-        "href": "/projects/ikarus-3d/",
-        "desc": "An independent homepage redesign concept exploring visual direction, brand expression and a clearer digital experience for a 3D production studio."
-      },
-      {
-        "title": "BSNL Rebranding",
-        "href": "/projects/bsnl-redesign/",
-        "desc": "A speculative exploration of brand identity and digital experience."
-      }
-    ],
+    "projectIds": ["NV-BI-006", "NV-UX-009"],
     "keywords": [
       "branding agency India",
       "brand identity design studio",
@@ -155,19 +102,7 @@ export const services: ServiceDefinition[] = [
       "Cinematic visual sequences",
       "Edited video deliverables"
     ],
-    "work": [
-      {
-        "title": "ALVORA — The Ritual, Refined",
-        "href": "/projects/alvora-coffee-machine/",
-        "desc": "A cinematic product commercial using deliberate camera movement, material storytelling and coffee fluid simulation."
-      }
-,
-      {
-        "title": "The Space Between Notes",
-        "href": "/projects/the-space-between-notes/",
-        "desc": "A cinematic 3D animation of a grand piano, built around material detail, lighting and camera choreography."
-      }
-    ],
+    "projectIds": ["NV-XR-007", "NV-PD-008", "NV-MO-010"],
     "keywords": [
       "motion design studio India",
       "3D animation studio",
@@ -191,18 +126,7 @@ export const services: ServiceDefinition[] = [
       "Material and finish studies",
       "Concept presentation visuals"
     ],
-    "work": [
-      {
-        "title": "ALVORA Coffee Machine",
-        "href": "/projects/alvora-coffee-machine/",
-        "desc": "A product design and cinematic 3D commercial developed from dimensional references through modeling, materials and animation."
-      },
-      {
-        "title": "Rivage PM Series",
-        "href": "/projects/yamaha-sound-mixer/",
-        "desc": "An industrial product visualization study of a professional audio console."
-      }
-    ],
+    "projectIds": ["NV-IP-003", "NV-PD-008"],
     "keywords": [
       "product design studio India",
       "industrial design studio India",
@@ -226,13 +150,7 @@ export const services: ServiceDefinition[] = [
       "Interactive prototypes and experience studies",
       "Visual documentation and presentation"
     ],
-    "work": [
-      {
-        "title": "TheraSim",
-        "href": "/projects/therasim/",
-        "desc": "A research-driven immersive learning concept for psychology education."
-      }
-    ],
+    "projectIds": ["NV-VR-004", "NV-XR-007"],
     "keywords": [
       "AR VR experience design India",
       "immersive experience design",

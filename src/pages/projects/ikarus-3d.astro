@@ -1,264 +1,301 @@
 ---
-import Layout from "../../layouts/BaseLayout.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Navbar from "../../components/common/Navbar";
+import "../../styles/ikarus-3d.css";
 
-import ExhibitionHero from "../../components/exhibition/hero/ExhibitionHero";
-import HeroArtwork from "../../components/exhibition/hero/HeroArtwork";
-import ExhibitionThesis from "../../components/exhibition/blocks/ExhibitionThesis";
-import ArchiveCard from "../../components/exhibition/hero/ArchiveCard";
-import StudySection from "../../components/exhibition/sections/StudySection";
-import Overview from "../../components/projects/common/Overview";
-import CompareBlock from "../../components/exhibition/blocks/CompareBlock";
-import FeatureImage from "../../components/exhibition/blocks/FeatureImage";
-import DetailGrid from "../../components/exhibition/blocks/DetailGrid";
-import CuratorNote from "../../components/projects/common/CuratorNote";
-import ThesisPlate from "../../components/projects/common/ThesisPlate";
-import ArchivePlaque from "../../components/exhibition/blocks/ArchivePlaque";
-import { getNextProject, getProject } from "../../archive/archiveHelpers";
-import { archive } from "../../archive/archive";
-import type { Exhibit } from "../../types/exhibit";
-import "../../components/projects/common/SharedProjectResponsive.css";
-import "../../components/projects/ikarus-3d/IkarusProject.css";
-
-const exhibit: Exhibit = {
-  id: "NV-BV-007",
-  slug: "ikarus-3d",
-  title: "IKARUS 3D",
-  category: "Brand & Visual Design",
-  year: 2026,
-  descriptions: {
-    short:
-      "An independent homepage redesign concept and proposed brand direction for IKARUS 3D.",
-    medium:
-      "An independent concept exploring how a clearer visual direction, more deliberate hierarchy and purposeful 3D imagery could strengthen the IKARUS 3D homepage experience.",
-    long: "IKARUS 3D is an independent homepage redesign concept exploring brand direction, information hierarchy and visual storytelling for a 3D production studio. The work audits the existing experience, develops a proposed visual language and redesigns the homepage as a clearer journey from attention to understanding, proof and action. This is a self-initiated concept and is not presented as commissioned or implemented work.",
-  },
-  hero: {
-    type: "image",
-    src: "/images/projects/ikarus-3d/hero.webp",
-    alt: "Proposed IKARUS 3D homepage hero with sculptural 3D artwork",
-  },
-  metadata: {
-    role: "UX/UI Designer · Visual Designer · Brand Direction",
-    duration: "Independent concept",
-    software: ["Figma", "Illustrator", "Photoshop"],
-    focus: [
-      "Homepage UX/UI",
-      "Visual Direction",
-      "Brand Direction",
-      "Information Architecture",
-    ],
-    status: "Independent Concept",
-    year: 2026,
-  },
-  thesis: {
-    id: "THESIS 007",
-    label: "Design Principle",
-    statement:
-      "A strong visual identity attracts attention. A clear experience gives that attention somewhere to go.",
-  },
-  studies: [],
-};
-
-const project = getProject("ikarus-3d");
-const nextProject = getNextProject("ikarus-3d");
-const base = "/images/projects/ikarus-3d/";
-
-const pageSections = [
-  {
-    image: `${base}credibility.webp`,
-    title: "Credibility",
-    description:
-      "A compact proof layer gives visitors an early reason to trust the studio.",
-  },
-  {
-    image: `${base}services.webp`,
-    title: "Services",
-    description:
-      "A scannable service structure makes the breadth of work easier to understand.",
-  },
-  {
-    image: `${base}process.webp`,
-    title: "Process",
-    description: "Six linear steps make the working relationship tangible.",
-  },
-  {
-    image: `${base}portfolio.webp`,
-    title: "Portfolio",
-    description: "Art-directed project imagery lets dimensional work speak.",
-  },
-  {
-    image: `${base}testimonials.webp`,
-    title: "Social proof",
-    description:
-      "Testimonials connect the finished visuals to a positive collaboration.",
-  },
-  {
-    image: `${base}footer.webp`,
-    title: "Closing section",
-    description:
-      "A clear final invitation turns interest into an obvious next step.",
-  },
-];
+const title = "IKARUS 3D: Believe in Your Wings | NOVAVERSE CREATIVES";
+const description =
+  "A strategic UX/UI and website redesign for IKARUS 3D, built around a clearer information journey and the concept Believe in Your Wings.";
+const media = "/images/projects/ikarus-3d";
 ---
 
-<Layout
-  title="IKARUS 3D Homepage Redesign Concept | NOVAVERSE CREATIVES"
-  description={exhibit.descriptions.short}
+<BaseLayout
+  title={title}
+  description={description}
   canonicalPath="/projects/ikarus-3d"
-  openGraphImage={exhibit.hero.src}
-  openGraphImageAlt={exhibit.hero.alt}
+  openGraphImage={`${media}/hero.webp`}
+  openGraphImageAlt="IKARUS 3D website redesign hero visual"
   openGraphType="article"
 >
-  <main>
-    <ExhibitionHero exhibit={exhibit} />
+  <Navbar client:load />
 
-    <HeroArtwork exhibit={exhibit} />
-
-    <ExhibitionThesis exhibit={exhibit} />
-
-    <ArchiveCard exhibit={exhibit} />
-
-    <Overview
-      title="A clearer direction for a visually driven business."
-      text="A 3D production studio has a natural advantage: its work can stop a visitor in their tracks. The challenge is helping that visitor quickly understand the studio’s capabilities, working approach and value. This independent concept explores how a more deliberate visual language and information hierarchy could make the homepage easier to understand, more visually consistent and more persuasive."
-    />
-
-    <StudySection
-      number="01"
-      title="Understanding the existing experience"
-      intro="The audit looked at the homepage as a connected journey, identifying where visual interest, content hierarchy and interaction were competing rather than working together."
-    >
-      <FeatureImage
-        image={`${base}audit.webp`}
-        alt="Seven-point audit of the original IKARUS 3D homepage"
-        caption="The experience audit"
-        description="Seven observations translated into practical design responses, from strengthening the hero relationship to improving visual consistency and trust."
-      />
-
-      <CompareBlock
-        beforeImage={`${base}before-after.webp`}
-        afterImage={`${base}structure.webp`}
-        beforeLabel="EXPERIENCE AUDIT"
-        afterLabel="PROPOSED CONTENT STRUCTURE"
-        observation="The redesign moves away from isolated content blocks and toward a deliberate sequence. Each section has a role: introduce the studio, explain its capabilities, establish trust, demonstrate the work and make the next step clear."
-      />
-    </StudySection>
-
-    <ThesisPlate
-      number="018"
-      quote="Attention is only the beginning. Clarity is what carries the experience forward."
-    />
-
-    <StudySection
-      number="02"
-      title="Defining the visual direction"
-      intro="The proposed brand direction balances expressive 3D imagery with a disciplined interface system. The imagery creates the emotional pull; typography, colour and spacing keep the message legible."
-    >
-      <FeatureImage
-        image={`${base}moodboard.webp`}
-        alt="IKARUS 3D visual moodboard exploring ambition, freedom, flight and innovation"
-        caption="A visual language built around flight"
-        description="The moodboard explores ambition, freedom, flight and innovation. The 3D and photographic references are stock/reference material used to communicate the intended art direction, not original IKARUS production."
-      />
-
-      <FeatureImage
-        image={`${base}style-guide.webp`}
-        alt="Proposed IKARUS 3D style guide with colour palette and typography"
-        caption="A repeatable visual system"
-        description="A focused palette of midnight, charcoal and deep navy is paired with IKARUS blue, electric sky and orange accents. Space Grotesk and Inter establish a clear display-to-interface hierarchy."
-      />
-
-      <FeatureImage
-        image={`${base}design-principles.webp`}
-        alt="Design principle sequence from attention to action"
-        caption="From attention to action"
-        description="The experience is structured around six stages: attention, understanding, trust, proof, confidence and action."
-      />
-    </StudySection>
-
-    <StudySection
-      number="03"
-      title="Rebuilding the homepage journey"
-      intro="The homepage redesign brings the proposed direction into a single, coherent page. The full-page view shows the overall rhythm, followed by individual sections and their roles."
-    >
-      <FeatureImage
-        image={`${base}full-homepage.webp`}
-        alt="Full-page overview of the redesigned IKARUS 3D homepage"
-        caption="The redesigned homepage"
-        description="A complete homepage concept designed to move from a strong first impression into capability, process, proof and conversion."
-      />
-
-      <DetailGrid items={pageSections} />
-    </StudySection>
-
-    <StudySection
-      number="04"
-      title="A more deliberate system"
-      intro="The design decisions are intentionally repeatable. Consistency across colour, type, cards, navigation and image treatment helps the page feel like one experience rather than a collection of unrelated sections."
-    >
-      <FeatureImage
-        image={`${base}structure.webp`}
-        alt="Homepage content sequence from introduce to convert"
-        caption="Content architecture"
-        description="Introduce, explain, prove, reassure and convert. The sequence keeps the information hierarchy predictable while allowing the visual content to remain expressive."
-      />
-    </StudySection>
-
-    <CuratorNote
-      client:load
-      note="The strongest opportunity was not to add more visual effects. It was to make the relationship between the studio’s promise, its work and its process easier to understand. When the visual language and information hierarchy support one another, the work becomes the proof rather than a distraction."
-    />
-
-    <ThesisPlate
-      number="019"
-      quote="Make the craft easy to see. Make the value easy to understand."
-    />
-
-    <StudySection
-      number="05"
-      title="The outcome"
-      intro="The concept proposes a clearer homepage structure, a more consistent visual language and a stronger relationship between the studio’s message and its 3D imagery."
-    >
-      <div class="section-container ik-outcome-grid">
-        <div>
-          <span>01</span><h3>Clearer hierarchy</h3><p>
-            Visitors can understand the offer and navigate the story with less
-            effort.
-          </p>
-        </div>
-        <div>
-          <span>02</span><h3>Purposeful imagery</h3><p>
-            3D visuals support the message instead of competing with it.
-          </p>
-        </div>
-        <div>
-          <span>03</span><h3>Stronger consistency</h3><p>
-            A repeatable visual system connects the homepage sections.
-          </p>
+  <main class="ikarus-page">
+    <section class="ik-hero">
+      <div class="ik-hero__image">
+        <img src={`${media}/hero.webp`} alt="IKARUS 3D hero concept: Bringing ideas to life in 3D" fetchpriority="high" />
+      </div>
+      <div class="ik-hero__content ik-container">
+        <p class="ik-kicker">NOVAVERSE / SELECTED WORK / UX.UI</p>
+        <h1>IKARUS 3D<span>Believe in Your Wings.</span></h1>
+        <p class="ik-hero__lead">Bringing ideas to life in 3D.</p>
+        <p class="ik-hero__copy">
+          A strategic website redesign for a 3D visualisation company, making
+          complex capabilities easier to understand, explore, and trust.
+        </p>
+        <div class="ik-meta">
+          <div><span>ROLE</span><strong>UX/UI Designer</strong></div>
+          <div><span>TIMELINE</span><strong>1 Week</strong></div>
+          <div><span>TOOLS</span><strong>Figma · Blender · Illustrator · Photoshop</strong></div>
+          <div><span>PROJECT</span><strong>Website Redesign</strong></div>
         </div>
       </div>
-      <p class="ik-disclaimer">
-        Independent concept. This redesign was self-initiated and is not
-        presented as commissioned, approved or implemented work. Selected 3D
-        imagery in the moodboard is stock/reference material.
-      </p>
-    </StudySection>
+      <div class="ik-hero__index">01 / DIGITAL EXPERIENCE</div>
+    </section>
 
-    <ArchivePlaque
-      client:load
-      title={project.title}
-      subtitle={project.subtitle}
-      designer={project.designer}
-      year={project.year}
-      software={project.software}
-      focus={project.focus}
-      quote={project.quote}
-      currentArchiveNumber={project.number}
-      nextArchiveNumber={nextProject.number}
-      nextProject={nextProject.title}
-      nextHref={`/projects/${nextProject.slug}`}
-      archive={archive}
-      currentSlug={project.slug}
-    />
+    <section class="ik-intro ik-section">
+      <div class="ik-container ik-intro__grid">
+        <p class="ik-kicker">THE PRELUDE</p>
+        <div>
+          <h2>Every great idea deserves <em>to take flight.</em></h2>
+          <p class="ik-lead">
+            Some ideas begin as sketches. Others exist only in imagination.
+            IKARUS 3D helps transform them into tangible digital experiences
+            through 3D modelling, product visualisation, virtual try-ons, and
+            immersive technologies.
+          </p>
+          <p>
+            The original website contained the essential information, but its
+            content and visual elements needed a more cohesive structure. The
+            objective was to rethink how the company presented itself online,
+            creating an experience that reflected the quality of its work while
+            making its offerings easier to understand.
+          </p>
+          <blockquote>
+            How might we turn a collection of services, visuals, and company
+            information into one coherent digital experience?
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="ik-audit ik-section">
+      <div class="ik-container">
+        <div class="ik-section-head">
+          <p class="ik-kicker">02 / THE LANDSCAPE</p>
+          <h2>The problem wasn't the content.<br /><em>It was the connection.</em></h2>
+          <p>
+            The existing landing page already contained services, portfolio
+            imagery, client information, process details, testimonials, and
+            contact information. The audit revealed that these elements did
+            not always work together as one continuous experience.
+          </p>
+        </div>
+        <div class="ik-audit-summary">
+          <div class="ik-audit-summary__number">07</div>
+          <div>
+            <span class="ik-audit-summary__label">AREAS REVIEWED</span>
+            <p>The original audit examined seven parts of the experience. Rather than treating them as isolated visual problems, I looked at how each one affected comprehension, attention, and trust.</p>
+          </div>
+        </div>
+        <div class="ik-audit-grid" aria-label="Seven areas examined during the UX audit">
+          <article><span>01 / CONTENT PRESENTATION</span><h3>Typography</h3><p>Readability, typographic consistency, and the relationship between display and supporting text.</p></article>
+          <article><span>02 / CONTENT PRIORITY</span><h3>Hierarchy</h3><p>How clearly the page prioritised information and guided visitors from one section to the next.</p></article>
+          <article><span>03 / USER CONTROL</span><h3>Interaction</h3><p>Whether interface controls and navigation made the next step clear and easy to understand.</p></article>
+          <article><span>04 / VISUAL COMMUNICATION</span><h3>Imagery</h3><p>How effectively visual assets communicated the quality, range, and purpose of the company's work.</p></article>
+          <article><span>05 / COMPONENT DESIGN</span><h3>Cards</h3><p>The consistency and clarity of repeated content components across the landing page.</p></article>
+          <article><span>06 / WORK DISCOVERY</span><h3>Portfolio presentation</h3><p>How the work was organised and presented to help prospective clients understand the company's capabilities.</p></article>
+          <article><span>07 / SYSTEM COHESION</span><h3>Visual consistency</h3><p>Whether typography, colour, imagery, and interface elements felt like parts of one system.</p></article>
+        </div>
+        <p class="ik-audit-note"><span>THE CENTRAL FINDING</span> The content was already there. The opportunity was to connect it into a clearer journey.</p>
+      </div>
+    </section>
+
+    <section class="ik-concept ik-section">
+      <div class="ik-container">
+        <div class="ik-section-head ik-section-head--center">
+          <p class="ik-kicker">03 / THE EXPLORATION</p>
+          <h2>Believe in <em>Your Wings.</em></h2>
+          <p>
+            Inspired by Icarus, the concept explores ambition, freedom, and the
+            desire to reach beyond existing limitations. Not a literal
+            aviation theme, but a metaphor for creativity and transformation.
+          </p>
+        </div>
+        <figure class="ik-media ik-media--portrait">
+          <img src={`${media}/moodboard.webp`} alt="IKARUS 3D Believe in Your Wings creative moodboard" loading="lazy" />
+          <figcaption>The moodboard explores ambition, freedom, flight, innovation, product craft, and atmospheric visual references.</figcaption>
+        </figure>
+        <div class="ik-manifesto">
+          <p>Ideas take flight.</p>
+          <p>Technology gives them form.</p>
+          <p>3D brings them <em>to life.</em></p>
+        </div>
+        <figure class="ik-media ik-media--wide ik-media--secondary">
+          <img src={`${media}/moodboard-detail.webp`} alt="Visual references and moodboard details for the IKARUS 3D redesign" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="ik-structure ik-section">
+      <div class="ik-container ik-two-col">
+        <div>
+          <p class="ik-kicker">04 / THE STRUCTURE</p>
+          <h2>Design the journey before <em>designing the interface.</em></h2>
+          <p>
+            Before developing the visual system, I reconsidered the order in
+            which visitors should encounter information. Each section received
+            a distinct communication objective.
+          </p>
+        </div>
+        <div class="ik-journey">
+          {[
+            ["01", "Header", "Navigation and access"],
+            ["02", "Hero", "Introduce the company"],
+            ["03", "You Can Bet on Us", "Establish credibility"],
+            ["04", "Our Services", "Explain capabilities"],
+            ["05", "Our Clients", "Demonstrate trust"],
+            ["06", "How We Work", "Remove uncertainty"],
+            ["07", "Reviews", "Reinforce confidence"],
+            ["08", "Blog Highlights", "Demonstrate expertise"],
+            ["09", "Get Started", "Encourage action"],
+            ["10", "Office Location", "Establish presence"],
+            ["11", "Footer", "Provide useful pathways"],
+          ].map(([number, name, purpose]) => (
+            <div class="ik-journey__item">
+              <span>{number}</span><strong>{name}</strong><small>{purpose}</small>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="ik-flow ik-container">
+        <span>INTRODUCE</span><b>→</b><span>EXPLAIN</span><b>→</b><span>PROVE</span><b>→</b><span>REASSURE</span><b>→</b><span>CONVERT</span>
+      </div>
+    </section>
+
+    <section class="ik-system ik-section">
+      <div class="ik-container">
+        <div class="ik-section-head">
+          <p class="ik-kicker">05 / THE DESIGN SYSTEM</p>
+          <h2>A visual identity built <em>on contrast.</em></h2>
+          <p>
+            The visual direction balances a darker, cinematic identity with
+            clean interface layouts and carefully controlled colour accents.
+          </p>
+        </div>
+        <figure class="ik-media ik-media--wide">
+          <img src={`${media}/style-guide.webp`} alt="IKARUS 3D colour palette and typography style guide" loading="lazy" />
+        </figure>
+        <div class="ik-palette" aria-label="IKARUS 3D colour palette">
+          {[
+            ["Midnight", "#07131F"],
+            ["Charcoal", "#18232D"],
+            ["Deep Navy", "#0D263A"],
+            ["Ikarus Blue", "#1677E8"],
+            ["Electric Sky", "#4DB8FF"],
+            ["Ikarus Orange", "#FF8A3D"],
+          ].map(([name, hex]) => (
+            <div class="ik-swatch">
+              <span style={`--swatch:${hex}`}></span><strong>{name}</strong><small>{hex}</small>
+            </div>
+          ))}
+        </div>
+        <div class="ik-type">
+          <div><span class="ik-kicker">TYPOGRAPHY / DISPLAY</span><strong class="ik-type__space">Space Grotesk</strong></div>
+          <div><span class="ik-kicker">TYPOGRAPHY / INTERFACE</span><strong class="ik-type__inter">Inter</strong></div>
+        </div>
+        <figure class="ik-media ik-media--wide ik-media--secondary">
+          <img src={`${media}/style-guide-type.webp`} alt="IKARUS 3D typography hierarchy and type specimens" loading="lazy" />
+        </figure>
+        <div class="ik-principles">
+          <div><strong>Darkness</strong><span>Sophistication</span></div>
+          <div><strong>Blue</strong><span>Technology & ambition</span></div>
+          <div><strong>Orange</strong><span>Energy & action</span></div>
+          <div><strong>3D imagery</strong><span>Craftsmanship</span></div>
+          <div><strong>Movement</strong><span>Flight & transformation</span></div>
+          <div><strong>Whitespace</strong><span>Confidence</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ik-experience ik-section">
+      <div class="ik-container">
+        <div class="ik-section-head">
+          <p class="ik-kicker">06 / THE EXPERIENCE</p>
+          <h2>Bringing ideas to life <em>in 3D.</em></h2>
+          <p>
+            The redesigned landing page brings the concept, information
+            architecture, and design system together in one coherent experience.
+          </p>
+        </div>
+        <figure class="ik-media ik-media--full">
+          <img src={`${media}/full-page.webp`} alt="Full-page IKARUS 3D redesigned website interface" loading="lazy" />
+          <figcaption>The redesigned landing page, from the hero and services to the process, portfolio, testimonials, and footer.</figcaption>
+        </figure>
+
+        <div class="ik-feature">
+          <div class="ik-feature__text"><p class="ik-kicker">07 / TRUST</p><h3>The foundation of every successful partnership.</h3><p>The credibility section communicates the company's strengths through its artist network, in-house quality assurance, and project support.</p></div>
+          <img src={`${media}/bet-on-us.webp`} alt="You Can Bet on Us redesigned section" loading="lazy" />
+        </div>
+        <div class="ik-feature ik-feature--reverse">
+          <div class="ik-feature__text"><p class="ik-kicker">08 / CAPABILITIES</p><h3>End-to-end 3D solutions for every industry.</h3><p>Eight service categories make the company's offering easier to scan, compare, and explore.</p></div>
+          <img src={`${media}/services.webp`} alt="IKARUS 3D services card grid" loading="lazy" />
+        </div>
+        <div class="ik-feature">
+          <div class="ik-feature__text"><p class="ik-kicker">09 / PROCESS</p><h3>A collaborative process. Built for clarity.</h3><p>A six-stage engagement journey explains how a project moves from initial discussion through technical planning, updates, quality assurance, and delivery.</p></div>
+          <img src={`${media}/process.webp`} alt="Six-stage IKARUS 3D working process" loading="lazy" />
+        </div>
+        <div class="ik-feature ik-feature--reverse">
+          <div class="ik-feature__text"><p class="ik-kicker">10 / PORTFOLIO</p><h3>Crafted. Refined. Delivered.</h3><p>A restrained image-led portfolio lets the 3D work become the primary communication.</p></div>
+          <img src={`${media}/portfolio.webp`} alt="IKARUS 3D portfolio showcase" loading="lazy" />
+        </div>
+        <div class="ik-feature">
+          <div class="ik-feature__text"><p class="ik-kicker">11 / CLOSING THE JOURNEY</p><h3>Ready to take your ideas higher?</h3><p>Client feedback and a prominent closing call to action reinforce confidence and provide a clear next step.</p></div>
+          <img src={`${media}/testimonials.webp`} alt="IKARUS 3D testimonial and final call-to-action section" loading="lazy" />
+        </div>
+        <figure class="ik-media ik-media--wide ik-footer-shot">
+          <img src={`${media}/footer.webp`} alt="IKARUS 3D redesigned website footer" loading="lazy" />
+          <figcaption>The footer consolidates company navigation, services, resources, and contact information.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="ik-decisions ik-section">
+      <div class="ik-container ik-two-col">
+        <div>
+          <p class="ik-kicker">12 / THE DESIGN PRINCIPLE</p>
+          <h2>Don't make the visitor work to <em>understand the work.</em></h2>
+          <p>
+            The most important change wasn't the colour palette, the
+            typography, or even the imagery. It was the sequence.
+          </p>
+        </div>
+        <div class="ik-decision-flow">
+          <span>Attention</span><b>→</b><span>Understand</span><b>→</b><span>Trust</span><b>→</b><span>Proof</span><b>→</b><span>Confidence</span><b>→</b><span>Action</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ik-outcome ik-section">
+      <div class="ik-container ik-outcome__grid">
+        <div>
+          <p class="ik-kicker">13 / THE OUTCOME</p>
+          <h2>A more focused digital experience for an ambitious 3D company.</h2>
+        </div>
+        <ul>
+          <li>Clearer information hierarchy</li>
+          <li>Stronger hero proposition</li>
+          <li>More structured service discovery</li>
+          <li>Purposeful use of 3D imagery</li>
+          <li>Consistent typography and components</li>
+          <li>More deliberate portfolio presentation</li>
+          <li>A transparent engagement process</li>
+          <li>Clearer credibility and conversion points</li>
+        </ul>
+      </div>
+      <div class="ik-container ik-epilogue">
+        <p class="ik-kicker">THE EPILOGUE</p>
+        <h2>Believe in <em>your wings.</em></h2>
+        <p>
+          The original website already had the right ingredients. The redesign
+          gave those ingredients a hierarchy, a visual language, a rhythm, and
+          a reason to appear where they do.
+        </p>
+        <p class="ik-epilogue__line">
+          Because IKARUS 3D isn't simply creating models or virtual environments.
+          It's helping brands take ideas that exist in their imagination and
+          give them another dimension.
+        </p>
+      </div>
+    </section>
   </main>
-</Layout>
+</BaseLayout>

@@ -1,11 +1,13 @@
 ---
 import type { ServiceDefinition } from "../../content/services";
+import { getProjectsForService } from "../../content/projectCatalogue";
 
 interface Props {
   service: ServiceDefinition;
 }
 
 const { service } = Astro.props;
+const relatedProjects = getProjectsForService(service.slug);
 ---
 
 <section class="serviceHero">
@@ -68,7 +70,7 @@ const { service } = Astro.props;
   </div>
 </section>
 
-{service.work.length > 0 && (
+{relatedProjects.length > 0 && (
   <section class="serviceWork">
     <div class="serviceShell">
       <div class="serviceSectionHead">
@@ -76,11 +78,11 @@ const { service } = Astro.props;
         <h2>Selected projects from the archive.</h2>
       </div>
       <div class="serviceWorkGrid">
-        {service.work.map((project) => (
+        {relatedProjects.map((project) => (
           <a class="serviceWorkCard" href={project.href}>
             <span>EXPLORE PROJECT ↗</span>
             <h3>{project.title}</h3>
-            <p>{project.desc}</p>
+            <p>{project.description}</p>
           </a>
         ))}
       </div>
