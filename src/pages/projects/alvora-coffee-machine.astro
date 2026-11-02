@@ -47,13 +47,43 @@ const coffee = [
 ---
 
 <Layout
-  title="ALVORA Coffee Machine | Product Design & 3D Commercial | NOVAVERSE CREATIVES"
-  description={exhibit.descriptions.short}
+  title="ALVORA Coffee Machine | Product Design & 3D Animation | NOVAVERSE CREATIVES"
+  description="Explore ALVORA, a coffee machine concept developed through product form exploration, dimensional studies, 3D modelling and a cinematic Blender commercial."
   canonicalPath="/projects/alvora-coffee-machine"
   openGraphImage={`${a}alvora-machine-final.webp`}
   openGraphImageAlt="ALVORA coffee machine final product render"
   openGraphType="article"
 >
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "ALVORA Coffee Machine",
+      "headline": "ALVORA: The Ritual, Refined.",
+      "description": "A coffee machine concept developed through hand-drawn form exploration, dimensional studies, product architecture, detailed 3D modelling, material development and a cinematic Blender commercial.",
+      "url": "https://www.novaversecreatives.com/projects/alvora-coffee-machine/",
+      "image": new URL(
+        `${a}alvora-machine-final.webp`,
+        "https://www.novaversecreatives.com"
+      ).href,
+      "creator": {
+        "@type": "Organization",
+        "name": "NOVAVERSE CREATIVES",
+        "url": "https://www.novaversecreatives.com/"
+      },
+      "genre": "Product Design and 3D Animation",
+      "keywords": [
+        "coffee machine product design",
+        "coffee machine 3D visualization",
+        "Blender product animation",
+        "3D product commercial",
+        "product design case study"
+      ],
+      "artform": "3D visualization and animation"
+    })}
+  />
+
   <main class="alvora-project">
     <ExhibitionHero exhibit={exhibit} />
     <HeroArtwork exhibit={exhibit} />

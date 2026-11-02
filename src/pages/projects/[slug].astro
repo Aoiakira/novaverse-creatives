@@ -19,6 +19,7 @@ import FinalExhibit from "../../components/exhibition/blocks/FinalExhibit";
 import ArchivePlaque from "../../components/exhibition/blocks/ArchivePlaque";
 import { getNextProject, getProject } from "../../archive/archiveHelpers";
 import { archive } from "../../archive/archive";
+import { getProjectSeo } from "../../lib/project-seo";
 import KeyFeatures from "../../components/projects/motherboard/KeyFeatures";
 import "../../components/projects/motherboard/MotherboardResponsive.css";
 import ProductStudy from "../../components/projects/luminance/ProductStudy";
@@ -72,52 +73,42 @@ const { exhibit } = Astro.props;
 const nextProject = getNextProject(exhibit.slug);
 const project = getProject(exhibit.slug);
 
-const projectMetadata: Record<string, { title: string; imageAlt: string }> = {
-  motherboard: {
-    title: "Motherboard 3D Visualization | NOVAVERSE CREATIVES",
-    imageAlt: "Procedural 3D reconstruction of a motherboard",
-  },
-  luminance: {
-    title: "Luminance Product Visualization | NOVAVERSE CREATIVES",
-    imageAlt: "Cosmetic product visualization for Luminance",
-  },
-  "yamaha-sound-mixer": {
-    title: "Yamaha Rivage PM Mixer Visualization | NOVAVERSE CREATIVES",
-    imageAlt: "Yamaha Rivage PM digital mixing console visualization",
-  },
-  therasim: {
-    title: "TheraSim VR Experience Design | NOVAVERSE CREATIVES",
-    imageAlt: "TheraSim virtual reality therapy learning environment",
-  },
-  "hidden-polaroid": {
-    title: "The Hidden Polaroid Travel UX | NOVAVERSE CREATIVES",
-    imageAlt: "The Hidden Polaroid travel experience interface",
-  },
-  "bsnl-redesign": {
-    title: "BSNL Brand Identity and UX Redesign | NOVAVERSE CREATIVES",
-    imageAlt: "BSNL brand identity redesign concept",
-  },
-};
-
-const metadata = projectMetadata[exhibit.slug] ?? {
-  title: `${project.title} | NOVAVERSE CREATIVES`,
-  imageAlt: `${project.title} project by NOVAVERSE CREATIVES`,
-};
-const socialImage =
-  exhibit.slug === "motherboard"
-    ? "/images/exhibits/motherboard/final.webp"
-    : exhibit.hero.src;
+const metadata = getProjectSeo(exhibit.slug, {
+  title: exhibit.title,
+  description: exhibit.descriptions.short,
+  image: exhibit.hero.src,
+  imageAlt: exhibit.title,
+});
 ---
 
 <Layout
   title={metadata.title}
-  description={exhibit.descriptions.short}
+  description={metadata.description}
   canonicalPath={`/projects/${exhibit.slug}`}
-  openGraphImage={socialImage}
+  openGraphImage={metadata.image}
   openGraphImageAlt={metadata.imageAlt}
   openGraphType="article"
 >
-  
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      name: exhibit.title,
+      description: metadata.description,
+      url: `https://www.novaversecreatives.com/projects/${exhibit.slug}/`,
+      image: new URL(metadata.image, "https://www.novaversecreatives.com").href,
+      creator: {
+        "@type": "Organization",
+        name: "NOVAVERSE CREATIVES",
+        url: "https://www.novaversecreatives.com/",
+      },
+      ...(metadata.keywords.length > 0 && {
+        keywords: metadata.keywords.join(", "),
+      }),
+    })}
+  />
+
   <main>
     <ExhibitionHero exhibit={exhibit} />
 
