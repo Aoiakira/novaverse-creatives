@@ -1,6 +1,8 @@
+
 import { useState } from "react";
 import "./Archive.css";
 import ProjectRow from "../ProjectRow/ProjectRow";
+import ResponsiveImage from "../../common/ResponsiveImage";
 import { projectCatalogue } from "../../../content/projectCatalogue";
 
 export type Project = {
@@ -32,10 +34,12 @@ export default function Archive() {
 
         <div className={`preview ${active?.image ? "visible" : ""}`}>
           {active?.image && (
-            <img
+            <ResponsiveImage
+              key={active.id}
               src={active.image}
-              alt={active.title}
-              loading="lazy"
+              alt={`${active.title} project preview`}
+              sizes="(min-width: 1739px) 772px, (min-width: 1201px) calc(92vw - 828px), 100vw"
+              loading="eager"
               decoding="async"
             />
           )}
