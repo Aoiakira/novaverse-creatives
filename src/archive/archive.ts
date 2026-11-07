@@ -114,7 +114,6 @@ export const archive = [
         "Confidence is built through repetition."
 },
 
-
 {
     slug:"hidden-polaroid",
 
@@ -179,9 +178,33 @@ export const archive = [
 },
 
 {
+    slug:"enodeb",
+    number:"007",
+    title:"EnodeB - VR Training Module",
+    subtitle:"A VR training experience for EnodeB telecommunication deployement for telecom 5G towers.",
+    designer:"Akira",
+    year:"2025",
+    software:["Blender", "AutoCAD", "Miro", "Unity", "VR Development"],
+    focus:["Product Design", "3D Modeling", "VR Experience", "UX"],
+    quote:"The biggest teacher is not a book but an experience."
+},
+
+{
+    slug:"alvora-coffee-machine",
+    number:"008",
+    title:"ALVORA Coffee Machine",
+    subtitle:"The Ritual, Refined",
+    designer:"Akira",
+    year:"2026",
+    software:["Blender", "AutoCAD", "FLIP Fluids"],
+    focus:["Product Design", "3D Modeling", "Product Animation", "Fluid Simulation"],
+    quote:"The ritual is in the details."
+},
+
+{
     slug:"ikarus-3d",
 
-    number:"007",
+    number:"009",
 
     title:"IKARUS 3D",
 
@@ -198,22 +221,9 @@ export const archive = [
     quote:"A clearer path from attention to action."
 },
 
-
-{
-    slug:"alvora-coffee-machine",
-    number:"008",
-    title:"ALVORA Coffee Machine",
-    subtitle:"The Ritual, Refined",
-    designer:"Akira",
-    year:"2026",
-    software:["Blender", "AutoCAD", "FLIP Fluids"],
-    focus:["Product Design", "3D Modeling", "Product Animation", "Fluid Simulation"],
-    quote:"The ritual is in the details."
-},
-
 {
     slug:"the-space-between-notes",
-    number:"009",
+    number:"010",
     title:"The Space Between Notes",
     subtitle:"A Grand Piano, Reimagined in 3D",
     designer:"Akira",
