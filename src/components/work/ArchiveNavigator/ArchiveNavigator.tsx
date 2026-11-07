@@ -1,23 +1,112 @@
 import "./ArchiveNavigator.css";
-import { projectCatalogue } from "../../../content/projectCatalogue";
 
-export default function ArchiveNavigator() {
-  return (
-    <section className="archiveNavigator">
-      <div className="navigatorContainer">
-        <div className="navigatorHeader">
-          <span>ARCHIVE INDEX</span>
-        </div>
+const sections = [
 
-        <div className="navigatorLinks">
-          {projectCatalogue.map((project, index) => (
-            <a key={project.id} href={`#${project.id}`}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              <h3>{project.title}</h3>
-            </a>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+    {
+        id:"NV-SP-001",
+        number:"01",
+        title:"Motherboard"
+    },
+
+    {
+        id:"NV-PV-002",
+        number:"02",
+        title:"Luminance"
+    },
+
+    {
+        id:"NV-IP-003",
+        number:"03",
+        title:"Yamaha Sound Mixer"
+    },
+
+    {
+        id:"NV-VR-004",
+        number:"04",
+        title:"TheraSim"
+    },
+
+    {
+        id:"NV-ED-005",
+        number:"05",
+        title:"The Hidden Polaroid"
+    },
+
+    {
+        id:"NV-BI-006",
+        number:"06",
+        title:"BSNL Brand Identity"
+    },
+    {
+        id:"NV-BV-007",
+        number:"07",
+        title:"IKARUS 3D"
+    },
+    {
+        id:"NV-PM-008",
+        number:"08",
+        title:"ALVORA Coffee Machine"
+    },
+    {
+        id:"NV-MA-009",
+        number:"09",
+        title:"The Space Between Notes"
+    }
+
+];
+
+export default function ArchiveNavigator(){
+
+    return(
+
+<section className="archiveNavigator">
+
+<div className="navigatorContainer">
+
+<div className="navigatorHeader">
+
+<span>
+
+ARCHIVE INDEX
+
+</span>
+
+</div>
+
+<div className="navigatorLinks">
+
+{sections.map(section=>(
+
+<a
+
+key={section.id}
+
+href={`#${section.id}`}
+
+>
+
+<span>
+
+{section.number}
+
+</span>
+
+<h3>
+
+{section.title}
+
+</h3>
+
+</a>
+
+))}
+
+</div>
+
+</div>
+
+</section>
+
+    )
+
 }
