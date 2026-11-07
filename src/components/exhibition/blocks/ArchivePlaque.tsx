@@ -1,5 +1,6 @@
+
 import "./ArchivePlaque.css";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { archiveAnimation } from "../../../animations/archive";
 
 interface Props {
@@ -17,15 +18,13 @@ interface Props {
   nextHref: string;
 
   archive: {
-    slug:string;
-    number:string;
-    title:string;
-}[];
+    slug: string;
+    number: string;
+    title: string;
+  }[];
 
-currentSlug:string;
+  currentSlug: string;
 }
-
-
 
 export default function ArchivePlaque({
   title,
@@ -35,27 +34,21 @@ export default function ArchivePlaque({
   software,
   focus,
   quote,
-
   currentArchiveNumber,
   nextArchiveNumber,
   nextProject,
   nextHref,
-
-  archive,
-  currentSlug,
-
 }: Props) {
+  const archiveRef = useRef<HTMLDivElement>(null);
 
-const archiveRef = useRef<HTMLDivElement>(null);
-useEffect(() => {
+  useEffect(() => {
     if (archiveRef.current) {
-        archiveAnimation(archiveRef.current);
+      return archiveAnimation(archiveRef.current);
     }
-}, []);
+  }, []);
 
   return (
     <section className="archive-plaque">
-
       <div className="plaque-line" />
 
       <span className="plaque-label">
@@ -69,7 +62,6 @@ useEffect(() => {
       </p>
 
       <div className="plaque-grid">
-
         <div>
           <span className="label">Designer</span>
           <p>{designer}</p>
@@ -87,13 +79,11 @@ useEffect(() => {
 
         <div>
           <span className="label">Focus</span>
-
           <ul>
-            {focus.map(item => (
+            {focus.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
-
         </div>
 
         <div>
@@ -102,7 +92,6 @@ useEffect(() => {
             ARCHIVED
           </p>
         </div>
-
       </div>
 
       <blockquote>
@@ -112,79 +101,69 @@ useEffect(() => {
       <div className="plaque-line" />
 
       <div
-    ref={archiveRef}
-    className="archive-transition">
+        ref={archiveRef}
+        className="archive-transition"
+      >
+        <span data-archive="end">
+          END OF EXHIBIT
+        </span>
 
-    <span data-archive="end">
-        END OF EXHIBIT
-    </span>
+        <span data-archive="stored">
+          ARCHIVE STORED
+        </span>
 
-    <span data-archive="stored">
-        ARCHIVE STORED
-    </span>
-
-    <p data-archive="description">
-        This observation has been catalogued.
-    </p>
+        <p data-archive="description">
+          This observation has been catalogued.
+        </p>
 
         <div
-  className="archive-divider"
-  data-archive="divider"
-/>
+          className="archive-divider"
+          data-archive="divider"
+        />
 
-<a className="archive-footer"  href={nextHref}>
+        <a
+          className="archive-footer"
+          href={nextHref}
+        >
+          <span className="footer-label">
+            NEXT OBSERVATION
+          </span>
 
-    <span className="footer-label">
-        NEXT OBSERVATION
-    </span>
+          <div className="footer-counter">
+            {currentArchiveNumber.split("").map(
+              (currentDigit, index) => (
+                <div
+                  className="digit-window"
+                  key={index}
+                >
+                  <div className="digit-stack">
+                    <span>{currentDigit}</span>
+                    <span>
+                      {nextArchiveNumber[index] ?? currentDigit}
+                    </span>
+                  </div>
+                </div>
+              )
+            )}
 
-    <div className="footer-counter">
+            <div className="footer-glow" />
+          </div>
 
-    <span className="digit fixed">
-        0
-    </span>
+          <div className="footer-bottom">
+            <div className="footer-title-window">
+              <span className="footer-title current" />
 
-    <span className="digit fixed">
-        0
-    </span>
+              <span className="footer-title next">
+                {nextProject} &rarr;
+              </span>
+            </div>
 
-    <div className="digit-window">
-
-        <div className="digit-stack">
-
-            <span>{currentArchiveNumber.slice(-1)}</span>
-            <span>{nextArchiveNumber.slice(-1)}</span>
-
-        </div>
-
-    </div>
-
-    <div className="footer-glow"></div>
-
-</div>
-
-    <div className="footer-bottom">
-
-
-
-       <div className="footer-title-window">
-
-    <span className="footer-title current"></span>
-
-    <span className="footer-title next">
-        {nextProject} &rarr;
-    </span>
-
-</div>
             <div className="footer-arrow">
               &darr;
-             </div>
-    </div>
-
-</a>
-</div>
-
-
+            </div>
+          </div>
+        </a>
+      </div>
     </section>
   );
 }

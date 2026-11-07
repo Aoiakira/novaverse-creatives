@@ -1,7 +1,7 @@
 import type { Exhibit } from "../../types/exhibit";
 
 export const piano: Exhibit = {
-  id: "NV-MA-009",
+  id: "NV-MO-010",
   slug: "the-space-between-notes",
   title: "The Space Between Notes",
   category: "3D Animation · Product Visualization",

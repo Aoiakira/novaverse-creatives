@@ -1,7 +1,7 @@
 import type { Exhibit } from "../../types/exhibit";
 
 export const alvora: Exhibit = {
-  id: "NV-PM-008",
+  id:"NV-PD-008",
   slug: "alvora-coffee-machine",
   title: "ALVORA Coffee Machine",
   category: "Product Design · 3D Motion",
