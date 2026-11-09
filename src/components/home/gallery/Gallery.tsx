@@ -11,7 +11,6 @@ const projects = [
     width: 1301,
     height: 732,
     href: "/projects/luminance/",
-    responsive: true,
   },
   {
     id: "002",
@@ -21,7 +20,6 @@ const projects = [
     width: 1302,
     height: 868,
     href: "/projects/bsnl-redesign/",
-    responsive: true,
   },
   {
     id: "003",
@@ -31,7 +29,6 @@ const projects = [
     width: 1302,
     height: 868,
     href: "/projects/therasim/",
-    responsive: true,
   },
   {
     id: "004",
@@ -41,7 +38,6 @@ const projects = [
     width: 1600,
     height: 899,
     href: "/projects/enodeb/",
-    responsive: false,
   },
 ];
 
@@ -68,27 +64,16 @@ export default function Gallery() {
             className="galleryItem"
           >
             <div className="galleryImage">
-              {project.responsive ? (
-                <ResponsiveImage
-                  src={project.image}
-                  alt={project.title}
-                  width={project.width}
-                  height={project.height}
-                  sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 651px"
-                  loading="lazy"
-                  decoding="async"
-                />
-              ) : (
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  width={project.width}
-                  height={project.height}
-                  loading="lazy"
-                  decoding="async"
-                />
-              )}
-            </div>
+  <ResponsiveImage
+    src={project.image}
+    alt={project.title}
+    width={project.width}
+    height={project.height}
+    sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 651px"
+    loading="lazy"
+    decoding="async"
+  />
+</div>
 
             <div className="galleryMeta">
               <span>EXHIBIT {project.id}</span>

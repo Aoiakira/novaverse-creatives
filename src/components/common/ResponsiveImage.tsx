@@ -112,6 +112,17 @@ const responsiveAssets: Record<string, AssetDefinition> = {
     ],
   },
 
+  "/images/gallery/enodeb.webp": {
+  width: 1600,
+  height: 899,
+  variants: [
+    { width: 480, src: "/images/gallery/enodeb-480.webp" },
+    { width: 768, src: "/images/gallery/enodeb-768.webp" },
+    { width: 1100, src: "/images/gallery/enodeb-1100.webp" },
+    { width: 1600, src: "/images/gallery/enodeb.webp" },
+  ],
+},
+
   // WORK ARCHIVE
 
   "/images/work/bsnl.webp": {
