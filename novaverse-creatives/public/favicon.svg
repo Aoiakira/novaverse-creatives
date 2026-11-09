@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Novaverse">
+  <g fill="none" stroke="#C7A66A" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Outer open triangular frame -->
+    <path d="M50 8 L94 84 L69 84 M31 84 L6 84 Z"/>
+    <path d="M50 8 L6 84"/>
+    <path d="M50 8 L94 84"/>
+    <!-- Inner ascending form -->
+    <path d="M28 70 L50 32 L70 67"/>
+    <!-- Forward-folded geometric tail -->
+    <path d="M49 51 H75 V88 L49 72 H66"/>
+  </g>
+</svg>

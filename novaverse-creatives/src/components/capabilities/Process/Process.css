@@ -1,0 +1,116 @@
+.process{
+
+    background:#0C0D0D;
+
+    padding:220px 0;
+
+}
+
+.processContainer{
+
+    width:min(1400px,92vw);
+
+    margin:auto;
+
+}
+
+.processHeader p{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#c7a66a;
+
+    margin-bottom:36px;
+
+}
+
+.processHeader{
+
+    margin-bottom:120px;
+
+}
+
+.processHeader h2{
+
+    margin-top:24px;
+
+    font-family:"Canela";
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.95;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.processTimeline{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.processStep{
+
+    display:grid;
+
+    grid-template-columns:120px 1fr;
+
+    gap:48px;
+
+    padding:60px 0;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.stepNumber{
+
+    color:#DAC5A7;
+
+    font-family:"Neue Montreal";
+
+    letter-spacing:.2em;
+
+}
+
+.processStep h3{
+
+    font-size:2rem;
+
+    color:#F4EFE8;
+
+    margin-bottom:20px;
+
+    font-weight:500;
+
+}
+
+.processStep p{
+
+    max-width:760px;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+@media(max-width:768px){
+
+    .processStep{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+}

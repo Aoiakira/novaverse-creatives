@@ -1,0 +1,53 @@
+.contactHero{
+
+    width:min(40000px,85vw);
+
+    margin:auto;
+
+    background:#0C0D0D;
+
+    padding:220px 100px;
+
+}
+
+.contactHero__act{
+
+    font-family:"IBM Plex Mono", monospace;
+
+    color:#B89C63;
+
+    letter-spacing:.25em;
+
+    text-transform:uppercase;
+
+    margin-bottom:24px;
+
+}
+
+.contactHero__title{
+
+    font-family:"Canela";
+
+    font-size:clamp(5rem,11vw,11rem);
+
+    line-height:.9;
+
+    color:#F5F2EC;
+
+    font-weight:400;
+
+    margin-bottom:48px;
+
+}
+
+.contactHero__description{
+
+    max-width:700px;
+
+    color:#BEBEBE;
+
+    font-size:1.2rem;
+
+    line-height:1.8;
+
+}

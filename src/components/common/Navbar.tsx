@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import "./Navbar.css";
 import { navItems } from "./navItems";
 import { services } from "../../content/services";
-import ResponsiveImage from "./ResponsiveImage";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -80,16 +79,17 @@ export default function Navbar() {
           aria-label="Novaverse Creatives home"
           onClick={closeMenu}
         >
-          <ResponsiveImage
-  src="/logo.webp"
-  alt="novaverse logo"
-  className="navbarLogoDesktop"
-  width={256}
-  height={194}
-  sizes="90px"
-  decoding="async"
-/>
-          <span>NOVAVERSE CREATIVES</span>
+          <img
+            src="/novaverse-gold-logo-180.webp"
+            srcSet="/novaverse-gold-logo-144.webp 144w, /novaverse-gold-logo-180.webp 180w, /novaverse-gold-logo-240.webp 240w"
+            sizes="(max-width: 600px) 112px, 150px"
+            alt="NOVAVERSE CREATIVES gold orbital N logo"
+            className="navbarBrandLogo"
+            width={180}
+            height={100}
+            decoding="async"
+          />
+          <span className="navbarTagline">Where Vision Becomes Experience</span>
         </a>
 
         <nav className="navbarLinks" aria-label="Main navigation">

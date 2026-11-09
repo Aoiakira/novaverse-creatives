@@ -162,10 +162,10 @@ const responsiveAssets: Record<string, AssetDefinition> = {
   },
 
   "/logo.webp": {
-    width: 256,
-    height: 194,
+    width: 480,
+    height: 267,
     variants: [
-      { width: 96, src: "/logo-96.webp" },
+      { width: 120, src: "/logo-96.webp" },
       { width: 180, src: "/logo-180.webp" },
       { width: 256, src: "/logo-256.webp" },
     ],

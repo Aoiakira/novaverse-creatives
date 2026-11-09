@@ -1,0 +1,42 @@
+.image-pair{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:2rem;
+
+    margin:4rem auto;
+}
+
+.image-pair img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:16px;
+}
+
+.image-pair figcaption{
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    margin-top:1rem;
+
+    color:#888;
+
+    white-space:pre-line;
+}
+
+@media(max-width:900px){
+
+.image-pair{
+
+grid-template-columns:1fr;
+
+}
+
+}

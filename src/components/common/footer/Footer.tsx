@@ -41,13 +41,19 @@ export default function Footer() {
 
         <div className="footerTop">
 
-          <p className="footerLabel">
-            NOVAVERSE
-          </p>
+          <img
+            className="footerBrandLogo"
+            src="/novaverse-gold-logo-480.webp"
+            srcSet="/novaverse-gold-logo-320.webp 320w, /novaverse-gold-logo-480.webp 480w, /novaverse-gold-logo-640.webp 640w"
+            sizes="(max-width: 600px) 240px, 340px"
+            alt="NOVAVERSE CREATIVES gold orbital N logo"
+            width={480}
+            height={266}
+            loading="lazy"
+            decoding="async"
+          />
 
-          <h2 className="footerTitle">
-            WHERE VISION BECOMES EXPERIENCE
-          </h2>
+          <p className="footerTagline">Where Vision Becomes Experience</p>
 
           <p className="footerDescription">
             Independent design atelier creating digital products,

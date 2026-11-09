@@ -1,0 +1,687 @@
+
+/* =========================================================
+   HIDDEN POLAROID
+   RESPONSIVE CASE STUDY OVERRIDES
+   Load AFTER HiddenPolaroid.css
+   ========================================================= */
+
+/* ---------- Global safeguards ---------- */
+
+.hidden-polaroid,
+.hidden-polaroid *,
+.hidden-polaroid *::before,
+.hidden-polaroid *::after {
+  box-sizing: border-box;
+}
+
+.hidden-polaroid {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.hidden-polaroid img,
+.hidden-polaroid video,
+.hidden-polaroid iframe {
+  max-width: 100%;
+}
+
+.hidden-polaroid .hp-section,
+.hidden-polaroid .hp-section-intro,
+.hidden-polaroid .hp-overview-grid,
+.hidden-polaroid .hp-context-content,
+.hidden-polaroid .hp-split,
+.hidden-polaroid .hp-design-story,
+.hidden-polaroid .hp-memory-context-grid {
+  min-width: 0;
+}
+
+.hidden-polaroid h1,
+.hidden-polaroid h2,
+.hidden-polaroid h3,
+.hidden-polaroid p,
+.hidden-polaroid li {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .hidden-polaroid {
+    --hp-padding: clamp(28px, 4vw, 56px);
+  }
+
+  .hidden-polaroid .hp-overview-grid {
+    gap: 56px;
+  }
+
+  .hidden-polaroid .hp-split {
+    gap: 56px;
+  }
+
+  .hidden-polaroid .hp-memory-context-grid {
+    gap: 56px;
+  }
+
+  .hidden-polaroid .hp-interface-media,
+  .hidden-polaroid .hp-design-media {
+    gap: 16px;
+  }
+
+  .hidden-polaroid .hp-media-placeholder {
+    min-height: 480px;
+  }
+
+  .hidden-polaroid .hp-memory-card .hp-media-placeholder {
+    min-height: 480px;
+  }
+
+  .hidden-polaroid .hp-interface-panel--mobile .hp-interface-image,
+  .hidden-polaroid .hp-interface-panel--web .hp-interface-image {
+    min-height: auto;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .hidden-polaroid .hp-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .hidden-polaroid .hp-overview {
+    min-height: auto;
+    padding-top: 120px;
+    padding-bottom: 100px;
+  }
+
+  .hidden-polaroid .hp-overview-grid,
+  .hidden-polaroid .hp-split,
+  .hidden-polaroid .hp-memory-context-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .hidden-polaroid .hp-overview-main h1 {
+    font-size: clamp(58px, 12vw, 100px);
+    line-height: 0.9;
+  }
+
+  .hidden-polaroid .hp-overview-meta {
+    width: 100%;
+    max-width: 640px;
+  }
+
+  .hidden-polaroid .hp-overview-statement {
+    margin-top: 80px;
+  }
+
+  .hidden-polaroid .hp-overview-statement h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.05;
+  }
+
+  .hidden-polaroid .hp-context {
+    min-height: auto;
+  }
+
+  .hidden-polaroid .hp-context-description {
+    margin-left: 0;
+  }
+
+  .hidden-polaroid .hp-problem-cards,
+  .hidden-polaroid .hp-research-methods,
+  .hidden-polaroid .hp-service-pillars,
+  .hidden-polaroid .hp-experience-features,
+  .hidden-polaroid .hp-memory-process {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hidden-polaroid .hp-analysis-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hidden-polaroid .hp-problem-cards article,
+  .hidden-polaroid .hp-research-methods article,
+  .hidden-polaroid .hp-service-pillars article,
+  .hidden-polaroid .hp-experience-features article {
+    min-width: 0;
+  }
+
+  .hidden-polaroid .hp-personas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hidden-polaroid .hp-final-ideation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    padding: 36px;
+  }
+
+  .hidden-polaroid .hp-final-ideation > span {
+    grid-column: 1 / -1;
+  }
+
+  .hidden-polaroid .hp-architecture-system {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hidden-polaroid .hp-architecture-root {
+    grid-column: 1 / -1;
+  }
+
+  .hidden-polaroid .hp-interface-media,
+  .hidden-polaroid .hp-design-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hidden-polaroid .hp-interface-panel--mobile .hp-interface-image,
+  .hidden-polaroid .hp-interface-panel--web .hp-interface-image {
+    min-height: auto;
+    padding: 28px 20px 0;
+  }
+
+  .hidden-polaroid .hp-interface-panel--mobile .hp-interface-image img,
+  .hidden-polaroid .hp-interface-panel--web .hp-interface-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .hidden-polaroid .hp-design-story {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .hidden-polaroid .hp-research-map {
+    margin-top: 64px;
+    margin-bottom: 64px;
+  }
+
+  .hidden-polaroid .hp-research-stat strong {
+    font-size: clamp(76px, 14vw, 130px);
+  }
+
+  .hidden-polaroid .hp-media-placeholder {
+    min-height: 420px;
+  }
+
+  .hidden-polaroid .hp-memory-card .hp-media-placeholder {
+    min-height: 420px;
+  }
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 700px) {
+  .hidden-polaroid {
+    --hp-padding: 22px;
+    --hp-display: clamp(44px, 14vw, 76px);
+    --hp-heading: clamp(32px, 9vw, 48px);
+    --hp-subheading: clamp(24px, 6vw, 32px);
+    --hp-body: 15px;
+  }
+
+  .hidden-polaroid .hp-section {
+    padding: 84px var(--hp-padding);
+  }
+
+  .hidden-polaroid .hp-section-number {
+    margin-bottom: 48px;
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .hidden-polaroid .hp-section-intro {
+    margin-bottom: 56px;
+  }
+
+  .hidden-polaroid .hp-section-intro h2 {
+    margin-bottom: 22px;
+    font-size: var(--hp-heading);
+    line-height: 1;
+  }
+
+  .hidden-polaroid .hp-section-intro > p:last-child {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .hidden-polaroid .hp-overview {
+    padding-top: 104px;
+    padding-bottom: 84px;
+  }
+
+  .hidden-polaroid .hp-overview-main h1 {
+    margin-bottom: 28px;
+    font-size: clamp(48px, 15vw, 88px);
+    line-height: 0.9;
+  }
+
+  .hidden-polaroid .hp-overview-main .hp-lead {
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .hidden-polaroid .hp-overview-meta > div {
+    display: block;
+    padding: 14px 0;
+  }
+
+  .hidden-polaroid .hp-overview-meta strong {
+    display: block;
+    max-width: none;
+    margin-top: 8px;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .hidden-polaroid .hp-overview-statement {
+    margin-top: 64px;
+    padding-top: 26px;
+  }
+
+  .hidden-polaroid .hp-overview-statement h2 {
+    font-size: clamp(28px, 8vw, 40px);
+    line-height: 1.08;
+  }
+
+  .hidden-polaroid .hp-split {
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .hidden-polaroid .hp-problem-cards,
+  .hidden-polaroid .hp-research-methods,
+  .hidden-polaroid .hp-service-pillars,
+  .hidden-polaroid .hp-experience-features,
+  .hidden-polaroid .hp-memory-process,
+  .hidden-polaroid .hp-analysis-grid,
+  .hidden-polaroid .hp-validation-grid,
+  .hidden-polaroid .hp-iteration-grid,
+  .hidden-polaroid .hp-business-grid,
+  .hidden-polaroid .hp-architecture-system {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hidden-polaroid .hp-problem-cards article,
+  .hidden-polaroid .hp-research-methods article,
+  .hidden-polaroid .hp-service-pillars article,
+  .hidden-polaroid .hp-experience-features article,
+  .hidden-polaroid .hp-memory-process > div,
+  .hidden-polaroid .hp-iteration-grid article {
+    min-height: auto;
+    padding: 24px 20px;
+    border-right: 0;
+    border-bottom: 1px solid var(--hp-line);
+  }
+
+  .hidden-polaroid .hp-problem-cards article:last-child,
+  .hidden-polaroid .hp-research-methods article:last-child,
+  .hidden-polaroid .hp-service-pillars article:last-child,
+  .hidden-polaroid .hp-experience-features article:last-child,
+  .hidden-polaroid .hp-memory-process > div:last-child,
+  .hidden-polaroid .hp-iteration-grid article:last-child {
+    border-bottom: 0;
+  }
+
+  .hidden-polaroid .hp-problem-cards span,
+  .hidden-polaroid .hp-research-methods span,
+  .hidden-polaroid .hp-service-pillars span,
+  .hidden-polaroid .hp-memory-process span,
+  .hidden-polaroid .hp-analysis-grid article span,
+  .hidden-polaroid .hp-validation-grid span,
+  .hidden-polaroid .hp-iteration-grid span {
+    margin-bottom: 28px;
+  }
+
+  .hidden-polaroid .hp-problem-cards h3,
+  .hidden-polaroid .hp-research-methods h3,
+  .hidden-polaroid .hp-service-pillars h3,
+  .hidden-polaroid .hp-memory-process h3,
+  .hidden-polaroid .hp-analysis-grid h3,
+  .hidden-polaroid .hp-validation-grid h3,
+  .hidden-polaroid .hp-iteration-grid h3 {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .hidden-polaroid .hp-research {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .hidden-polaroid .hp-research .hp-section-number {
+    margin-bottom: 60px;
+  }
+
+  .hidden-polaroid .hp-research .hp-section-intro {
+    margin-bottom: 64px;
+  }
+
+  .hidden-polaroid .hp-research .hp-section-intro h2,
+  .hidden-polaroid .hp-interface .hp-section-intro h2,
+  .hidden-polaroid .hp-reflection-content h2 {
+    font-size: clamp(38px, 11vw, 60px);
+    line-height: 1;
+  }
+
+  /* Reflow the research map into a readable vertical sequence.
+     !important is needed because the original map uses
+     fixed positioning and final overrides. */
+
+  .hidden-polaroid .hp-research-map {
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    padding: 28px 16px !important;
+    margin: 48px 0 !important;
+    overflow: hidden !important;
+    background-size: 28px 28px !important;
+  }
+
+  .hidden-polaroid .hp-research-map .hp-research-core {
+    position: relative !important;
+    inset: auto !important;
+    width: 112px !important;
+    height: 112px !important;
+    margin: 0 auto 20px !important;
+    transform: none !important;
+    flex-shrink: 0;
+  }
+
+  .hidden-polaroid .hp-research-map .hp-research-node {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 48px;
+    padding: 14px 12px !important;
+    transform: none !important;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .hidden-polaroid .hp-research-map .hp-research-node::before,
+  .hidden-polaroid .hp-research-map .hp-research-node::after,
+  .hidden-polaroid .hp-research-map::before,
+  .hidden-polaroid .hp-research-map::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  .hidden-polaroid .hp-research-stat {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 56px;
+    padding-top: 28px;
+  }
+
+  .hidden-polaroid .hp-research-stat strong {
+    font-size: clamp(76px, 22vw, 120px);
+    line-height: 0.9;
+  }
+
+  .hidden-polaroid .hp-persona-header,
+  .hidden-polaroid .hp-persona-body {
+    padding: 24px;
+  }
+
+  .hidden-polaroid .hp-persona-header h3 {
+    margin-top: 32px;
+    font-size: 36px;
+  }
+
+  .hidden-polaroid .hp-persona-body > p {
+    min-height: 0;
+  }
+
+  .hidden-polaroid .hp-insight-block,
+  .hidden-polaroid .hp-analysis-highlight {
+    margin-top: 56px;
+    padding: 28px 22px;
+  }
+
+  .hidden-polaroid .hp-insight-block h3,
+  .hidden-polaroid .hp-analysis-highlight h3,
+  .hidden-polaroid .hp-usp h3 {
+    font-size: clamp(28px, 8vw, 42px);
+    line-height: 1.05;
+  }
+
+  .hidden-polaroid .hp-analysis-grid {
+    border-left: 0;
+  }
+
+  .hidden-polaroid .hp-analysis-grid article,
+  .hidden-polaroid .hp-validation-grid article {
+    min-height: 0;
+    padding: 24px 20px;
+  }
+
+  .hidden-polaroid .hp-idea-list > div {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px 0;
+    font-size: 18px;
+  }
+
+  .hidden-polaroid .hp-idea-list > div:hover {
+    padding-left: 0;
+  }
+
+  .hidden-polaroid .hp-final-ideation {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 56px;
+    padding: 26px 22px;
+  }
+
+  .hidden-polaroid .hp-final-ideation > span {
+    grid-column: auto;
+  }
+
+  .hidden-polaroid .hp-final-idea h3 {
+    font-size: 24px;
+  }
+
+  .hidden-polaroid .hp-architecture-root {
+    grid-column: auto;
+  }
+
+  .hidden-polaroid .hp-flow > div {
+    flex-wrap: wrap;
+  }
+
+  .hidden-polaroid .hp-layer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .hidden-polaroid .hp-layer.back,
+  .hidden-polaroid .hp-layer.support {
+    padding-left: 0;
+  }
+
+  .hidden-polaroid .hp-design-system {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hidden-polaroid .hp-color-card {
+    min-height: 160px;
+    padding: 22px;
+  }
+
+  .hidden-polaroid .hp-design-story {
+    gap: 24px;
+    margin-top: 64px;
+  }
+
+  .hidden-polaroid .hp-design-story span {
+    margin-bottom: 18px;
+  }
+
+  .hidden-polaroid .hp-design-story h3 {
+    font-size: clamp(30px, 8vw, 44px);
+  }
+
+  .hidden-polaroid .hp-memory-context-grid {
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .hidden-polaroid .hp-memory-context-grid h2 {
+    font-size: clamp(34px, 9vw, 52px);
+    line-height: 1;
+  }
+
+  .hidden-polaroid .hp-memory-intro {
+    margin-bottom: 56px;
+  }
+
+  .hidden-polaroid .hp-memory-quote {
+    margin-top: 56px;
+  }
+
+  .hidden-polaroid .hp-memory-quote p {
+    font-size: clamp(30px, 8vw, 44px);
+    line-height: 1.08;
+  }
+
+  .hidden-polaroid .hp-iteration-note {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 56px;
+  }
+
+  .hidden-polaroid .hp-reflection {
+    min-height: auto;
+  }
+
+  .hidden-polaroid .hp-media-placeholder,
+  .hidden-polaroid .hp-design-media .hp-media-placeholder {
+    min-height: 320px;
+    padding: 22px;
+  }
+
+  .hidden-polaroid .hp-memory-card .hp-media-placeholder {
+    min-height: 360px;
+  }
+
+  .hidden-polaroid .hp-interface-media {
+    margin-top: 48px;
+  }
+
+  .hidden-polaroid .hp-interface .hp-section-intro {
+    margin-top: 48px;
+  }
+
+  .hidden-polaroid .hp-interface-panel figcaption {
+    padding: 16px;
+  }
+
+  .hidden-polaroid .hp-interface-panel--mobile .hp-interface-image,
+  .hidden-polaroid .hp-interface-panel--web .hp-interface-image {
+    padding: 20px 12px 0;
+  }
+
+  .hidden-polaroid .hp-interface-panel--mobile .hp-interface-image img,
+  .hidden-polaroid .hp-interface-panel--web .hp-interface-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    transform: none;
+  }
+
+  .hidden-polaroid .hp-closing h3 {
+    font-size: clamp(38px, 10vw, 56px);
+    line-height: 1;
+  }
+
+  .hidden-polaroid .hp-closing p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* ---------- Very narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .hidden-polaroid {
+    --hp-padding: 18px;
+  }
+
+  .hidden-polaroid .hp-section {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .hidden-polaroid .hp-overview-main h1 {
+    font-size: clamp(44px, 14vw, 58px);
+  }
+
+  .hidden-polaroid .hp-overview-statement h2 {
+    font-size: 27px;
+  }
+
+  .hidden-polaroid .hp-section-intro h2 {
+    font-size: 32px;
+  }
+
+  .hidden-polaroid .hp-research-map {
+    padding: 22px 12px !important;
+  }
+
+  .hidden-polaroid .hp-research-map .hp-research-node {
+    font-size: 11px;
+  }
+
+  .hidden-polaroid .hp-persona-header,
+  .hidden-polaroid .hp-persona-body {
+    padding: 20px;
+  }
+
+  .hidden-polaroid .hp-final-ideation {
+    padding: 22px 18px;
+  }
+
+  .hidden-polaroid .hp-media-placeholder,
+  .hidden-polaroid .hp-design-media .hp-media-placeholder {
+    min-height: 280px;
+    padding: 18px;
+  }
+}
+
+/* ---------- Touch devices and reduced motion ---------- */
+
+@media (hover: none) {
+  .hidden-polaroid .hp-problem-cards article:hover,
+  .hidden-polaroid .hp-analysis-grid article:hover,
+  .hidden-polaroid .hp-service-pillars article:hover,
+  .hidden-polaroid .hp-memory-process > div:hover,
+  .hidden-polaroid .hp-business-grid article:hover,
+  .hidden-polaroid .hp-persona:hover,
+  .hidden-polaroid .hp-architecture-branch:hover,
+  .hidden-polaroid .hp-iteration-grid article:hover,
+  .hidden-polaroid .hp-result-grid p:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hidden-polaroid *,
+  .hidden-polaroid *::before,
+  .hidden-polaroid *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

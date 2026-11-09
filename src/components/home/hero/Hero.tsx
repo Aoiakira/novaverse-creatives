@@ -24,7 +24,7 @@ export default function Hero() {
           <h2 className="heroSubtitle">
             Where Vision
             <br />
-            Becomes Experience.
+            Becomes Experience
           </h2>
 
           <p className="heroDescription">
@@ -43,10 +43,10 @@ export default function Hero() {
         <div className="heroVisual">
 
           <img
-  src="/logo.webp"
-  alt="novaverse logo"
-  width="1302"
-  height="1302"
+  src="/novaverse-gold-logo-640.webp"
+  alt="NOVAVERSE CREATIVES gold orbital N logo"
+  width="640"
+  height="355"
   fetchPriority="high"
   decoding="async"
 />

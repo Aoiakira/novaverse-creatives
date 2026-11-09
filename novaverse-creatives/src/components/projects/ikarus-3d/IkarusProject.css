@@ -1,0 +1,41 @@
+/* IKARUS case study additions: use the same shared project-page system as the rest of NOVAVERSE. */
+.ik-outcome-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1rem auto 3rem;
+}
+.ik-outcome-grid > div {
+  border-top: 1px solid rgba(255,255,255,.14);
+  padding: 1.4rem 0 0;
+}
+.ik-outcome-grid > div > span {
+  color: var(--color-accent);
+  font: .72rem "IBM Plex Mono", monospace;
+  letter-spacing: .12em;
+}
+.ik-outcome-grid h3 {
+  margin: 1.2rem 0 .7rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-weight: 400;
+}
+.ik-outcome-grid p,
+.ik-disclaimer {
+  color: var(--color-muted);
+  font-size: .95rem;
+  line-height: 1.8;
+}
+.ik-disclaimer {
+  width: min(900px, 92%);
+  margin: 2rem auto 0;
+  padding: 1.1rem 1.4rem;
+  border-left: 2px solid var(--color-accent);
+  background: rgba(255,255,255,.025);
+}
+@media (max-width: 700px) {
+  .ik-outcome-grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+}

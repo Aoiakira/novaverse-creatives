@@ -1,0 +1,270 @@
+
+/* =========================================
+   YAMAHA SOUND MIXER PROJECT
+   Responsive overrides
+   Import after the original three CSS files
+========================================= */
+
+/* ---------- Shared safeguards ---------- */
+
+.material-language,
+.engineering-study,
+.interface-design,
+.material-grid,
+.study-grid,
+.interface-grid,
+.material-card,
+.study-figure,
+.interface-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.material-card img,
+.study-figure img,
+figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.material-card p,
+.study-caption p,
+.interface-card p {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .material-language {
+    gap: 5rem;
+  }
+
+  .engineering-study,
+  .interface-design {
+    gap: 6rem;
+  }
+
+  .material-grid,
+  .interface-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem;
+  }
+
+  .study-grid {
+    gap: 2.75rem;
+  }
+
+  .material-card {
+    gap: 1.25rem;
+  }
+
+  .material-card img {
+    border-radius: 18px;
+  }
+
+  .study-figure {
+    gap: 1.5rem;
+  }
+
+  .study-figure img {
+    border-radius: 22px;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .material-language {
+    gap: 4rem;
+  }
+
+  .engineering-study,
+  .interface-design {
+    gap: 4.5rem;
+  }
+
+  .material-grid,
+  .study-grid,
+  .interface-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .material-card {
+    gap: 1.25rem;
+  }
+
+  .material-card figcaption {
+    gap: 0.65rem;
+  }
+
+  .material-label,
+  .study-label,
+  .observations-label,
+  .card-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    line-height: 1.7;
+  }
+
+  .study-figure {
+    gap: 1.25rem;
+  }
+
+  .study-figure img {
+    border-radius: 18px;
+  }
+
+  .study-caption {
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .study-grid .study-figure {
+    gap: 1.25rem;
+  }
+
+  .observations {
+    gap: 2rem;
+  }
+
+  .interface-card {
+    gap: 0.85rem;
+    padding-top: 1.25rem;
+  }
+
+  .material-card p,
+  .study-caption p,
+  .interface-card p {
+    font-size: 0.96rem;
+    line-height: 1.8;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .material-language {
+    gap: 3rem;
+  }
+
+  .engineering-study,
+  .interface-design {
+    gap: 3.5rem;
+  }
+
+  .material-grid,
+  .study-grid,
+  .interface-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+  }
+
+  .material-card {
+    gap: 1rem;
+  }
+
+  .material-card img {
+    border-radius: 14px;
+  }
+
+  .material-card figcaption {
+    gap: 0.6rem;
+  }
+
+  .material-label,
+  .study-label,
+  .card-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  .material-card p,
+  .study-caption p,
+  .interface-card p {
+    font-size: 0.92rem;
+    line-height: 1.75;
+  }
+
+  .study-figure {
+    gap: 1rem;
+  }
+
+  .study-figure img {
+    border-radius: 14px;
+  }
+
+  .study-caption {
+    gap: 0.5rem;
+  }
+
+  .study-grid .study-figure {
+    gap: 1rem;
+  }
+
+  .gallery {
+    margin-top: 1.25rem;
+  }
+
+  .observations {
+    gap: 1.5rem;
+  }
+
+  .observations-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .interface-card {
+    gap: 0.75rem;
+    padding-top: 1.1rem;
+  }
+
+  figure:hover img,
+  .material-card:hover img {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .material-language {
+    gap: 2.5rem;
+  }
+
+  .engineering-study,
+  .interface-design {
+    gap: 2.75rem;
+  }
+
+  .material-grid,
+  .study-grid,
+  .interface-grid {
+    gap: 1.75rem;
+  }
+
+  .material-card img,
+  .study-figure img {
+    border-radius: 10px;
+  }
+
+  .material-card p,
+  .study-caption p,
+  .interface-card p {
+    font-size: 0.88rem;
+  }
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .material-card img,
+  figure img {
+    transition: none;
+  }
+}

@@ -1,0 +1,21 @@
+/* ============================================
+   NOVAVERSE CREATIVES
+   Utility Classes
+============================================ */
+
+.container {
+  width: min(var(--content-width), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--space-40);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}

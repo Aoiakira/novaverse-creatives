@@ -1,0 +1,31 @@
+---
+import { exhibits } from "../lib/exhibits";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/work/Hero/Hero";
+import ArchiveNavigator from "../components/work/ArchiveNavigator/ArchiveNavigator";
+import ArchiveStats from "../components/work/ArchiveStats/ArchiveStats";
+import Archive from "../components/work/Archive/Archive";
+import CTA from "../components/work/CTA/CTA";
+import "../components/work/WorkResponsive/WorkResponsive.css";
+
+---
+
+<BaseLayout
+  title="Selected Work | Design and Visualization Projects | NOVAVERSE CREATIVES"
+  description="Explore selected UX, branding, product visualization, industrial design and immersive experience projects by NOVAVERSE CREATIVES."
+  openGraphImage="/images/work/luminance.webp"
+  openGraphImageAlt="Selected 3D and design work by NOVAVERSE CREATIVES"
+>
+
+  <main>
+    <Hero client:load />
+
+    <ArchiveNavigator />
+
+    <Archive />
+
+    <ArchiveStats />
+
+    <CTA />
+  </main>
+</BaseLayout>

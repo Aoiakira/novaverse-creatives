@@ -1,0 +1,55 @@
+.interface-design{
+    display:flex;
+    flex-direction:column;
+    gap:8rem;
+}
+
+.observations{
+    display:flex;
+    flex-direction:column;
+    gap:3rem;
+}
+
+.observations-label{
+    font-size:.8rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--color-accent);
+    font-weight:500;
+}
+
+.interface-grid{
+    display:grid;
+    grid-template-columns:repeat(3,3fr);
+    gap:8rem;
+}
+
+.interface-card{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    padding-top:1.5rem;
+
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.card-label{
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:500;
+    color:var(--color-accent);
+}
+
+.interface-card p{
+    line-height:1.8;
+    color:var(--color-text-secondary);
+}
+
+@media (max-width:900px){
+
+    .interface-grid{
+        grid-template-columns:1fr;
+    }
+
+}

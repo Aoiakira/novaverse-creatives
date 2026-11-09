@@ -1,0 +1,81 @@
+.compare-block{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:4rem;
+
+}
+
+.compare-images{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:2rem;
+
+}
+
+.compare-images figure{
+
+    margin:0;
+
+}
+
+.compare-images span{
+
+    display:block;
+
+    margin-bottom:1rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:.2em;
+
+    color:var(--museum-gold);
+
+    font-size:.75rem;
+
+}
+
+.compare-images img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:10px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.compare-observation{
+
+    max-width:760px;
+
+}
+
+.compare-observation h3{
+
+    font-family:var(--font-display);
+
+    font-size:2rem;
+
+    margin-bottom:1rem;
+
+}
+
+.compare-observation p{
+
+    color:var(--color-muted);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}

@@ -1,0 +1,27 @@
+NOVAVERSE CREATIVES — MASTER BRAND ASSETS
+
+The approved gold orbital N logo supplied by the client is the source of truth.
+No alternate logo or substitute monogram should be used.
+
+Primary transparent full lockup:
+  /novaverse-gold-logo.webp
+  /novaverse-gold-logo.png
+
+Responsive wordmark variants:
+  /novaverse-gold-logo-120.webp
+  /novaverse-gold-logo-144.webp
+  /novaverse-gold-logo-180.webp
+  /novaverse-gold-logo-240.webp
+  /novaverse-gold-logo-320.webp
+  /novaverse-gold-logo-480.webp
+  /novaverse-gold-logo-640.webp
+
+Monogram app/favicon artwork is cropped from the exact approved symbol:
+  /novaverse-monogram.png
+  /novaverse-icon-*.png
+  /favicon.svg
+  /favicon.ico
+  /apple-touch-icon.png
+
+Approved tagline (use exact capitalization):
+  Where Vision Becomes Experience

@@ -1,0 +1,157 @@
+.prologue{
+
+    min-height:100vh;
+
+    background:#0C0D0D;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.prologueContainer{
+
+    width:min(1600px,92vw);
+
+    margin:auto;
+
+    margin-top: 10rem;
+
+}
+
+.prologueMeta{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:6rem;
+
+}
+
+.prologueMeta span{
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.22em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.prologueContent{
+
+    text-align:center;
+
+}
+
+.prologue h1{
+
+    font-family:"Canela";
+
+    font-size:clamp(5rem,11vw,9rem);
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+    line-height:.9;
+
+}
+
+.prologue h2{
+
+    margin-top:2rem;
+
+    font-family:"Canela";
+
+    font-size:clamp(2rem,4vw,3.5rem);
+
+    font-weight:400;
+
+    line-height:1.1;
+
+    color:#F4EFE8;
+
+}
+
+.prologue p{
+
+    width:min(620px,100%);
+
+    margin:3rem auto 0;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.08rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.heroObject{
+
+    width:min(900px,90vw);
+
+    margin:8rem auto;
+
+}
+
+.heroObject img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.scrollIndicator{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:1rem;
+
+    margin-top:4rem;
+
+}
+
+.scrollIndicator span{
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.72rem;
+
+    letter-spacing:.22em;
+
+    color:#DAC5A7;
+
+}
+
+.line{
+
+    width:1px;
+
+    height:80px;
+
+    background:rgba(255,255,255,.2);
+
+}

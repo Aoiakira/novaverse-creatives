@@ -1,0 +1,105 @@
+.archive-panel{
+
+    width:min(980px,92vw);
+
+    margin:10rem auto;
+
+}
+
+.archive-heading{
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    padding:1.2rem 0;
+
+    margin-bottom:4rem;
+
+}
+
+.archive-heading span{
+
+    color:var(--museum-gold);
+
+    text-transform:uppercase;
+
+    letter-spacing:.25em;
+
+    font-size:.8rem;
+
+}
+
+.archive-grid{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:2rem;
+
+}
+
+.archive-row{
+
+    display:grid;
+
+    grid-template-columns:220px 1fr;
+
+    align-items:start;
+
+    padding-bottom:2rem;
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.archive-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.archive-row span{
+
+    color:var(--color-muted);
+
+    text-transform:uppercase;
+
+    letter-spacing:.15em;
+
+    font-size:.78rem;
+
+}
+
+.archive-row p{
+
+    margin:0;
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+}
+
+.archive-row ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.75rem 1.5rem;
+
+}
+
+.archive-row li{
+
+    font-size:1rem;
+
+}

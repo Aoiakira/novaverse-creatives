@@ -1,0 +1,65 @@
+.study-section{
+
+    width:min(1200px,92vw);
+
+    margin:12rem auto;
+
+}
+
+.study-header{
+
+    width:min(760px,100%);
+
+    margin-bottom:5rem;
+
+}
+
+.study-number{
+
+    display:block;
+
+    color:var(--museum-gold);
+
+    text-transform:uppercase;
+
+    letter-spacing:.25em;
+
+    font-size:.78rem;
+
+    margin-bottom:1.25rem;
+
+}
+
+.study-header h2{
+
+    font-family:var(--font-display);
+
+    font-size:clamp(2.8rem,5vw,4.2rem);
+
+    line-height:1;
+
+    margin:0 0 1.5rem;
+
+}
+
+.study-header p{
+
+    font-size:1.1rem;
+
+    line-height:1.9;
+
+    color:var(--color-muted);
+
+    max-width:680px;
+
+}
+
+.study-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:4rem;
+
+}

@@ -1,0 +1,167 @@
+.laboratory{
+
+    background:#101111;
+
+    padding: 10rem 0 12rem;
+
+}
+
+.laboratoryContainer{
+
+    width:min(1400px,92vw);
+
+    margin:auto;
+
+}
+
+.chapterMeta{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:8rem;
+
+}
+
+.experiment{
+
+    display:grid;
+
+    grid-template-columns:420px 1fr;
+
+    gap:5rem;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    padding:4rem 0;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.experiment:last-of-type{
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.experimentImage{
+
+    overflow:hidden;
+
+}
+
+.experimentImage img{
+
+    width:100%;
+
+    display:block;
+
+    transition:.8s cubic-bezier(.22,.61,.36,1);
+
+}
+
+.experiment:hover img{
+
+    transform:scale(1.03);
+
+}
+
+.experimentInfo span{
+
+    display:block;
+
+    margin-bottom:1.5rem;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.22em;
+
+    color:#DAC5A7;
+
+}
+
+.experimentInfo h3{
+
+    margin-bottom:1.5rem;
+
+    font-family:"Canela";
+
+    font-size:clamp(2.5rem,4vw,4rem);
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.experimentInfo p{
+
+    max-width:520px;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.05rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.enterLab{
+
+    margin-top:3rem;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.8rem;
+
+    letter-spacing:.18em;
+
+    color:#DAC5A7;
+
+}
+
+.laboratoryFooter{
+
+    margin-top:5rem;
+
+    text-align:right;
+
+}
+
+.laboratoryFooter a{
+
+    text-decoration:none;
+
+    font-family:"IBM Plex Mono";
+
+    letter-spacing:.18em;
+
+    color:#DAC5A7;
+
+}
+
+@media(max-width:960px){
+
+.experiment{
+
+grid-template-columns:1fr;
+
+gap:2rem;
+
+}
+
+.laboratoryFooter{
+
+text-align:left;
+
+}
+
+}

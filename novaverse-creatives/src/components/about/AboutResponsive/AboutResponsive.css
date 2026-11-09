@@ -1,0 +1,430 @@
+
+/* NOVAVERSE CREATIVES
+   About page responsive overrides
+   Import AFTER the existing About page CSS.
+*/
+
+@media (max-width: 1200px) {
+  .studio__container,
+  .curator__container {
+    gap: clamp(48px, 7vw, 88px);
+  }
+
+  .timelineItem {
+    grid-template-columns: 100px 80px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .timeline::before {
+    left: 140px;
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1200px) {
+  .aboutHero__container {
+    grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+    gap: clamp(40px, 7vw, 88px);
+  }
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .aboutHero {
+    min-height: auto;
+    padding: 150px 0 120px;
+  }
+
+  .aboutHero__container {
+    width: min(100% - 48px, 760px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    margin-top: 2rem;
+  }
+
+  .aboutHero__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 36px;
+  }
+
+  .aboutHero__content {
+    max-width: 100%;
+  }
+
+  .aboutHero h1 span {
+    font-size: clamp(3.5rem, 9vw, 6.5rem);
+  }
+
+  .aboutHero__blueprint {
+    width: min(78vw, 700px);
+    right: -14vw;
+    opacity: 0.12;
+  }
+
+  .studio,
+  .philosophy,
+  .journey,
+  .disciplines,
+  .beyond {
+    padding: clamp(96px, 13vw, 150px) 0;
+  }
+
+  .curator {
+    padding: clamp(88px, 12vw, 140px) 0;
+  }
+
+  .studio__container,
+  .curator__container {
+    width: min(100% - 48px, 760px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .studio__image,
+  .studio__content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .philosophy__container,
+  .journey__container,
+  .disciplines__container,
+  .beyond__container {
+    width: min(100% - 48px, 760px);
+  }
+
+  .philosophy__header,
+  .journey__header,
+  .disciplines__header {
+    margin-bottom: 72px;
+  }
+
+  .principles {
+    gap: 44px;
+  }
+
+  .principle {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 20px;
+    padding-bottom: 36px;
+  }
+
+  .disciplineCard {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 24px;
+    padding: 40px 0;
+  }
+
+  .interestGrid {
+    gap: 24px;
+  }
+
+  .interestCard {
+    padding: 32px;
+  }
+
+  .curator__left {
+    position: static;
+  }
+
+  .cta {
+    min-height: 100svh;
+    padding: 120px 0 150px;
+  }
+
+  .ctaFooter {
+    width: min(100% - 48px, 760px);
+    gap: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .aboutHero {
+    padding: 124px 0 100px;
+  }
+
+  .aboutHero__container {
+    width: calc(100% - 40px);
+    gap: 32px;
+    margin-top: 1rem;
+  }
+
+  .aboutHero__meta {
+    gap: 18px 24px;
+  }
+
+  .metaItem span {
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+  }
+
+  .metaItem p {
+    font-size: 0.72rem;
+    overflow-wrap: anywhere;
+  }
+
+  .sectionLabel {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    line-height: 1.6;
+  }
+
+  .aboutHero h1 span {
+    font-size: clamp(2.8rem, 13vw, 5rem);
+    line-height: 0.98;
+    overflow-wrap: anywhere;
+  }
+
+  .heroDescription {
+    width: 100%;
+    margin-top: 28px;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .aboutHero__blueprint {
+    width: 120vw;
+    right: -45vw;
+    top: 58%;
+    opacity: 0.09;
+  }
+
+  .scrollHint {
+    bottom: 16px;
+    gap: 8px;
+  }
+
+  .scrollHint span {
+    height: 36px;
+  }
+
+  .scrollHint p {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+  }
+
+  .studio,
+  .philosophy,
+  .journey,
+  .disciplines,
+  .curator,
+  .beyond {
+    padding: 88px 0;
+  }
+
+  .studio__container,
+  .philosophy__container,
+  .journey__container,
+  .disciplines__container,
+  .curator__container,
+  .beyond__container {
+    width: calc(100% - 40px);
+  }
+
+  .studio__container {
+    gap: 36px;
+  }
+
+  .studio h2,
+  .philosophy h2,
+  .journey h2,
+  .disciplines h2,
+  .beyond h2 {
+    font-size: clamp(2.45rem, 10vw, 3.8rem);
+    line-height: 1.02;
+  }
+
+  .studio p,
+  .principle p,
+  .timelineContent p,
+  .disciplineContent p,
+  .interestCard p,
+  .curator__right p,
+  .ctaDescription {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .studio blockquote {
+    margin-top: 32px;
+    padding-left: 18px;
+    font-size: clamp(1.5rem, 6vw, 2rem);
+    line-height: 1.35;
+  }
+
+  .philosophy__header,
+  .journey__header,
+  .disciplines__header,
+  .beyond__header {
+    margin-bottom: 48px;
+  }
+
+  .principles {
+    gap: 32px;
+  }
+
+  .principle {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding-bottom: 28px;
+  }
+
+  .principle h3,
+  .disciplineContent h3,
+  .timelineContent h3 {
+    font-size: clamp(1.65rem, 7vw, 2.1rem);
+    line-height: 1.12;
+  }
+
+  .timeline::before {
+    left: 7px;
+  }
+
+  .timelineItem {
+    grid-template-columns: 16px minmax(0, 1fr);
+    gap: 12px 16px;
+    margin-bottom: 48px;
+  }
+
+  .timelineDot {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 12px;
+    height: 12px;
+    margin-top: 4px;
+  }
+
+  .timelineYear {
+    grid-column: 2;
+    font-size: 0.72rem;
+    line-height: 1.5;
+  }
+
+  .timelineContent {
+    grid-column: 2;
+  }
+
+  .disciplineCard {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 32px 0;
+  }
+
+  .disciplineContent ul {
+    gap: 10px;
+  }
+
+  .disciplineContent li {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+
+  .curator__container {
+    gap: 36px;
+  }
+
+  .curator h2 {
+    font-size: clamp(2.4rem, 10vw, 3.6rem);
+  }
+
+  .interestGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .interestCard {
+    padding: 24px;
+  }
+
+  .interestCard h3 {
+    font-size: 1.55rem;
+  }
+
+  .cta {
+    min-height: auto;
+    padding: 100px 0 32px;
+  }
+
+  .cta__container {
+    width: calc(100% - 40px);
+  }
+
+  .cta h2 {
+    margin: 24px 0;
+    font-size: clamp(3rem, 13vw, 5rem);
+    line-height: 0.98;
+    overflow-wrap: anywhere;
+  }
+
+  .ctaDescription {
+    margin-top: 28px;
+  }
+
+  .ctaLinks {
+    margin-top: 44px;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .ctaLinks a {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+  }
+
+  .ctaFooter {
+    position: static;
+    width: calc(100% - 40px);
+    margin: 72px auto 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+    font-size: 0.62rem;
+    line-height: 1.6;
+    letter-spacing: 0.1em;
+  }
+}
+
+/* Very narrow phones */
+@media (max-width: 380px) {
+  .aboutHero__container,
+  .studio__container,
+  .philosophy__container,
+  .journey__container,
+  .disciplines__container,
+  .curator__container,
+  .beyond__container,
+  .cta__container {
+    width: calc(100% - 32px);
+  }
+
+  .aboutHero h1 span {
+    font-size: clamp(2.55rem, 12vw, 3.2rem);
+  }
+
+  .interestCard {
+    padding: 20px;
+  }
+
+  .ctaFooter {
+    width: calc(100% - 32px);
+  }
+}
+
+/* Accessibility: respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .scrollHint span {
+    animation: none;
+  }
+
+  .interestCard {
+    transition: none;
+  }
+
+  .interestCard:hover {
+    transform: none;
+  }
+}

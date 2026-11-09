@@ -1,0 +1,29 @@
+.image-section{
+
+    width:100%;
+
+    margin:4rem auto;
+}
+
+.image-section img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:16px;
+}
+
+.image-section figcaption{
+    
+    
+    margin-top:1rem;
+
+    text-align:center;
+
+    color:#8d8d8d;
+
+    font-size:.9rem;
+
+    white-space:pre-line;
+}

@@ -1,0 +1,24 @@
+NOVAVERSE CREATIVES LOGO INTEGRATION
+
+Website integration:
+- Navbar: /brand/novaverse-horizontal-lockup.svg
+- Footer: /brand/novaverse-horizontal-lockup.svg
+- Home hero legacy image path: /logo.webp (updated to the vertical lockup)
+- Browser favicon: /favicon.svg, with PNG/ICO fallbacks
+- Organization structured-data logo: /brand/novaverse-icon-512.png
+
+Responsive exports:
+- novaverse-header-desktop.png
+- novaverse-header-laptop.png
+- novaverse-header-tablet.png
+- novaverse-header-mobile.png
+- novaverse-desktop-hero.png
+- novaverse-laptop.png
+- novaverse-tablet.png
+- novaverse-mobile.png
+
+Vector masters:
+- novaverse-symbol.svg
+- novaverse-full-lockup.svg
+- novaverse-horizontal-lockup.svg
+- novaverse-wordmark.svg

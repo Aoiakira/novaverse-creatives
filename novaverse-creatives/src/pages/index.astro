@@ -1,0 +1,38 @@
+---
+import NovaChat from "../components/nova/NovaChat";
+import Prologue from "../components/home/prologue/Prologue";
+import Philosophy from "../components/home/philosophy/Philosophy";
+import Gallery from "../components/home/gallery/Gallery";
+import Practice from "../components/home/practice/Practice";
+import Laboratory from "../components/home/laboratory/Laboratory";
+import Epilogue from "../components/home/epilogue/Epilogue";
+import "../components/home/HomeResponsive/HomeResponsive.css";
+import OrganizationSchema from "../components/common/OrganizationSchema.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Novaverse Creatives | Multidisciplinary Design Studio India"
+  description="Multidisciplinary design studio serving Delhi NCR and India, creating UX/UI experiences, 3D visualization, brand identities, motion, product design and immersive work."
+  openGraphImage="/images/hero/typewriter-hero.webp"
+  openGraphImageAlt="A typewriter in the NOVAVERSE CREATIVES studio"
+>
+
+  <OrganizationSchema />
+
+  <main>
+    <Prologue />
+
+    <Gallery />
+
+    <Philosophy />
+
+    <Practice />
+
+    <Laboratory />
+
+    <Epilogue />
+  </main>
+
+  <NovaChat client:idle />
+</BaseLayout>

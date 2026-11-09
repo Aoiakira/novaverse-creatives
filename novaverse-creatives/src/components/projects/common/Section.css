@@ -1,0 +1,9 @@
+.exhibition-section{
+    width:100%;
+    padding:10rem 0;
+}
+
+.section-container{
+    width:min(1200px,92%);
+    margin:auto;
+}

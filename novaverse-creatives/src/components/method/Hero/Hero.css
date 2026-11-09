@@ -1,0 +1,240 @@
+.methodHero{
+
+    position:relative;
+
+    min-height:130vh;
+
+    background:#0C0D0D;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.methodHero__container{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:220px 1fr;
+
+    gap:120px;
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top: 5rem;
+
+}
+
+.methodHero__meta{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:48px;
+
+}
+
+.metaItem span{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.18em;
+    font-size:.72rem;
+    color:var(--color-secondary);
+    margin-bottom:8px;
+}
+
+.metaItem p{
+
+    font-family:"IBM Plex Mono";
+    font-size:.82rem;
+    letter-spacing:.08em;
+    color:#F4EFE8;
+
+}
+
+.methodHero__content{
+
+    max-width:900px;
+
+}
+
+.sectionLabel{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#DAC5A7;
+
+    margin-bottom:36px;
+
+}
+
+.methodHero h1{
+
+    margin:0;
+
+    line-height:.92;
+
+    font-family:"Canela";
+
+    font-size:clamp(4rem,8vw,8rem);
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.heroDescription{
+
+    margin-top:48px;
+
+    width:min(680px,100%);
+
+    color:rgba(255,255,255,.72);
+
+    line-height:2;
+
+    font-size:1.1rem;
+
+}
+
+.methodHero__blueprint{
+
+    position:absolute;
+
+    right:-10%;
+
+    top:50%;
+
+    width:900px;
+
+    transform:translateY(-50%);
+
+    opacity:.18;
+
+    pointer-events:none;
+
+}
+
+.methodHero__blueprint img{
+
+    width:100%;
+
+}
+
+.scrollHint{
+
+    position:absolute;
+
+    top: 760px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.scrollHint span{
+
+    width:1px;
+
+    height:60px;
+
+    background:linear-gradient(
+        transparent,
+        rgba(255,255,255,.8),
+        transparent
+    );
+
+}
+
+.scrollHint p{
+
+    font-family:"Neue Montreal";
+
+    font-size:.72rem;
+
+    letter-spacing:.18em;
+
+    color:rgba(255,255,255,.45);
+
+}
+
+@keyframes scrollPulse{
+
+    0%{
+
+        transform:translateY(-6px);
+
+        opacity:.25;
+
+    }
+
+    50%{
+
+        transform:translateY(6px);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(-6px);
+
+        opacity:.25;
+
+    }
+
+}
+
+
+@media(max-width:1024px){
+
+    .methodHero__container{
+
+        grid-template-columns:1fr;
+
+        gap:64px;
+
+    }
+
+    .methodHero__meta{
+
+        flex-direction:row;
+
+        flex-wrap:wrap;
+
+    }
+
+    .methodHero__blueprint{
+
+        width:700px;
+
+    }
+
+}

@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@300;400;500&amp;display=swap');
+
+      .bg { fill: #0b0d10; }
+      
+      /* Grid and Axis lines */
+      .grid-line { stroke: #1e252e; stroke-width: 1; stroke-dasharray: 2 4; }
+      .axis-line { stroke: #38424f; stroke-width: 1; }
+      .guide-line { stroke: #2a3340; stroke-width: 1; }
+      .guide-accent { stroke: #5c4d37; stroke-width: 1; }
+      .guide-accent-bright { stroke: #8c734b; stroke-width: 1; }
+      
+      /* Circles */
+      .circle-guide { fill: none; stroke: #262e38; stroke-width: 1; }
+      .circle-guide-accent { fill: none; stroke: #4a3e2c; stroke-width: 1; }
+      
+      /* UI Text */
+      .label-dim { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #4e5a6b; letter-spacing: 1.5px; }
+      .label-val { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #a3b1c2; letter-spacing: 1px; }
+      .label-gold { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #c5a059; letter-spacing: 1px; }
+      .label-sub { font-family: 'JetBrains Mono', monospace; font-size: 8px; fill: #637285; letter-spacing: 1px; }
+      
+      /* Typography */
+      .main-title { font-family: 'Instrument Serif', Georgia, serif; font-size: 54px; fill: #e6e8eb; font-weight: 400; }
+      .logo-text { font-family: 'Instrument Serif', Georgia, serif; font-size: 32px; fill: #c5a059; font-style: italic; }
+      
+      /* Technical Markers */
+      .crosshair { stroke: #637285; stroke-width: 1; }
+      .node-circle { fill: none; stroke: #637285; stroke-width: 1; }
+      .node-gold { fill: none; stroke: #c5a059; stroke-width: 1; }
+    </style>
+
+    <pattern id="dotGrid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#1d242d" />
+    </pattern>
+
+    <marker id="arrow-start" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 10 0 L 0 5 L 10 10 z" fill="#4e5a6b"/>
+    </marker>
+    <marker id="arrow-end" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4e5a6b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" class="bg" />
+  <rect width="1200" height="800" fill="url(#dotGrid)" />
+
+  <!-- Outer Frame Corners -->
+  <path d="M 30 50 L 30 30 L 50 30" fill="none" stroke="#38424f" stroke-width="1.5" />
+  <path d="M 1170 50 L 1170 30 L 1150 30" fill="none" stroke="#38424f" stroke-width="1.5" />
+  <path d="M 30 750 L 30 770 L 50 770" fill="none" stroke="#38424f" stroke-width="1.5" />
+  <path d="M 1170 750 L 1170 770 L 1150 770" fill="none" stroke="#38424f" stroke-width="1.5" />
+
+  <!-- Main Center Guides & Circles -->
+  <g transform="translate(600, 390)">
+    <!-- Concentric Blueprint Circles -->
+    <circle r="340" class="circle-guide" />
+    <circle r="340" class="circle-guide-accent" stroke-dasharray="4 8" />
+    <circle r="260" class="circle-guide" />
+    <circle r="180" class="circle-guide" stroke-dasharray="2 4" />
+    
+    <!-- Diagonal Axis Lines -->
+    <line x1="-380" y1="-280" x2="380" y2="280" class="guide-line" />
+    <line x1="-380" y1="280" x2="380" y2="-280" class="guide-line" />
+
+    <!-- Center Crosshair -->
+    <circle r="8" class="node-gold" />
+    <line x1="-15" y1="0" x2="15" y2="0" class="guide-accent-bright" />
+    <line x1="0" y1="-15" x2="0" y2="15" class="guide-accent-bright" />
+
+    <!-- Angle Arc Right -->
+    <path d="M 280 -90 A 300 300 0 0 1 330 20" fill="none" stroke="#5c4d37" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M 320 -30 L 328 -20 L 315 -15" fill="none" stroke="#5c4d37" stroke-width="1" />
+  </g>
+
+  <!-- Global Axes -->
+  <line x1="600" y1="40" x2="600" y2="740" class="axis-line" stroke-dasharray="8 4" />
+  <line x1="60" y1="390" x2="1140" y2="390" class="axis-line" stroke-dasharray="8 4" />
+
+  <!-- Top Axis Circle Indicator -->
+  <circle cx="600" cy="50" r="8" class="node-circle" />
+  <line x1="592" y1="50" x2="608" y2="50" class="crosshair" />
+  <line x1="600" y1="42" x2="600" y2="58" class="crosshair" />
+
+  <!-- Central Blueprint Frame / Safe Area -->
+  <g transform="translate(600, 390)">
+    <!-- Outer Bounding Box -->
+    <rect x="-250" y="-210" width="500" height="420" fill="none" stroke="#2a3340" stroke-width="1" />
+    <rect x="-250" y="-210" width="500" height="420" fill="none" stroke="#4a3e2c" stroke-width="1" stroke-dasharray="6 6" />
+    
+    <!-- Primary Area Rect -->
+    <rect x="-210" y="-150" width="420" height="300" fill="#0d1015" fill-opacity="0.85" stroke="#4a5768" stroke-width="1" />
+
+    <!-- Corner Nodes on Primary Area -->
+    <circle cx="-215" cy="-150" r="6" class="node-circle" />
+    <circle cx="195" cy="-150" r="6" class="node-circle" />
+    <circle cx="-215" cy="150" r="6" class="node-circle" />
+    <circle cx="195" cy="150" r="6" class="node-circle" />
+
+    <!-- Dimension Lines (Inner Box) -->
+    <!-- Width 1280 -->
+    <line x1="-210" y1="200" x2="195" y2="200" stroke="#4e5a6b" stroke-width="1" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)" />
+    <line x1="-210" y1="155" x2="-210" y2="210" class="guide-line" />
+    <line x1="195" y1="155" x2="195" y2="210" class="guide-line" />
+    <text x="-8" y="195" class="label-val">1280</text>
+
+    <!-- Height 640 -->
+    <line x1="230" y1="-150" x2="230" y2="150" stroke="#4e5a6b" stroke-width="1" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)" />
+    <line x1="200" y1="-150" x2="240" y2="-150" class="guide-line" />
+    <line x1="200" y1="150" x2="240" y2="150" class="guide-line" />
+    <text x="222" y="5" class="label-val" transform="rotate(90, 222, 5)">640</text>
+
+    <!-- Center Typography -->
+    <text x="-150" y="-30" class="main-title">Engineering</text>
+    <text x="-150" y="28" class="main-title">Experiences.</text>
+    
+    <text x="-150" y="100" class="main-title">Curating</text>
+    <text x="-150" y="158" class="main-title">Possibilities.</text>
+  </g>
+
+  <!-- Left Dimension 1024 -->
+  <line x1="240" y1="180" x2="240" y2="600" stroke="#4e5a6b" stroke-width="1" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)" />
+  <line x1="230" y1="180" x2="280" y2="180" class="guide-line" />
+  <line x1="230" y1="600" x2="280" y2="600" class="guide-line" />
+  <text x="225" y="395" class="label-val" transform="rotate(-90, 225, 395)">1024</text>
+  
+  <!-- Left Side Data Panel -->
+  <g transform="translate(60, 60)">
+    <!-- Item 0 -->
+    <text x="0" y="0" class="label-dim">A</text>
+    <text x="0" y="15" class="label-val">001</text>
+    
+    <!-- Item 1 -->
+    <text x="0" y="120" class="label-dim">ORIGIN</text>
+    <text x="0" y="140" class="label-gold">NOVAVERSE</text>
+    <line x1="0" y1="170" x2="100" y2="170" class="guide-line" />
+
+    <!-- Item 2 -->
+    <text x="0" y="210" class="label-dim">DISCIPLINE</text>
+    <text x="0" y="230" class="label-val">EXPERIENCE DESIGN</text>
+    <line x1="0" y1="260" x2="100" y2="260" class="guide-line" />
+
+    <!-- Item 3 -->
+    <text x="0" y="300" class="label-dim">REVISION</text>
+    <text x="0" y="320" class="label-val">01</text>
+    <line x1="0" y1="350" x2="100" y2="350" class="guide-line" />
+
+    <!-- Item 4 -->
+    <text x="0" y="390" class="label-dim">STATUS</text>
+    <text x="0" y="410" class="label-val">ACTIVE</text>
+    <line x1="0" y1="440" x2="100" y2="440" class="guide-line" />
+
+    <!-- Item 5 -->
+    <text x="0" y="480" class="label-dim">DATE</text>
+    <text x="0" y="500" class="label-val">2026</text>
+  </g>
+
+  <!-- Callouts & Technical Labels -->
+  <!-- Top Left Radius Leader -->
+  <line x1="290" y1="150" x2="370" y2="120" class="guide-line" />
+  <line x1="370" y1="120" x2="410" y2="120" class="guide-line" />
+  <text x="290" y="140" class="label-val">R 1280</text>
+
+  <!-- Bottom Left Radius Leader -->
+  <line x1="370" y1="630" x2="310" y2="650" class="guide-line" />
+  <line x1="310" y1="650" x2="270" y2="650" class="guide-line" />
+  <text x="312" y="662" class="label-val">R 640</text>
+
+  <!-- Labels attached to Box -->
+  <text x="360" y="200" class="label-dim">TYPE LOCKUP</text>
+  <text x="360" y="212" class="label-sub">PRIMARY AREA</text>
+
+  <text x="595" y="212" class="label-dim" text-anchor="middle">OPTICAL CENTER</text>
+  <line x1="600" y1="220" x2="600" y2="235" class="guide-line" />
+
+  <!-- Top Right Callouts -->
+  <line x1="700" y1="210" x2="740" y2="180" class="guide-line" />
+  <text x="745" y="175" class="label-dim">VISUAL AXIS</text>
+
+  <line x1="840" y1="190" x2="900" y2="190" class="guide-line" />
+  <text x="905" y="193" class="label-dim">SAFE AREA</text>
+
+  <!-- Right Side Callouts -->
+  <text x="960" y="300" class="label-val">32°</text>
+
+  <line x1="930" y1="390" x2="1010" y2="390" class="guide-line" />
+  <circle cx="1020" cy="390" r="5" class="node-circle" />
+  <text x="1035" y="393" class="label-dim">PRIMARY AXIS</text>
+
+  <!-- Grid Unit Box (Right Side) -->
+  <g transform="translate(1010, 480)">
+    <text x="0" y="0" class="label-dim">GRID UNIT</text>
+    <text x="0" y="14" class="label-val">8 PT</text>
+    
+    <!-- Mini Grid Box -->
+    <rect x="0" y="25" width="40" height="40" fill="none" stroke="#2a3340" stroke-width="1" />
+    <line x1="20" y1="25" x2="20" y2="65" stroke="#2a3340" stroke-width="1" stroke-dasharray="2 2" />
+    <line x1="0" y1="45" x2="40" y2="45" stroke="#2a3340" stroke-width="1" stroke-dasharray="2 2" />
+    <circle cx="20" cy="45" r="2" fill="#c5a059" />
+  </g>
+
+  <!-- Coordinates Block -->
+  <g transform="translate(1010, 580)">
+    <text x="0" y="0" class="label-dim">COORDINATES</text>
+    <text x="0" y="20" class="label-val">X  0.00</text>
+    <text x="0" y="36" class="label-val">Y  0.00</text>
+  </g>
+
+  <!-- Construction Callout Bottom Right -->
+  <line x1="830" y1="620" x2="810" y2="640" class="guide-line" />
+  <line x1="810" y1="640" x2="730" y2="640" class="guide-line" />
+  <text x="835" y="625" class="label-dim">CONSTRUCTION</text>
+
+  <!-- Bottom Labels -->
+  <text x="215" y="560" class="label-dim">BASELINE</text>
+  <text x="510" y="740" class="label-dim">PRIMARY GRID</text>
+
+  <!-- Top Right Document Code -->
+  <text x="1130" y="60" class="label-dim" text-anchor="end">A</text>
+  <text x="1130" y="75" class="label-val" text-anchor="end">001</text>
+
+  <!-- Title Block (Bottom Right Header Box) -->
+  <g transform="translate(850, 660)">
+    <rect x="0" y="0" width="310" height="110" fill="#0b0d10" stroke="#38424f" stroke-width="1" />
+    
+    <!-- Vertical Division -->
+    <line x1="80" y1="0" x2="80" y2="110" stroke="#38424f" stroke-width="1" />
+    
+    <!-- Horizontal Divisions -->
+    <line x1="80" y1="38" x2="310" y2="38" stroke="#38424f" stroke-width="1" />
+    <line x1="80" y1="74" x2="310" y2="74" stroke="#38424f" stroke-width="1" />
+    
+    <!-- Inner Sub-divisions -->
+    <line x1="230" y1="38" x2="230" y2="110" stroke="#38424f" stroke-width="1" />
+
+    <!-- Logo / Monogram inside Title Block -->
+    <text x="28" y="68" class="logo-text">N</text>
+    <text x="42" y="78" class="logo-text" style="fill: #8c734b;">V</text>
+
+    <!-- Cell Content -->
+    <!-- Row 1 -->
+    <text x="90" y="15" class="label-sub">DRAWING TITLE</text>
+    <text x="90" y="30" class="label-val" style="font-weight: 500; fill: #e6e8eb;">CURATOR BLUEPRINT</text>
+
+    <!-- Row 2 -->
+    <text x="90" y="50" class="label-sub">DRAWING NO.</text>
+    <text x="90" y="65" class="label-val">NV-A-001</text>
+
+    <text x="240" y="50" class="label-sub">REV.</text>
+    <text x="240" y="65" class="label-val">01</text>
+
+    <!-- Row 3 -->
+    <text x="90" y="86" class="label-sub">SCALE</text>
+    <text x="90" y="101" class="label-val">1:1</text>
+
+    <text x="160" y="86" class="label-sub">DATE</text>
+    <text x="160" y="101" class="label-val">2026</text>
+
+    <text x="240" y="86" class="label-sub">UNIT</text>
+    <text x="240" y="101" class="label-val">PX</text>
+  </g>
+
+</svg>

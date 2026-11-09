@@ -1,0 +1,233 @@
+.gallery{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    padding:12rem 0;
+
+}
+
+.gallery-header{
+
+    max-width:780px;
+
+    margin:0 auto 10rem auto;
+
+    text-align:center;
+
+}
+
+.gallery-label{
+
+    font-size:.8rem;
+
+    letter-spacing:.35em;
+
+    text-transform:uppercase;
+
+    color:var(--color-brass);
+
+    margin-bottom:2rem;
+
+}
+
+.gallery-title{
+
+    font-family:var(--font-display);
+
+    font-size:clamp(2.6rem,4vw,4rem);
+
+    line-height:1.15;
+
+    color:var(--color-text);
+
+}
+
+/* ===========================
+   EXHIBIT
+=========================== */
+
+.exhibit{
+
+    width:min(1450px,92vw);
+
+    margin:auto;
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:42% 58%;
+
+    align-items:center;
+
+    gap:5rem;
+
+}
+
+.exhibit-copy{
+
+    max-width:470px;
+
+}
+
+.exhibit-index{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    margin-bottom:2rem;
+
+}
+
+.exhibit-line{
+
+    width:80px;
+
+    height:1px;
+
+    background:var(--color-brass);
+
+}
+
+.exhibit-index span:last-child{
+
+    font-size:.85rem;
+
+    letter-spacing:.3em;
+
+    color:var(--color-brass);
+
+}
+
+.exhibit-category{
+
+    text-transform:uppercase;
+
+    letter-spacing:.25em;
+
+    color:var(--color-muted);
+
+    margin-bottom:1rem;
+
+}
+
+.exhibit-title{
+
+    font-family:var(--font-display);
+
+    font-size:clamp(4rem,6vw,6rem);
+
+    line-height:.95;
+
+    margin-bottom:3rem;
+
+}
+
+.exhibit-note-title{
+
+    text-transform:uppercase;
+
+    letter-spacing:.3em;
+
+    font-size:.75rem;
+
+    color:var(--color-brass);
+
+    margin-bottom:1rem;
+
+}
+
+.exhibit-note{
+
+    color:var(--color-muted);
+
+    line-height:1.9;
+
+    margin-bottom:4rem;
+
+}
+
+.exhibit-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    text-decoration:none;
+
+    color:var(--color-text);
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+}
+
+.exhibit-link span{
+
+    transition:.3s;
+
+}
+
+.exhibit-link:hover span{
+
+    transform:translateX(6px);
+
+}
+
+.exhibit-image{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.exhibit-image img{
+
+    width:100%;
+
+    max-width:900px;
+
+}
+
+.exhibit-meta{
+
+    display:flex;
+    gap:70px;
+
+    margin-top:48px;
+    margin-bottom:48px;
+
+}
+
+.meta-title{
+
+    display:block;
+
+    font-size:11px;
+    letter-spacing:.22em;
+
+    color:#C2A15A;
+
+    margin-bottom:12px;
+
+}
+
+.exhibit-meta p{
+
+    color:#d7d7d7;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+

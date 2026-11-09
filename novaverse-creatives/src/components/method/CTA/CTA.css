@@ -1,0 +1,232 @@
+.cta{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:#0C0D0D;
+
+}
+
+/* ---------------------------- */
+
+.cta__background{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        radial-gradient(circle at center,
+            rgba(218,197,167,.08),
+            transparent 55%);
+
+    pointer-events:none;
+
+}
+
+/* ---------------------------- */
+
+.cta__container{
+
+    position:relative;
+
+    z-index:2;
+
+    width:min(1100px,90vw);
+
+    text-align:center;
+
+}
+
+.cta__container p.sectionLabel{
+
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    color:#c7a66a;
+
+}
+
+/* ---------------------------- */
+
+.cta h2{
+
+    margin:28px 0;
+
+    font-family:"Canela";
+
+    font-size:clamp(4rem,8vw,8rem);
+
+    line-height:.9;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+/* ---------------------------- */
+
+.ctaDescription{
+
+    font-family:"Neue Montreal";
+
+    width:min(700px,100%);
+
+    margin:0 auto;
+
+    font-size:1.1rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+/* ---------------------------- */
+
+.ctaLinks{
+
+    margin-top:72px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:48px;
+
+}
+
+.ctaLinks a{
+
+    position:relative;
+
+    color:skyblue;
+
+    text-decoration:none;
+
+    font-family:"Neue Montreal";
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    font-size:.78rem;
+
+    transition:.35s;
+
+}
+
+.ctaLinks a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:1px;
+
+    background:#DAC5A7;
+
+    transition:.35s;
+
+}
+
+.ctaLinks a:hover{
+
+    color:#DAC5A7;
+
+}
+
+.ctaLinks a:hover::after{
+
+    width:100%;
+
+}
+
+/* ---------------------------- */
+
+.ctaFooter{
+
+    position:absolute;
+
+    left:0;
+
+    right:0;
+
+    bottom:36px;
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:var(--color-secondary);
+
+    font-family:"Neue Montreal";
+
+    font-size:.72rem;
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+}
+
+.ctaFooter span:first-child{
+
+    color:#DAC5A7;
+
+}
+
+/* ---------------------------- */
+
+@media (max-width:768px){
+
+    .cta{
+
+        padding:160px 0;
+
+    }
+
+    .ctaLinks{
+
+        flex-direction:column;
+
+        gap:28px;
+
+    }
+
+    .ctaFooter{
+
+        position:relative;
+
+        margin-top:120px;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:16px;
+
+    }
+
+}

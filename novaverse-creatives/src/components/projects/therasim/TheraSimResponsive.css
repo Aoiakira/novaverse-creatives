@@ -1,0 +1,314 @@
+
+/* =========================================
+   THERASIM PROJECT
+   Responsive overrides
+   Import after Act1.css and Act2.css
+========================================= */
+
+/* ---------- Shared safeguards ---------- */
+
+.overview-block,
+.study-figure,
+.study-caption,
+.study-grid,
+.key-features,
+.key-features-header,
+.key-features-grid,
+.wireflow {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.overview-block img,
+.study-figure img,
+figure img,
+.wireflow img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.overview-block h3,
+.overview-block p,
+.study-caption p,
+.key-features-header h2,
+.key-features-header p {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .overview-block p {
+    margin-bottom: 10rem;
+    font-size: 1rem;
+  }
+
+  .study-figure {
+    gap: 1.5rem;
+  }
+
+  .study-figure img {
+    border-radius: 22px;
+  }
+
+  .study-grid {
+    gap: 3rem;
+  }
+
+  .study-caption p {
+    margin-bottom: 3rem;
+  }
+
+  .key-features-header {
+    margin-bottom: 3.5rem;
+  }
+
+  .key-features-eyebrow {
+    margin-top: 3.5rem;
+  }
+
+  .key-features-grid {
+    gap: 1.5rem;
+  }
+
+  .wireflow {
+    padding-block: 4rem;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .overview-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+  }
+
+  .overview-block h3 {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    line-height: 1.2;
+  }
+
+  .overview-block p {
+    margin-bottom: 5rem;
+    font-size: 0.98rem;
+    line-height: 1.8;
+  }
+
+  .study-figure {
+    gap: 1.25rem;
+  }
+
+  .study-figure img {
+    border-radius: 18px;
+  }
+
+  .study-caption {
+    gap: 0.5rem;
+  }
+
+  .study-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    line-height: 1.6;
+  }
+
+  .study-caption p {
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .study-grid {
+    gap: 2.5rem;
+  }
+
+  .key-features-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .key-features-eyebrow {
+    margin-top: 3rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+  }
+
+  .key-features-header h2 {
+    font-size: clamp(2rem, 5.5vw, 3rem);
+    line-height: 1.12;
+  }
+
+  .key-features-header p {
+    margin-top: 1.25rem;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .key-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .wireflow {
+    width: 92%;
+    padding-block: 3rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .overview-block {
+    width: 100%;
+  }
+
+  .overview-label {
+    margin-bottom: 0.75rem;
+    font-size: 0.67rem;
+    letter-spacing: 0.14em;
+  }
+
+  .overview-block h3 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+    line-height: 1.15;
+  }
+
+  .overview-block p {
+    margin-bottom: 3rem;
+    font-size: 0.94rem;
+    line-height: 1.8;
+  }
+
+  .study-figure {
+    gap: 1rem;
+  }
+
+  .study-figure img {
+    width: 100%;
+    border-radius: 14px;
+  }
+
+  .study-caption {
+    gap: 0.5rem;
+    text-align: left;
+  }
+
+  .study-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  .study-caption p {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  .study-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .study-grid .study-figure {
+    gap: 1rem;
+  }
+
+  .gallery {
+    margin-top: 1.25rem;
+  }
+
+  figure:hover img {
+    transform: none;
+    filter: none;
+  }
+
+  .key-features-header {
+    margin-bottom: 2rem;
+  }
+
+  .key-features-eyebrow {
+    margin-top: 2.5rem;
+    margin-bottom: 0.8rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    line-height: 1.7;
+  }
+
+  .key-features-header h2 {
+    font-size: clamp(1.9rem, 8vw, 2.6rem);
+    line-height: 1.12;
+  }
+
+  .key-features-header p {
+    margin-top: 1rem;
+    font-size: 0.94rem;
+    line-height: 1.8;
+  }
+
+  .key-features-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .wireflow {
+    width: 100%;
+    padding-block: 2rem;
+  }
+
+  .wireflow img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .overview-block h3 {
+    font-size: 1.75rem;
+  }
+
+  .overview-block p {
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .study-figure img {
+    border-radius: 10px;
+  }
+
+  .study-grid {
+    gap: 2rem;
+  }
+
+  .study-caption p {
+    font-size: 0.87rem;
+  }
+
+  .key-features-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .key-features-header p {
+    font-size: 0.9rem;
+  }
+
+  .key-features-grid {
+    gap: 1rem;
+  }
+
+  .wireflow {
+    padding-block: 1.5rem;
+  }
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  figure img {
+    transition: none;
+  }
+}

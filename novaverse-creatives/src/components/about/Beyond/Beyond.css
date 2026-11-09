@@ -1,0 +1,95 @@
+.beyond{
+
+    background:#0C0D0D;
+
+    padding:220px 0;
+
+}
+
+.beyond__container{
+
+    width:min(1400px,90vw);
+
+    margin:auto;
+
+}
+
+.beyond__header{
+
+    margin-bottom:100px;
+
+}
+
+.beyond h2{
+
+    margin-top:24px;
+
+    font-family:"Canela";
+
+    font-size:clamp(2.8rem,4vw,5rem);
+
+    line-height:1;
+
+    color:#F4EFE8;
+
+    font-weight:400;
+
+}
+
+.interestGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:48px;
+
+}
+
+.interestCard{
+
+    padding:48px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s ease;
+
+}
+
+.interestCard:hover{
+
+    border-color:#DAC5A7;
+
+    transform:translateY(-6px);
+
+}
+
+.interestCard h3{
+
+    font-family:"Canela";
+    font-weight:400;
+    font-size:1.8rem;
+    line-height:1.1;
+
+}
+
+.interestCard p{
+
+    color:rgba(255,255,255,.72);
+
+    line-height:1.9;
+
+    font-family:"Neue Montreal";
+    font-weight:400;
+
+}
+
+@media(max-width:900px){
+
+    .interestGrid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

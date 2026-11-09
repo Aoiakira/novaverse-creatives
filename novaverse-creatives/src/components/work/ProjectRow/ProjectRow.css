@@ -1,0 +1,109 @@
+.projectRow{
+
+scroll-margin-top:96px;
+
+display:block;
+
+padding:4rem 0;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+text-decoration:none;
+
+transition:.35s;
+
+}
+
+.projectMeta{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:2rem;
+
+}
+
+.projectMeta span{
+
+font-family:"IBM Plex Mono";
+
+font-size:.75rem;
+
+letter-spacing:.22em;
+
+text-transform:uppercase;
+
+color:#DAC5A7;
+
+}
+
+.projectRow h2{
+
+font-family:"Canela";
+
+font-size:clamp(3rem,5vw,4.5rem);
+
+font-weight:400;
+
+line-height:.9;
+
+color:#F4EFE8;
+
+transition:.4s ease;
+
+}
+
+.projectRow h3{
+
+margin-top:1rem;
+
+font-family:"Neue Montreal";
+
+font-size:1.15rem;
+
+font-weight:500;
+
+color:#F4EFE8;
+
+transition:.4s ease;
+
+}
+
+.projectRow p{
+
+margin-top:1.5rem;
+
+max-width:520px;
+
+font-family:"Neue Montreal";
+
+font-size:1.05rem;
+
+line-height:2;
+
+color:rgba(255,255,255,.72);
+
+transition:.4s ease;
+
+}
+
+.projectRow:hover h2{
+
+padding-left:24px;
+
+color:#DAC5A7;
+
+}
+
+.projectRow:hover h3{
+
+padding-left:24px;
+
+}
+
+.projectRow:hover p{
+
+padding-left:24px;
+
+}

@@ -1,0 +1,450 @@
+
+/* =====================================================
+   NOVAVERSE CREATIVES — METHOD PAGE RESPONSIVE
+   Load after Hero.css, Premise.css, MethodStep.css, CTA.css
+   ===================================================== */
+
+/* ---------- Shared safeguards ---------- */
+
+.methodHero,
+.methodHero__container,
+.premise,
+.premise__container,
+.methodStep,
+.methodStep__container,
+.cta,
+.cta__container {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.methodHero *,
+.premise *,
+.methodStep *,
+.cta * {
+  box-sizing: border-box;
+}
+
+.methodHero img,
+.methodStep__image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Large laptops ---------- */
+
+@media (max-width: 1200px) {
+  .methodHero {
+    min-height: 100vh;
+  }
+
+  .methodHero__container {
+    width: 92%;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  .methodHero h1 {
+    font-size: clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .methodHero__blueprint {
+    width: 700px;
+    right: -16%;
+  }
+
+  .scrollHint {
+    top: auto;
+    bottom: 24px;
+  }
+
+  .methodStep__container {
+    width: 92%;
+    gap: 4rem;
+  }
+
+  .methodStep h2 {
+    font-size: clamp(2.8rem, 4.5vw, 4.5rem);
+  }
+
+  .methodStep blockquote {
+    font-size: 1.35rem;
+  }
+
+  .cta {
+    padding-block: 9rem;
+  }
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 1024px) {
+  .methodHero {
+    min-height: auto;
+    padding: 9rem 0 6rem;
+  }
+
+  .methodHero__container {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+    margin-top: 0;
+  }
+
+  .methodHero__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem 2.5rem;
+  }
+
+  .methodHero__content {
+    max-width: 800px;
+  }
+
+  .methodHero h1 {
+    font-size: clamp(4rem, 9vw, 6.5rem);
+    line-height: 0.98;
+    overflow-wrap: anywhere;
+  }
+
+  .heroDescription {
+    margin-top: 2rem;
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .sectionLabel {
+    font-size: 0.7rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .methodHero__blueprint {
+    width: 600px;
+    right: -20%;
+    opacity: 0.09;
+  }
+
+  .scrollHint {
+    position: static;
+    transform: none;
+    margin-top: 3rem;
+  }
+
+  .premise {
+    min-height: auto;
+    padding: 8rem 0;
+  }
+
+  .premise__container {
+    width: 90%;
+  }
+
+  .premise h2 {
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+  }
+
+  .premise p:last-child {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .methodStep {
+    min-height: auto;
+    padding: 6rem 0;
+  }
+
+  .methodStep__container {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .methodStep.reverse .methodStep__container {
+    direction: ltr;
+  }
+
+  .methodStep__image {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .methodStep__image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .methodStep h2 {
+    font-size: clamp(3rem, 7vw, 4.5rem);
+  }
+
+  .methodStep blockquote {
+    font-size: 1.25rem;
+  }
+
+  .methodStep p {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .cta {
+    min-height: auto;
+    padding: 9rem 0;
+  }
+
+  .cta__container {
+    width: 90%;
+  }
+
+  .cta h2 {
+    font-size: clamp(3.5rem, 8vw, 6rem);
+  }
+
+  .ctaLinks {
+    gap: 2rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .methodHero {
+    padding: 7rem 0 4rem;
+  }
+
+  .methodHero__container {
+    width: calc(100% - 2.5rem);
+    gap: 2.5rem;
+  }
+
+  .methodHero__meta {
+    gap: 1.25rem 1.5rem;
+  }
+
+  .metaItem {
+    min-width: 0;
+    flex: 1 1 120px;
+  }
+
+  .metaItem span {
+    font-size: 0.62rem;
+    letter-spacing: 0.13em;
+    line-height: 1.7;
+  }
+
+  .metaItem p {
+    font-size: 0.75rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .methodHero h1 {
+    font-size: clamp(3.1rem, 13vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+  }
+
+  .sectionLabel {
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .heroDescription {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .methodHero__blueprint {
+    width: 440px;
+    max-width: none;
+    right: -45%;
+    top: 30%;
+    opacity: 0.06;
+  }
+
+  .scrollHint {
+    margin-top: 2.5rem;
+    gap: 0.6rem;
+  }
+
+  .scrollHint span {
+    height: 40px;
+  }
+
+  .scrollHint p {
+    font-size: 0.65rem;
+    letter-spacing: 0.13em;
+  }
+
+  .premise {
+    padding: 5.5rem 0;
+  }
+
+  .premise__container {
+    width: calc(100% - 2.5rem);
+    letter-spacing: 0.12em;
+  }
+
+  .premise h2 {
+    font-size: clamp(2.7rem, 10.5vw, 4rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    margin: 1.5rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .premise p.sectionLabel {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+  }
+
+  .premise p:last-child {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .methodStep {
+    padding: 4rem 0;
+  }
+
+  .methodStep__container {
+    width: calc(100% - 2.5rem);
+    gap: 2rem;
+  }
+
+  .stepNumber {
+    font-size: 0.7rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .methodStep h2 {
+    font-size: clamp(2.5rem, 10vw, 3.7rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.25rem;
+    overflow-wrap: anywhere;
+  }
+
+  .methodStep blockquote {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .methodStep p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .cta {
+    min-height: auto;
+    padding: 6rem 0;
+  }
+
+  .cta__container {
+    width: calc(100% - 2.5rem);
+  }
+
+  .cta__container p.sectionLabel {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+  }
+
+  .cta h2 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin: 1.5rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .ctaDescription {
+    font-size: 0.95rem;
+    line-height: 1.85;
+  }
+
+  .ctaLinks {
+    margin-top: 2.5rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .ctaLinks a {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .ctaFooter {
+    position: static;
+    width: calc(100% - 2.5rem);
+    margin: 4rem auto 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    text-align: center;
+    font-size: 0.62rem;
+    line-height: 1.8;
+    letter-spacing: 0.12em;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .methodHero__container,
+  .premise__container,
+  .methodStep__container,
+  .cta__container {
+    width: calc(100% - 2rem);
+  }
+
+  .methodHero h1 {
+    font-size: clamp(2.8rem, 12vw, 3.5rem);
+  }
+
+  .methodHero__meta {
+    gap: 1rem;
+  }
+
+  .metaItem {
+    flex-basis: 100px;
+  }
+
+  .premise h2,
+  .methodStep h2 {
+    font-size: clamp(2.3rem, 10vw, 3rem);
+  }
+
+  .methodStep blockquote {
+    font-size: 1rem;
+  }
+
+  .cta h2 {
+    font-size: clamp(2.7rem, 11vw, 3.4rem);
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .methodHero *,
+  .premise *,
+  .methodStep *,
+  .cta * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,330 @@
+
+/* =====================================================
+   NOVAVERSE CREATIVES
+   Gallery page responsive overrides
+   Load after GalleryIntro.css and Gallery.css
+   ===================================================== */
+
+/* ---------- Global gallery safeguards ---------- */
+
+.gallery,
+.gallery-intro,
+.exhibit {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.gallery *,
+.gallery-intro *,
+.exhibit * {
+  box-sizing: border-box;
+}
+
+.gallery img,
+.exhibit-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Large screens ---------- */
+
+@media (max-width: 1200px) {
+  .gallery {
+    width: 92%;
+    padding-block: 8rem;
+  }
+
+  .gallery-header {
+    margin-bottom: 7rem;
+  }
+
+  .exhibit {
+    width: 92%;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 3rem;
+    min-height: auto;
+    padding-block: 5rem;
+  }
+
+  .exhibit-title {
+    font-size: clamp(3.5rem, 5.5vw, 5rem);
+  }
+
+  .exhibit-meta {
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .exhibit-note {
+    margin-bottom: 2.5rem;
+  }
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 900px) {
+  .gallery-intro {
+    min-height: 85svh;
+    padding: 7rem 2rem;
+  }
+
+  .gallery-title {
+    font-size: clamp(3.5rem, 10vw, 6rem);
+  }
+
+  .gallery-description {
+    max-width: 560px;
+    font-size: 1.05rem;
+  }
+
+  .gallery {
+    width: 90%;
+    padding-block: 6rem;
+  }
+
+  .gallery-header {
+    max-width: 650px;
+    margin-bottom: 5rem;
+  }
+
+  .gallery-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+  }
+
+  .gallery-header .gallery-title {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+  }
+
+  .exhibit {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+    padding-block: 4rem;
+  }
+
+  .exhibit-copy {
+    max-width: 650px;
+  }
+
+  .exhibit-title {
+    font-size: clamp(3.5rem, 9vw, 5.5rem);
+    margin-bottom: 2rem;
+  }
+
+  .exhibit-note {
+    max-width: 600px;
+    margin-bottom: 2rem;
+  }
+
+  .exhibit-image {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .exhibit-image img {
+    width: 100%;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .exhibit-meta {
+    gap: 2rem;
+    margin-block: 2rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .gallery-intro {
+    min-height: 78svh;
+    padding: 6rem 1.25rem 4rem;
+  }
+
+  .gallery-kicker {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    line-height: 1.8;
+  }
+
+  .gallery-intro .gallery-title {
+    font-size: clamp(3rem, 14vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    overflow-wrap: anywhere;
+    margin-bottom: 1.5rem;
+  }
+
+  .gallery-description {
+    max-width: 450px;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .gallery {
+    width: 100%;
+    padding: 4.5rem 1.25rem;
+  }
+
+  .gallery-header {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 4rem;
+  }
+
+  .gallery-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .gallery-header .gallery-title {
+    font-size: clamp(2.25rem, 9vw, 3.2rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .exhibit {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding-block: 3.5rem;
+  }
+
+  .exhibit-copy {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .exhibit-index {
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .exhibit-line {
+    width: 45px;
+    flex-shrink: 0;
+  }
+
+  .exhibit-index span:last-child {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+  }
+
+  .exhibit-category {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    line-height: 1.8;
+  }
+
+  .exhibit-title {
+    font-size: clamp(3rem, 13vw, 4.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin-bottom: 1.75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .exhibit-note-title {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+  }
+
+  .exhibit-note {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 1.75rem;
+  }
+
+  .exhibit-link {
+    gap: 0.75rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+  }
+
+  .exhibit-image {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .exhibit-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .exhibit-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    margin-block: 2rem;
+  }
+
+  .exhibit-meta > * {
+    min-width: 0;
+  }
+
+  .meta-title {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .exhibit-meta p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .gallery-intro {
+    padding-inline: 1rem;
+  }
+
+  .gallery-intro .gallery-title {
+    font-size: clamp(2.7rem, 13vw, 3.5rem);
+  }
+
+  .gallery {
+    padding-inline: 1rem;
+  }
+
+  .gallery-header .gallery-title {
+    font-size: 2.2rem;
+  }
+
+  .exhibit-title {
+    font-size: clamp(2.7rem, 12vw, 3.4rem);
+  }
+
+  .exhibit-meta {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .exhibit-link {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .exhibit-link *,
+  .gallery *,
+  .gallery-intro * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

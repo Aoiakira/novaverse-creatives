@@ -1,0 +1,205 @@
+.contactInfo {
+  --contact-info-bg: #0c0d0d;
+  --contact-info-ivory: #f4efe8;
+  --contact-info-muted: #b5aea3;
+  --contact-info-gold: #dac5a7;
+  --contact-info-border: rgba(244, 239, 232, 0.17);
+  --contact-info-border-hover: rgba(218, 197, 167, 0.72);
+
+  /*width: min(1440px, 100%);
+  margin-inline: auto;
+  padding: clamp(4rem, 8vw, 7.5rem) clamp(1.25rem, 5.6vw, 6.25rem);*/
+      width:min(40000px,96vw);
+
+    margin:auto;
+
+    padding:220px 76px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--contact-info-bg);
+  color: var(--contact-info-ivory);
+}
+
+.contactInfo,
+.contactInfo * {
+  box-sizing: border-box;
+}
+
+.contactInfoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contactInfoCard {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 150px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.25rem;
+  padding: 1.35rem 1.4rem 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--contact-info-border);
+  background:
+    linear-gradient(135deg, rgba(218, 197, 167, 0.035), transparent 58%),
+    rgba(255, 255, 255, 0.012);
+  color: var(--contact-info-ivory);
+  text-decoration: none;
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    transform 220ms ease;
+}
+
+.contactInfoCard::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--contact-info-gold);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 260ms ease;
+}
+
+.contactInfoCard:hover {
+  border-color: var(--contact-info-border-hover);
+  background-color: rgba(218, 197, 167, 0.045);
+  transform: translateY(-3px);
+}
+
+.contactInfoCard:hover::after,
+.contactInfoCard:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.contactInfoCard:focus-visible {
+  outline: 2px solid var(--contact-info-gold);
+  outline-offset: 4px;
+}
+
+.contactInfoCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contactInfoLabel,
+.contactLocationLabel {
+  color: var(--contact-info-gold);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  line-height: 1.5;
+}
+
+.contactInfoArrow {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--contact-info-border);
+  border-radius: 50%;
+  color: var(--contact-info-muted);
+  font-size: 0.95rem;
+  transition:
+    color 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease;
+}
+
+.contactInfoCard:hover .contactInfoArrow {
+  border-color: var(--contact-info-gold);
+  color: var(--contact-info-gold);
+  transform: translate(2px, -2px);
+}
+
+.contactInfoValue {
+  display: block;
+  overflow-wrap: anywhere;
+  color: var(--contact-info-ivory);
+  font-family: inherit;
+  font-size: clamp(0.95rem, 1.2vw, 1.12rem);
+  line-height: 1.55;
+}
+
+.contactLocation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--contact-info-border);
+}
+
+.contactLocationLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.contactLocationDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--contact-info-gold);
+  box-shadow: 0 0 12px rgba(218, 197, 167, 0.25);
+}
+
+.contactLocationValue {
+  color: var(--contact-info-muted);
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 900px) {
+  .contactInfoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contactInfoCard {
+    min-height: 140px;
+  }
+}
+
+@media (max-width: 520px) {
+  .contactInfo {
+    padding: 3.5rem 1rem;
+  }
+
+  .contactInfoGrid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .contactInfoCard {
+    min-height: 118px;
+    padding: 1.1rem 1.15rem;
+    gap: 1.5rem;
+  }
+
+  .contactInfoValue {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactInfoCard,
+  .contactInfoCard::after,
+  .contactInfoArrow {
+    transition: none;
+  }
+
+  .contactInfoCard:hover {
+    transform: none;
+  }
+}

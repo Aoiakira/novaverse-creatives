@@ -28,30 +28,21 @@
 
 }
 
-.footerLabel{
-
-    font-family:"IBM Plex Mono", monospace;
-
-    font-size:.8rem;
-
-    letter-spacing:.35em;
-
-    color:#A58B52;
-
-    margin-bottom:24px;
-
-    text-transform:uppercase;
-
+.footerBrandLogo {
+  display: block;
+  width: min(340px, 72vw);
+  height: auto;
+  margin: 0 auto 18px;
+  object-fit: contain;
 }
 
-.footerTitle {
-  font-family: "Canela";
-  font-size: clamp(2.5rem, 7vw, 8rem);
-  line-height: 0.95;
+.footerTagline {
+  margin: 0 auto 32px;
+  color: #D5B36A;
+  font-family: "Canela", serif;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
   font-weight: 400;
-  margin-bottom: 32px;
-  letter-spacing: -0.04em;
-  overflow-wrap: break-word;
+  letter-spacing: .035em;
 }
 
 .footerDescription{

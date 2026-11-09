@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ServiceLanding from "../../components/services/ServiceLanding.astro";
+import "../../components/services/ServiceLanding.css";
+import { services } from "../../content/services";
+
+export function getStaticPaths() {
+  return services.map((service) => ({
+    params: { slug: service.slug },
+    props: { service },
+  }));
+}
+
+const { service } = Astro.props;
+const canonicalPath = `/services/${service.slug}/`;
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": service.name,
+  "serviceType": service.name,
+  "description": service.description,
+  "url": `https://www.novaversecreatives.com${canonicalPath}`,
+  "provider": {
+    "@type": "Organization",
+    "name": "NOVAVERSE CREATIVES",
+    "url": "https://www.novaversecreatives.com/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  }
+};
+---
+
+<BaseLayout
+  title={`${service.title} | NOVAVERSE CREATIVES`}
+  description={service.description}
+  canonicalPath={canonicalPath}
+  openGraphImage="/images/home/typewriter.webp"
+  openGraphImageAlt="NOVAVERSE CREATIVES studio identity"
+>
+    <main>
+    <ServiceLanding service={service} />
+  </main>
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+</BaseLayout>

@@ -1,0 +1,86 @@
+:root{
+
+    --width-page: 1600px;
+
+    --width-exhibit: 1450px;
+
+    --width-reading: 760px;
+
+    --width-caption: 420px;
+
+}
+
+:root{
+
+    --space-1: 1.2rem;
+    --space-2: 2.4rem;
+    --space-3: 4rem;
+    --space-4: 8rem;
+    --space-5: 14rem;
+    --space-6: 22rem;
+
+}
+
+:root{
+
+    --display:clamp(6rem,7vw,10rem);
+
+    --section-title:4.8rem;
+
+    --body:1.9rem;
+
+    --caption:1.35rem;
+
+}
+
+:root{
+
+    --label-spacing:.35em;
+
+    --label-opacity:.55;
+
+}
+
+:root{
+
+    --line:rgba(255,255,255,.08);
+
+}
+
+:root{
+
+    --museum-gold:#C9A660;
+
+}
+
+img{
+
+    width:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+}
+
+.exhibition-layout{
+
+    width:min(var(--width-page),92vw);
+
+    margin:auto;
+
+}
+
+.reading-width{
+
+    width:min(100%,var(--width-reading));
+
+    margin-inline:auto;
+
+}
+
+.full-width{
+
+    width:100%;
+
+}

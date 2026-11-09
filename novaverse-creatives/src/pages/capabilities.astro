@@ -1,0 +1,29 @@
+---
+import Hero from "../components/capabilities/Hero/Hero";
+import Navigator from "../components/capabilities/Navigator/Navigator";
+import Process from "../components/capabilities/Process/Process";
+import FAQ from "../components/capabilities/FAQ/FAQ";
+import CTA from "../components/capabilities/CTA/CTA";
+import "../components/capabilities/CapabilitiesResponsive/CapabilitiesResponsive.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Design Capabilities in India | NOVAVERSE CREATIVES"
+  description="Explore the creative capabilities of NOVAVERSE CREATIVES, spanning UX/UI design, 3D visualization, branding, motion, product design and immersive experiences."
+  openGraphImage="/images/atelier/motherboard-workspace.webp"
+  openGraphImageAlt="A creative workspace exploring 3D and visual design"
+>
+
+<main>
+  <Hero client:load />
+
+  <Navigator client:load />
+
+  <Process client:load />
+
+  <FAQ client:load />
+
+  <CTA client:load />
+</main>
+</BaseLayout>

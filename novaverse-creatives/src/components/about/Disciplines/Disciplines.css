@@ -1,0 +1,134 @@
+.disciplines{
+
+    background:#0C0D0D;
+
+    padding:220px 0;
+
+}
+
+.disciplines__container{
+
+    width:min(1400px,90vw);
+
+    margin:auto;
+
+}
+
+.disciplines__header{
+
+    margin-bottom:120px;
+
+}
+
+.disciplines h2{
+
+    margin-top:24px;
+
+    font-family:"Canela";
+
+    font-size:clamp(2.8rem,4vw,5rem);
+
+    line-height:1;
+
+    color:#F4EFE8;
+
+    font-weight:400;
+
+}
+
+.disciplineList{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.disciplineCard{
+
+    display:grid;
+
+    grid-template-columns:120px 1fr;
+
+    gap:40px;
+
+    padding:56px 0;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.disciplineNumber{
+
+    font-family:"IBM Plex Mono";
+    font-size:.8rem;
+    letter-spacing:.2em;
+
+}
+
+.disciplineContent h3{
+
+    font-family:"Canela";
+    font-size:2.2rem;
+    font-weight:400;
+    line-height:1.05;
+    color:#F4EFE8
+
+}
+
+.disciplineContent p{
+
+    max-width:760px;
+
+    color:rgba(255,255,255,.72);
+
+    line-height:1.9;
+
+    margin-bottom:32px;
+
+    font-family:"Neue Montreal";
+    font-weight:400;
+
+}
+
+.disciplineContent ul{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:14px;
+
+    padding:0;
+
+    margin:0;
+
+    list-style:none;
+
+}
+
+.disciplineContent li{
+
+    border:1px solid rgba(255,255,255,.12);
+
+    padding:10px 16px;
+
+    font-size:.9rem;
+
+    color:rgba(255,255,255,.82);
+
+    border-radius:999px;
+
+}
+
+@media(max-width:768px){
+
+    .disciplineCard{
+
+        grid-template-columns:1fr;
+
+        gap:24px;
+
+    }
+
+}

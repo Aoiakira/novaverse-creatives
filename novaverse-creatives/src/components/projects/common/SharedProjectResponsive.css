@@ -1,0 +1,734 @@
+
+/* =========================================
+   NOVAVERSE CREATIVES
+   SHARED PROJECT RESPONSIVE SYSTEM
+   Load after all shared component styles
+========================================= */
+
+/* ---------- Global safeguards ---------- */
+
+.image-section,
+.key-features,
+.overview-block,
+.exhibition-section,
+.section-container,
+.section-header,
+.thesis-plate,
+.thesis-wrapper,
+.cna-block,
+.challenge,
+.approach,
+.curator-note,
+.curator-wrapper,
+.gallery-grid,
+.hero,
+.hero-copy,
+.hero-image,
+.image-pair {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.image-section img,
+.image-section figure img,
+.gallery-grid img,
+.hero-image img,
+.image-pair img,
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+.image-section img,
+.gallery-grid img,
+.hero-image img,
+.image-pair img {
+  display: block;
+}
+
+.gallery-grid figure,
+.image-pair figure {
+  min-width: 0;
+  margin-inline: 0;
+}
+
+.overview-block h3,
+.overview-block p,
+.section-header h2,
+.section-header p,
+.key-features-header h2,
+.key-features-header p,
+.thesis-text,
+.curator-text,
+.challenge-block h3,
+.challenge-block p,
+.approach-block h3,
+.approach-block p {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Shared section spacing ---------- */
+
+.exhibition-section {
+  padding-block: 8rem;
+}
+
+.section-container {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  min-height: 100svh;
+  padding: 7rem 0 4rem;
+}
+
+.hero-copy {
+  margin-bottom: 4rem;
+  padding-inline: 1rem;
+}
+
+.hero-id {
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  line-height: 1.7;
+}
+
+.hero-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  line-height: 1.7;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.hero p {
+  max-width: 42rem;
+  margin: 1.25rem auto 0;
+  padding-inline: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.hero-image {
+  width: min(1500px, 94%);
+  margin-inline: auto;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+/* ---------- Overview ---------- */
+
+.overview-block {
+  width: min(760px, 100%);
+  margin: 6rem auto 2rem;
+}
+
+.overview-label {
+  margin-bottom: 0.85rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.17em;
+  line-height: 1.7;
+}
+
+.overview-block h3 {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  line-height: 1.2;
+}
+
+.overview-block p {
+  margin-bottom: 4rem;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+/* ---------- Standard section headers ---------- */
+
+.section-header,
+.key-features-header {
+  width: 100%;
+  margin-bottom: 3.5rem;
+}
+
+.section-eyebrow,
+.key-features-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  line-height: 1.8;
+}
+
+.section-header h2,
+.key-features-header h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.section-header p,
+.key-features-header p {
+  max-width: 700px;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+/* ---------- Image sections and captions ---------- */
+
+.image-section {
+  width: 100%;
+  margin-block: 3rem;
+}
+
+.image-section img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: contain;
+}
+
+.image-section figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.85rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Image pairs ---------- */
+
+.image-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-block: 3rem;
+}
+
+.image-pair img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.image-pair figcaption {
+  line-height: 1.75;
+}
+
+/* ---------- Gallery ---------- */
+
+.gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-block: 3rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.gallery-grid img:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------- Key features ---------- */
+
+.key-features {
+  width: 100%;
+}
+
+.key-features-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.key-feature-card {
+  min-width: 0;
+  padding: 1.75rem;
+  border-radius: 16px;
+}
+
+.key-feature-icon {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 1.15rem;
+}
+
+.key-feature-card h3 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+
+.key-feature-card p {
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+/* ---------- Thesis plate ---------- */
+
+.thesis-plate {
+  padding-block: 10rem;
+}
+
+.thesis-wrapper {
+  width: min(900px, 90%);
+}
+
+.thesis-label {
+  margin-bottom: 2.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  line-height: 1.8;
+}
+
+.thesis-text {
+  margin-left: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.24;
+  text-wrap: balance;
+}
+
+.thesis-line {
+  margin: 3.5rem auto 2rem;
+}
+
+.thesis-meta {
+  gap: 1rem 1.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  line-height: 1.8;
+}
+
+/* ---------- Challenge and approach ---------- */
+
+.cna-block,
+.challenge,
+.approach {
+  width: min(760px, 100%);
+  margin: 6rem auto 2rem;
+}
+
+.challenge,
+.approach {
+  margin-bottom: 5rem;
+}
+
+.challenge-label,
+.approach-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.17em;
+  line-height: 1.8;
+}
+
+.challenge-block h3,
+.approach-block h3 {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  line-height: 1.2;
+}
+
+.challenge-block p,
+.approach-block p {
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+/* ---------- Curator note ---------- */
+
+.curator-note {
+  padding-block: 6rem;
+}
+
+.curator-wrapper {
+  width: min(760px, 90%);
+}
+
+.curator-label {
+  margin-bottom: 1.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.25em;
+  line-height: 1.8;
+}
+
+.curator-text {
+  font-size: clamp(1.5rem, 2.8vw, 2.4rem);
+  line-height: 1.65;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+  .exhibition-section {
+    padding-block: 6rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 7rem 0 3rem;
+  }
+
+  .hero-copy {
+    margin-bottom: 3rem;
+  }
+
+  .hero-image {
+    width: 92%;
+  }
+
+  .hero-image img {
+    border-radius: 14px;
+  }
+
+  .overview-block {
+    margin-top: 5rem;
+  }
+
+  .overview-block p {
+    margin-bottom: 3rem;
+  }
+
+  .section-header,
+  .key-features-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .key-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .thesis-plate {
+    padding-block: 7rem;
+  }
+
+  .thesis-text {
+    margin-left: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .thesis-meta {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .cna-block,
+  .challenge,
+  .approach {
+    margin-top: 5rem;
+  }
+
+  .curator-note {
+    padding-block: 5rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .section-container {
+    width: 90%;
+  }
+
+  .exhibition-section {
+    padding-block: 4rem;
+  }
+
+  .hero {
+    padding: 6rem 0 2rem;
+  }
+
+  .hero-copy {
+    margin-bottom: 2rem;
+    padding-inline: 5%;
+  }
+
+  .hero-id {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+  }
+
+  .hero-label {
+    margin-bottom: 1.25rem;
+    font-size: 0.63rem;
+    letter-spacing: 0.22em;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 11vw, 4rem);
+    line-height: 1.05;
+  }
+
+  .hero p {
+    font-size: 0.94rem;
+    line-height: 1.75;
+  }
+
+  .hero-image {
+    width: 92%;
+  }
+
+  .hero-image img {
+    border-radius: 10px;
+  }
+
+  .overview-block {
+    width: 100%;
+    margin: 4rem auto 1.5rem;
+  }
+
+  .overview-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+  }
+
+  .overview-block h3 {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+  }
+
+  .overview-block p {
+    margin-bottom: 2.5rem;
+    font-size: 0.94rem;
+    line-height: 1.8;
+  }
+
+  .section-header,
+  .key-features-header {
+    margin-bottom: 2rem;
+  }
+
+  .section-eyebrow,
+  .key-features-eyebrow {
+    margin-bottom: 0.8rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+  }
+
+  .section-header h2,
+  .key-features-header h2 {
+    font-size: clamp(1.9rem, 8vw, 2.7rem);
+    line-height: 1.12;
+  }
+
+  .section-header p,
+  .key-features-header p {
+    margin-top: 1rem;
+    font-size: 0.94rem;
+    line-height: 1.8;
+  }
+
+  .image-section {
+    margin-block: 2rem;
+  }
+
+  .image-section img,
+  .gallery-grid img,
+  .image-pair img {
+    border-radius: 10px;
+  }
+
+  .image-section figcaption {
+    font-size: 0.8rem;
+    text-align: left;
+  }
+
+  .image-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-block: 2rem;
+  }
+
+  .image-pair figcaption {
+    grid-column: auto;
+    margin-top: 0;
+    font-size: 0.85rem;
+    line-height: 1.75;
+  }
+
+  .gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-block: 2rem;
+  }
+
+  .gallery-grid img:hover {
+    transform: none;
+  }
+
+  .key-features-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .key-feature-card {
+    padding: 1.4rem;
+    border-radius: 12px;
+  }
+
+  .key-feature-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .key-feature-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .key-feature-card p {
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  .thesis-plate {
+    padding-block: 5rem;
+  }
+
+  .thesis-wrapper {
+    width: 90%;
+  }
+
+  .thesis-label {
+    margin-bottom: 2rem;
+    font-size: 0.63rem;
+    letter-spacing: 0.2em;
+  }
+
+  .thesis-text {
+    margin: 0;
+    font-size: clamp(1.8rem, 8vw, 2.6rem);
+    line-height: 1.3;
+  }
+
+  .thesis-line {
+    width: 90px;
+    margin: 2.5rem auto 1.75rem;
+  }
+
+  .thesis-meta {
+    flex-direction: column;
+    gap: 0.65rem;
+    font-size: 0.63rem;
+    letter-spacing: 0.15em;
+    text-align: center;
+  }
+
+  .cna-block,
+  .challenge,
+  .approach {
+    width: 100%;
+    margin: 4rem auto 1.5rem;
+  }
+
+  .challenge,
+  .approach {
+    margin-bottom: 3rem;
+  }
+
+  .challenge-label,
+  .approach-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+  }
+
+  .challenge-block h3,
+  .approach-block h3 {
+    font-size: clamp(1.8rem, 7.5vw, 2.5rem);
+  }
+
+  .challenge-block p,
+  .approach-block p {
+    font-size: 0.94rem;
+    line-height: 1.8;
+  }
+
+  .curator-note {
+    padding-block: 4rem;
+  }
+
+  .curator-wrapper {
+    width: 90%;
+  }
+
+  .curator-label {
+    margin-bottom: 1.25rem;
+    font-size: 0.63rem;
+    letter-spacing: 0.2em;
+  }
+
+  .curator-text {
+    font-size: clamp(1.4rem, 6vw, 1.9rem);
+    line-height: 1.6;
+  }
+}
+
+/* ---------- Narrow phones ---------- */
+
+@media (max-width: 380px) {
+  .section-container,
+  .hero-image,
+  .thesis-wrapper,
+  .curator-wrapper {
+    width: 92%;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-id,
+  .hero-label {
+    letter-spacing: 0.16em;
+  }
+
+  .overview-block h3,
+  .section-header h2,
+  .key-features-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .overview-block p,
+  .section-header p,
+  .key-features-header p,
+  .challenge-block p,
+  .approach-block p {
+    font-size: 0.9rem;
+  }
+
+  .key-feature-card {
+    padding: 1.2rem;
+  }
+
+  .thesis-text {
+    font-size: 1.75rem;
+  }
+
+  .curator-text {
+    font-size: 1.35rem;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-grid img,
+  .key-feature-card,
+  .image-section img,
+  .image-pair img {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .gallery-grid img:hover,
+  .key-feature-card:hover {
+    transform: none;
+  }
+}

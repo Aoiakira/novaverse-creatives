@@ -1,0 +1,198 @@
+---
+import Layout from "../../layouts/BaseLayout.astro";
+import ExhibitionHero from "../../components/exhibition/hero/ExhibitionHero";
+import HeroArtwork from "../../components/exhibition/hero/HeroArtwork";
+import ExhibitionThesis from "../../components/exhibition/blocks/ExhibitionThesis";
+import ArchiveCard from "../../components/exhibition/hero/ArchiveCard";
+import StudySection from "../../components/exhibition/sections/StudySection";
+import Overview from "../../components/projects/common/Overview";
+import FeatureImage from "../../components/exhibition/blocks/FeatureImage";
+import DetailGrid from "../../components/exhibition/blocks/DetailGrid";
+import CuratorNote from "../../components/projects/common/CuratorNote";
+import ThesisPlate from "../../components/projects/common/ThesisPlate";
+import ArchivePlaque from "../../components/exhibition/blocks/ArchivePlaque";
+import { getNextProject, getProject } from "../../archive/archiveHelpers";
+import { archive } from "../../archive/archive";
+import piano from "../../content/projects/the-space-between-notes";
+import "../../components/projects/common/SharedProjectResponsive.css";
+
+const exhibit = piano;
+const project = getProject("the-space-between-notes");
+const nextProject = getNextProject("the-space-between-notes");
+const asset = "/images/projects/piano/";
+
+const exteriorStudies = [
+  { image: `${asset}piano-hero.webp`, title: "The instrument in its setting", description: "The opening composition establishes the grand piano as the central character. Its raised lid creates a strong diagonal, while the red bench provides a controlled accent against the dark environment." },
+  { image: `${asset}piano-front-view.webp`, title: "A composed front elevation", description: "The frontal view brings the keyboard, music desk, pedals and bench into a balanced, symmetrical composition." },
+  { image: `${asset}piano-isometric-view.webp`, title: "The complete silhouette", description: "A three-quarter view reveals the instrument's proportions, open lid, curved body and relationship with the player’s seat." },
+];
+
+const interiorStudies = [
+  { image: `${asset}piano-top-detail.webp`, title: "The soundboard and string bed", description: "The top view focuses on the piano's internal geometry, where the warm soundboard, strings and structural braces become the visual centre of the composition." },
+  { image: `${asset}piano-interior-detail.webp`, title: "Craftsmanship beneath the lid", description: "A closer camera position brings the strings, bridges and cross-bracing into focus, contrasting the delicate interior with the reflective outer shell." },
+  { image: `${asset}piano-left-isometric.webp`, title: "A closer look at the mechanism", description: "The left isometric view connects the exposed interior with the keyboard and sculpted body, showing how the instrument reads as one continuous object." },
+];
+---
+
+<Layout
+  title="The Space Between Notes | Grand Piano 3D Animation | NOVAVERSE CREATIVES"
+  description={exhibit.descriptions.short}
+  canonicalPath="/projects/the-space-between-notes"
+  openGraphImage={`${asset}piano-hero.webp`}
+  openGraphImageAlt="Grand piano with open lid, exposed strings and red velvet bench"
+  openGraphType="article"
+>
+  <main class="piano-project">
+    <ExhibitionHero exhibit={exhibit} />
+    <HeroArtwork exhibit={exhibit} />
+    <ExhibitionThesis exhibit={exhibit} />
+    <ArchiveCard exhibit={exhibit} />
+
+    <Overview
+      title="A quiet study in form, light and sound."
+      text="The grand piano has a presence that is both architectural and intimate. Its dark polished body carries the weight of the room, while the exposed soundboard and strings reveal a precise inner world. This project explores that contrast through a cinematic 3D animation: a visual journey across the instrument’s silhouette, craftsmanship and details, ending with the piano presented as a complete object."
+    />
+
+    <StudySection number="01" title="Establishing the silhouette" intro="The visual language begins with a restrained palette and a clear focal hierarchy. The piano's glossy, near-black body anchors the scene; warm wood and gold details guide the eye toward the open interior; and the red velvet bench introduces a deliberate note of colour.">
+      <DetailGrid items={exteriorStudies} />
+    </StudySection>
+
+    <ThesisPlate number="023" quote="The strongest details are not always the loudest. Sometimes they simply wait for the light." />
+
+    <StudySection number="02" title="Revealing the inner instrument" intro="Opening the lid changes the piano from a sculptural exterior into a layered mechanical landscape. The soundboard, strings and structural braces create a dense arrangement of lines, materials and reflections. The camera moves closer to let these details become the subject rather than treating them as background decoration.">
+      <DetailGrid items={interiorStudies} />
+    </StudySection>
+
+    <StudySection number="03" title="Material, reflection and contrast" intro="The material treatment relies on a small number of strong contrasts. A deep lacquered finish gives the body its reflective character, warm timber brings the soundboard forward, and gold accents pick out selected details. The red upholstered bench acts as the visual counterpoint, adding warmth without competing with the piano.">
+      <FeatureImage
+        image={`${asset}piano-hero.webp`}
+        alt="Glossy dark grand piano with warm exposed interior, gold details and red velvet bench"
+        caption="A restrained material palette"
+        description="Dark lacquer, warm timber, gold detailing and red upholstery create a focused visual identity. The lighting is shaped to reveal curvature and surface quality while preserving the depth of the black finish."
+      />
+      <Overview
+        title="Light does the orchestration."
+        text="Broad reflections describe the curved lacquered body, while smaller highlights pick out the gold fittings and strings. The background remains subdued so the instrument can emerge through controlled contrast rather than a crowded environment."
+      />
+    </StudySection>
+
+    <ThesisPlate number="024" quote="A reflective surface is only interesting when it has something meaningful to reflect." />
+
+    <StudySection number="04" title="Camera as choreography" intro="The animation uses camera movement to guide attention through the object. Wider compositions establish the piano's overall presence; closer views reveal the keyboard, strings and ornamental details; and the final three-quarter view reconnects those fragments into a single hero composition.">
+      <FeatureImage
+        image={`${asset}piano-left-isometric.webp`}
+        alt="Close three-quarter view of the grand piano showing the open lid, strings and keyboard"
+        caption="From detail to whole"
+        description="The sequence alternates between close inspection and wider spatial context, allowing the instrument to feel both intricate and monumental."
+      />
+      <FeatureImage
+        image={`${asset}piano-isometric-view.webp`}
+        alt="Full isometric render of the grand piano and red bench"
+        caption="The final composition"
+        description="The three-quarter hero angle balances the raised lid, keyboard and bench while keeping the exposed interior visible."
+      />
+    </StudySection>
+
+    <StudySection number="05" title="The film: The Last Unplayed Note" intro="The finished animation brings the visual studies together as a short cinematic presentation. The piano is treated as an instrument waiting to be heard: the camera discovers its form, pauses over the details and returns to the complete object. The film is designed to let atmosphere and visual rhythm carry the story.">
+      <section class="piano-film" aria-labelledby="piano-film-title">
+        <div class="piano-film-heading">
+          <span>THE ANIMATION / 00:54</span>
+          <h3 id="piano-film-title">The Last Unplayed Note</h3>
+          <p>A cinematic 3D showcase of a grand piano, created and rendered in Blender.</p>
+        </div>
+        <video
+          class="piano-film-video"
+          controls
+          playsinline
+          preload="metadata"
+          poster={`${asset}piano-hero.webp`}
+          aria-label="The Last Unplayed Note grand piano 3D animation"
+        >
+          <source src={`${asset}piano-portfolio.mp4`} type="video/mp4" />
+          Your browser does not support HTML video.
+        </video>
+        <div class="piano-film-caption">
+          <span>01 / FINAL ANIMATION</span>
+          <span>1920 × 1080 · 24 FPS · 00:54</span>
+        </div>
+      </section>
+      <FeatureImage
+        image={`${asset}piano-top-detail.webp`}
+        alt="Close-up of the piano soundboard and strings"
+        caption="The detail that stays with you"
+        description="The interior becomes a final visual pause, returning the viewer to the quiet complexity beneath the instrument's polished exterior."
+      />
+    </StudySection>
+
+    <StudySection number="06" title="The finished experience" intro="The project brings modeling, material development, lighting, composition and camera animation into one coherent visual presentation. Rather than documenting the piano as a technical object alone, it celebrates the character that emerges when its construction is seen through light and movement.">
+      <FeatureImage
+        image={`${asset}piano-hero.webp`}
+        alt="Hero render of the grand piano with its open lid and red bench"
+        caption="The Space Between Notes"
+        description="A study of craftsmanship, anticipation and the quiet drama of an instrument before the first note."
+      />
+      <Overview
+        title="Some things are made to outlive silence."
+        text="The final image is not simply a product reveal. It is an invitation to imagine the sound that belongs to the object, and the moment just before that sound begins."
+      />
+    </StudySection>
+
+    <CuratorNote client:load note="The piano offered an opportunity to work with two very different visual languages: the precision of its internal construction and the expressive, almost theatrical presence of its exterior. The project became an exercise in controlling contrast, reflections and camera movement so that each detail had room to be discovered. The aim was to make the instrument feel present before it was ever heard." />
+
+    <ArchivePlaque client:load title={project.title} subtitle={project.subtitle} designer={project.designer} year={project.year} software={project.software} focus={project.focus} quote={project.quote} currentArchiveNumber={project.number} nextArchiveNumber={nextProject.number} nextProject={nextProject.title} nextHref={`/projects/${nextProject.slug}/`} archive={archive} currentSlug={project.slug} />
+  </main>
+</Layout>
+
+<style>
+  .piano-film {
+    width: min(1180px, 100%);
+    margin: clamp(3rem, 7vw, 6rem) auto;
+  }
+  .piano-film-heading {
+    max-width: 720px;
+    margin: 0 0 1.75rem;
+  }
+  .piano-film-heading > span,
+  .piano-film-caption {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .72rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: #b99b72;
+  }
+  .piano-film-heading h3 {
+    margin: 1rem 0 .75rem;
+    font-family: "Canela", serif;
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1.05;
+    color: #f4efe8;
+  }
+  .piano-film-heading p {
+    max-width: 620px;
+    font-family: "Neue Montreal", sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(244,239,232,.72);
+  }
+  .piano-film-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #090909;
+    object-fit: contain;
+    border: 1px solid rgba(218,197,167,.18);
+  }
+  .piano-film-caption {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1rem;
+  }
+  @media (max-width: 640px) {
+    .piano-film-caption {
+      flex-direction: column;
+      gap: .5rem;
+    }
+  }
+</style>

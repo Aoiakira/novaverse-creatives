@@ -1,0 +1,240 @@
+.cta{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+    background:#0C0D0D;
+
+}
+
+.cta__container{
+
+    width:min(1200px,90vw);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.cta__container p{
+    font-family:"Neue Montreal";
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#F4EFE8;
+
+    margin-bottom:36px;
+}
+
+.cta__container p.sectionLabel{
+    font-family:"IBM Plex Mono";
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:.75rem;
+
+    color:#c7a66a;
+
+    margin-bottom:36px;
+}
+
+.cta h2{
+
+    margin:28px 0 40px;
+
+    font-family:"Canela";
+
+    font-weight:400;
+
+    font-size:clamp(4rem,8vw,8rem);
+
+    line-height:.92;
+
+    color:#F4EFE8;
+
+}
+
+.ctaDescription{
+
+    width:min(680px,100%);
+
+    margin:auto;
+
+    color:rgba(255,255,255,.72);
+
+    line-height:2;
+
+    font-size:1.1rem;
+
+}
+
+.ctaLinks{
+
+    margin-top:72px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:48px;
+
+    flex-wrap:wrap;
+
+}
+
+.ctaLinks a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:skyblue;
+
+    font-family:"Neue Montreal";
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    font-size:.78rem;
+
+    transition:.35s;
+
+}
+
+.ctaLinks a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:1px;
+
+    background:#DAC5A7;
+
+    transition:width .35s ease;
+
+}
+
+.ctaLinks a:hover{
+
+    color:#DAC5A7;
+
+}
+
+.ctaLinks a:hover::after{
+
+    width:100%;
+
+}
+
+/* -------------------------------- */
+
+.ctaFooter{
+
+    position:absolute;
+
+    left:0;
+
+    right:0;
+
+    bottom:36px;
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:rgba(255,255,255,.34);
+
+    font-family:"Neue Montreal";
+
+    font-size:.72rem;
+
+    letter-spacing:.16em;
+
+    text-transform:uppercase;
+
+}
+
+.ctaFooter span:first-child{
+
+    color:#DAC5A7;
+
+}
+
+/* -------------------------------- */
+
+@media(max-width:768px){
+
+    .cta{
+
+        padding:160px 0;
+
+    }
+
+    .ctaLinks{
+
+        flex-direction:column;
+
+        gap:28px;
+
+    }
+
+    .ctaFooter{
+
+        position:relative;
+
+        margin-top:120px;
+
+        flex-direction:column;
+
+        gap:14px;
+
+    }
+
+}
+
+.ctaBlueprint{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    pointer-events:none;
+
+    opacity:.05;
+
+}
+
+.ctaBlueprint img{
+
+    width:900px;
+
+}

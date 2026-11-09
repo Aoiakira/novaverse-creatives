@@ -1,0 +1,97 @@
+.labCTA{
+
+    padding:260px 0;
+
+    background:#0C0D0D;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.labCTAContainer{
+
+    width:min(1000px,90vw);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.archiveNumber{
+
+    display:block;
+
+    margin-bottom:28px;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:.75rem;
+
+    letter-spacing:.2em;
+
+    text-transform:uppercase;
+
+    color:#DAC5A7;
+
+}
+
+.labCTA h2{
+
+    font-family:"Canela";
+
+    font-weight:400;
+
+    font-size:clamp(4rem,8vw,7rem);
+
+    line-height:.9;
+
+    color:#F4EFE8;
+
+    margin-bottom:36px;
+
+}
+
+.labCTA p{
+
+    max-width:650px;
+
+    margin:0 auto;
+
+    font-family:"Neue Montreal";
+
+    font-size:1.08rem;
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+.labCTAButton{
+
+    display:inline-block;
+
+    margin-top:72px;
+
+    text-decoration:none;
+
+    font-family:"IBM Plex Mono";
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    font-size:.82rem;
+
+    color:#DAC5A7;
+
+    transition:.3s;
+
+}
+
+.labCTAButton:hover{
+
+    opacity:.7;
+
+}

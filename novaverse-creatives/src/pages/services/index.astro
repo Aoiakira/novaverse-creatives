@@ -1,0 +1,65 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { services } from "../../content/services";
+import "../../components/services/ServiceLanding.css";
+---
+
+<BaseLayout
+  title="Creative & Design Services in India | NOVAVERSE CREATIVES"
+  description="Explore multidisciplinary design services across Delhi NCR and India: UX/UI design, 3D visualization, branding, motion, product design and immersive experiences by NOVAVERSE CREATIVES."
+  openGraphImage="/images/home/typewriter.webp"
+  openGraphImageAlt="Objects and visual details from the NOVAVERSE CREATIVES studio"
+  canonicalPath="/services/"
+>
+  <main>
+    <section class="serviceHero">
+      <div class="serviceShell">
+        <nav class="serviceBreadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span><span>Services</span>
+        </nav>
+        <p class="serviceEyebrow">THE PRACTICE / SIX DISCIPLINES</p>
+        <h1>Design across disciplines.</h1>
+        <p class="serviceLead">
+          A multidisciplinary design practice bringing digital experiences,
+          visual systems, objects and immersive ideas into focus.
+        </p>
+        <div class="serviceHeroMeta">
+          <span>NOVAVERSE CREATIVES</span><span>DESIGN & VISUALIZATION</span
+          ><span>INDIA</span>
+        </div>
+      </div>
+    </section>
+    <section class="serviceScope">
+      <div class="serviceShell">
+        <div class="serviceSectionHead">
+          <p class="serviceLabel">EXPLORE THE PRACTICE</p><h2>
+            Different disciplines. A connected way of thinking.
+          </h2>
+        </div>
+        <div class="serviceWorkGrid">
+          {
+            services.map((service, index) => (
+              <a class="serviceWorkCard" href={`/services/${service.slug}/`}>
+                <span>
+                  {String(index + 1).padStart(2, "0")} / EXPLORE SERVICE ↗
+                </span>
+                <h3>{service.name}</h3>
+                <p>{service.description}</p>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+    <section class="serviceCTA">
+      <div class="serviceShell">
+        <p class="serviceLabel">START WITH A CONVERSATION</p>
+        <h2>Bring the idea.<br />We'll explore the form.</h2>
+        <p>
+          Tell us what you are working on and which questions need to be solved.
+        </p>
+        <a href="/contact/">CONTACT NOVAVERSE <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

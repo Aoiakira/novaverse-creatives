@@ -1,10 +1,14 @@
 export default function PreludeNav() {
   return (
     <nav className="prelude-nav">
-      <a href="/" className="prelude-logo">
-        NOVAVERSE
-        <br />
-        CREATIVES
+      <a href="/" className="prelude-logo" aria-label="Novaverse Creatives home">
+        <img
+          src="/novaverse-gold-logo-180.webp"
+          alt="NOVAVERSE CREATIVES"
+          width={180}
+          height={100}
+        />
+        <span>Where Vision Becomes Experience</span>
       </a>
 
       <div className="prelude-menu">

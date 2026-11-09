@@ -1,0 +1,37 @@
+---
+import Hero from "../components/about/Hero/Hero";
+import Curator from "../components/about/Curator/Curator";
+import Philosophy from "../components/about/Philosophy/Philosophy";
+import Journey from "../components/about/Journey/Journey";
+import Disciplines from "../components/about/Disciplines/Disciplines";
+import Studio from "../components/about/Studio/Studio";
+import CTA from "../components/about/CTA/CTA";
+import "../components/about/AboutResponsive/AboutResponsive.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About NOVAVERSE CREATIVES | Independent Design Studio"
+  description="Meet NOVAVERSE CREATIVES, an independent multidisciplinary design studio combining research, visual craft and thoughtful experience design."
+  openGraphImage="/images/about/studio-object.webp"
+  openGraphImageAlt="Objects and visual details from the NOVAVERSE CREATIVES studio"
+>
+
+
+
+<main>
+  <Hero client:load />
+
+  <Curator />
+
+  <Philosophy />
+
+  <Journey />
+
+  <Disciplines />
+
+  <Studio />
+
+  <CTA />
+</main>
+</BaseLayout>

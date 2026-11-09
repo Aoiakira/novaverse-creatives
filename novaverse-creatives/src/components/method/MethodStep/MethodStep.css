@@ -1,0 +1,135 @@
+.methodStep{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#0C0D0D;
+
+    padding:140px 0;
+
+}
+
+.methodStep__container{
+
+    width:min(1500px,92vw);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:120px;
+
+    align-items:center;
+
+}
+
+.methodStep.reverse .methodStep__container{
+
+    direction:rtl;
+
+}
+
+.methodStep.reverse .methodStep__content{
+
+    direction:ltr;
+
+}
+
+.methodStep__image{
+
+    overflow:hidden;
+
+}
+
+.methodStep__image img{
+
+    width:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+}
+
+.stepNumber{
+
+    display:block;
+
+    margin-bottom:20px;
+
+    font-family:"Neue Montreal";
+
+    color:#DAC5A7;
+
+    letter-spacing:.2em;
+
+}
+
+.methodStep h2{
+
+    margin-bottom:28px;
+
+    font-family:"Canela";
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    line-height:.92;
+
+    font-weight:400;
+
+    color:#F4EFE8;
+
+}
+
+.methodStep blockquote{
+
+    margin-bottom:32px;
+
+    padding-left:24px;
+
+    border-left:2px solid #DAC5A7;
+
+    font-family:"IBM Plex Mono";
+
+    font-size:1.6rem;
+
+    color:#DAC5A7;
+
+    line-height:1.5;
+
+}
+
+.methodStep p{
+
+    max-width:640px;
+
+    font-family:"Neue Montreal";
+
+    line-height:2;
+
+    color:rgba(255,255,255,.72);
+
+}
+
+@media(max-width:960px){
+
+    .methodStep__container{
+
+        grid-template-columns:1fr;
+
+        gap:64px;
+
+    }
+
+    .methodStep.reverse .methodStep__container{
+
+        direction:ltr;
+
+    }
+
+}

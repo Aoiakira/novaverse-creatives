@@ -1,0 +1,45 @@
+.section-header{
+    max-width:780px;
+    margin-bottom:4rem;
+}
+
+.section-header.center{
+    margin-inline:auto;
+    text-align:center;
+}
+
+.section-eyebrow{
+    display:block;
+    margin-bottom:1rem;
+
+    letter-spacing:.22em;
+    text-transform:uppercase;
+
+    font-size:.82rem;
+    color:var(--color-accent);
+}
+
+.section-header h2{
+
+    margin:0;
+
+    font-family: "Canela";
+    font-size:clamp(2rem,5vw,3.5rem);
+    line-height:1.1;
+
+    color:white;
+}
+
+.section-header p{
+
+    margin-top:1.5rem;
+
+    color:#a8a8a8;
+
+    font-size:1.1rem;
+
+    line-height:1.9;
+
+    white-space: pre-wrap;
+
+}
