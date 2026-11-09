@@ -33,7 +33,7 @@ export default function Prologue() {
                         sizes="(max-width: 900px) 90vw, 900px"
                         loading="eager"
                         fetchPriority="high"
-                        decoding="async"
+                        decoding="sync"
                     />
                 </div>
 
