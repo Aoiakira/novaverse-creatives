@@ -1,60 +1,77 @@
-.faq{
-
-    width:min(40000px,85vw);
-
-    display:grid;
-
-    margin:auto;
-
-    padding:220px 100px;
-
-    background:#0C0D0D;
-
+.faq.contactFaq {
+  display: block;
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding: clamp(6rem, 12vw, 11rem) clamp(1.25rem, 7vw, 7rem);
+  background: #0c0d0d;
+  color: #f5f2ec;
 }
 
-.faq h2{
-
-    font-family:"Canela";
-
-    font-size:clamp(2.5rem,5vw,4rem);
-
-    color:#F5F2EC;
-
-    font-weight:400;
-
-    margin-bottom:80px;
-
-}
-
-.faqItem{
-
-    padding:36px 0;
-
-    border-top:1px solid rgba(255,255,255,.08);
-
-}
-
-.faqItem:last-child{
-
-    border-bottom:1px solid rgba(255,255,255,.08);
-
-}
-
-.faqItem h3{
-
-    font-size:1.15rem;
-
-    color:#F5F2EC;
-
-}
-
-.faqQuestion {
-  display: flex;
+.contactFaq__container {
   width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.contactFaq__header {
+  max-width: 760px;
+  margin-bottom: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.contactFaq__eyebrow {
+  margin: 0 0 2rem;
+  color: #c7a66a;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  line-height: 1.6;
+}
+
+.contactFaq__title {
+  margin: 0;
+  color: #f4efe8;
+  font-family: "Canela", Georgia, serif;
+  font-size: clamp(3.1rem, 6.2vw, 6rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.contactFaq__title span {
+  color: #c9b89e;
+  font-style: italic;
+}
+
+.contactFaq__intro {
+  max-width: 540px;
+  margin: 2rem 0 0;
+  color: rgba(245, 242, 236, 0.62);
+  font-family: "Neue Montreal", sans-serif;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.contactFaq__list {
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.contactFaq__item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.contactFaq__questionHeading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.contactFaq__question {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 64px minmax(0, 1fr) 32px;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding: 0;
+  gap: 1.25rem;
+  padding: 1.8rem 0;
   border: 0;
   background: transparent;
   color: inherit;
@@ -63,26 +80,168 @@
   cursor: pointer;
 }
 
-.faqItem h3 {
-  margin: 0;
-}
-
-.faqQuestion:focus-visible {
-  outline: 2px solid var(--color-secondary, #b7b3aa);
+.contactFaq__question:focus-visible {
+  outline: 2px solid #c7a66a;
   outline-offset: 5px;
 }
 
-.faqIcon {
-  flex: 0 0 auto;
-  color: var(--color-accent, #b89c63);
-  font-size: 1.6rem;
+.contactFaq__number {
+  color: #c7a66a;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+}
+
+.contactFaq__questionText {
+  color: #f4efe8;
+  font-family: "Neue Montreal", sans-serif;
+  font-size: clamp(1.05rem, 1.55vw, 1.35rem);
+  font-weight: 400;
+  line-height: 1.5;
+  transition: color 180ms ease;
+}
+
+.contactFaq__question:hover .contactFaq__questionText,
+.contactFaq__item.is-open .contactFaq__questionText {
+  color: #dac5a7;
+}
+
+.contactFaq__icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  color: #dac5a7;
+  font-family: "Neue Montreal", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 300;
   line-height: 1;
 }
 
-.faqAnswer p {
-  max-width: 52rem;
-  margin: 1rem 2.5rem 0 0;
-  color: #bebebe;
-  font-size: 1rem;
-  line-height: 1.75;
+.contactFaq__answer[hidden] {
+  display: none;
+}
+
+.contactFaq__answer p {
+  max-width: 760px;
+  margin: -0.15rem 3rem 0 80px;
+  padding: 0 0 2rem;
+  color: rgba(245, 242, 236, 0.66);
+  font-family: "Neue Montreal", sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.contactFaq__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.contactFaq__footer > span {
+  color: rgba(245, 242, 236, 0.45);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+}
+
+.contactFaq__footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #dac5a7;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+  text-decoration: none;
+  transition: color 180ms ease, gap 180ms ease;
+}
+
+.contactFaq__footer a:hover {
+  gap: 1.15rem;
+  color: #f4efe8;
+}
+
+@media (max-width: 768px) {
+  .faq.contactFaq {
+    padding: 5.5rem 1.25rem;
+  }
+
+  .contactFaq__header {
+    margin-bottom: 3.5rem;
+  }
+
+  .contactFaq__eyebrow {
+    margin-bottom: 1.5rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+  }
+
+  .contactFaq__title {
+    font-size: clamp(2.8rem, 10vw, 4.5rem);
+  }
+
+  .contactFaq__intro {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .contactFaq__question {
+    grid-template-columns: 34px minmax(0, 1fr) 26px;
+    gap: 0.75rem;
+    padding: 1.35rem 0;
+  }
+
+  .contactFaq__number {
+    font-size: 0.63rem;
+  }
+
+  .contactFaq__questionText {
+    font-size: 1rem;
+  }
+
+  .contactFaq__answer p {
+    margin: 0 2rem 0 46px;
+    padding-bottom: 1.5rem;
+    font-size: 0.92rem;
+    line-height: 1.8;
+  }
+
+  .contactFaq__footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-top: 2.25rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .faq.contactFaq {
+    padding: 4.5rem 1rem;
+  }
+
+  .contactFaq__question {
+    grid-template-columns: 26px minmax(0, 1fr) 22px;
+    gap: 0.55rem;
+  }
+
+  .contactFaq__answer p {
+    margin-left: 34px;
+    margin-right: 1.5rem;
+  }
+
+  .contactFaq__footer a {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactFaq__questionText,
+  .contactFaq__footer a {
+    transition: none;
+  }
 }
