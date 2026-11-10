@@ -1,22 +1,19 @@
-NOVAVERSE CREATIVES - Registry / project route patch
+NOVAVERSE CREATIVES — AGENTIC BROWSING FIX
 
-Copy the three files into the matching locations in your project, replacing the existing files:
+Add the two files in this patch to the existing Astro project:
 
-- src/lib/exhibits.ts
-- src/archive/archive.ts
-- src/pages/projects/[slug].astro
+1. public/llms.txt
+2. public/.well-known/ard.json
 
-Changes:
-1. Archive numbering is sequential in archive.ts: Alvora 007, eNodeB 008.
-2. [slug].astro now has fallback SEO metadata for archive projects without a dedicated metadata entry.
+Extract this ZIP into the root of the website repository and merge the public folder.
+Do not replace or delete the existing public/robots.txt.
 
-Important:
-- The uploaded exhibits.ts does not include Alvora or the-space-between-notes.
-- If Alvora should have a live /projects/alvora-coffee-machine page, its content module must be imported and added to exhibits.ts. The Alvora module itself was not included in the uploaded files, so this patch does not guess its export name.
-- the-space-between-notes is absent from all three uploaded files. If it still appears during build after cleaning generated output, search the current project source for that slug. It is likely in another local exhibits file or route list.
+Astro copies files in public/ to the deployed site root, so after a successful deployment these should be reachable at:
+- https://www.novaversecreatives.com/llms.txt
+- https://www.novaversecreatives.com/.well-known/ard.json
 
-After copying:
-1. Stop the dev server.
-2. Delete the generated dist folder from the project root.
-3. Run npm run build again.
-4. If it still reports the-space-between-notes, use VS Code Ctrl+Shift+F and search exactly: the-space-between-notes. Check all matches in src/.
+The ARD manifest intentionally contains an empty entries array. The website currently has no declared MCP server, A2A agent, or other callable agentic service to list. Do not invent an endpoint just to populate the catalog. If Novaverse later publishes an actual agent/tool service, add a conforming entry to this array.
+
+After deployment, verify both URLs directly. The first should display Markdown beginning with '# NOVAVERSE CREATIVES'. The second should return raw JSON (not an HTML page), with Content-Type application/json or another JSON media type.
+
+Then rerun PageSpeed Insights > Agentic Browsing. The score may take a fresh audit to update.
