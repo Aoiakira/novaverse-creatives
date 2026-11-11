@@ -42,16 +42,19 @@ export default function ContactForm() {
 
       const result = await response.json();
 
-      if (response.ok && result.success) {
+    
+if (response.ok && result.success) {
   setStatus("success");
 
-  const gtag = (
-    window as Window & {
-      gtag?: (...args: any[]) => void;
-    }
-  ).gtag;
+  // Send a successful enquiry event to Google Tag Manager.
+  const dataLayerWindow = window as Window & {
+    dataLayer?: Record<string, unknown>[];
+  };
 
-  gtag?.("event", "form_submit_success", {
+  dataLayerWindow.dataLayer = dataLayerWindow.dataLayer || [];
+
+  dataLayerWindow.dataLayer.push({
+    event: "form_submit_success",
     form_name: "project_enquiry",
   });
 
